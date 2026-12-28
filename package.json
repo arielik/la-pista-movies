@@ -1,0 +1,26 @@
+{
+  "name": "la-pista-movies",
+  "version": "0.1.0",
+  "description": "La Pista Movies: real-time LAN movie and series trivia. Phones are buzzers, the big screen plays scenes, soundtracks and clues. Spanish or English.",
+  "license": "MPL-2.0",
+  "type": "commonjs",
+  "main": "server/index.js",
+  "engines": {
+    "node": ">=18"
+  },
+  "scripts": {
+    "start": "node server/index.js",
+    "start:es": "node server/index.js --lang es",
+    "start:en": "node server/index.js --lang en",
+    "dev": "node --watch server/index.js",
+    "test": "node --test test/*.test.js",
+    "download": "node scripts/download-clips.js",
+    "check": "node scripts/check-sources.js",
+    "list": "node scripts/list-titles.js"
+  },
+  "dependencies": {
+    "qrcode": "^1.5.4",
+    "selfsigned": "^5.5.0",
+    "ws": "^8.18.0"
+  }
+}

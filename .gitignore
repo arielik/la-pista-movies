@@ -1,0 +1,7 @@
+node_modules/
+media/*
+!media/.gitkeep
+.DS_Store
+data/cert.json
+data/stats.json
+data/config.json

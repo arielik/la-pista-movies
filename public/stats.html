@@ -1,0 +1,26 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <link rel="icon" href="/icon.svg">
+  <link rel="stylesheet" href="/style.css">
+  <title>La Pista Movies · Leaderboard</title>
+</head>
+<body>
+  <div class="editor">
+    <div class="row" style="justify-content:space-between;flex-wrap:wrap">
+      <h1 class="logo" style="flex:0;white-space:nowrap">🏆 <span data-i18n="Leaderboard">Leaderboard</span></h1>
+      <select id="mode" style="flex:0;min-width:220px">
+        <option value="" data-i18n="All modes">All modes</option>
+        <option value="versus" data-i18n="Competitive (solo &amp; teams)">Competitive (solo &amp; teams)</option>
+        <option value="coop" data-i18n="Solo / together">Solo / together</option>
+      </select>
+    </div>
+    <div class="tabs" id="tabs"></div>
+    <div id="view"></div>
+    <p class="muted" id="foot"></p>
+  </div>
+  <script type="module" src="/js/stats.js"></script>
+</body>
+</html>

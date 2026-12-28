@@ -1,0 +1,46 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1, maximum-scale=1, user-scalable=no, viewport-fit=cover">
+  <meta name="theme-color" content="#0d0b1e">
+  <meta name="mobile-web-app-capable" content="yes">
+  <meta name="apple-mobile-web-app-capable" content="yes">
+  <link rel="manifest" href="/manifest.webmanifest">
+  <link rel="icon" href="/icon.svg">
+  <link rel="stylesheet" href="/style.css">
+  <title>La Pista Movies</title>
+</head>
+<body>
+  <div class="status-dot" id="net"></div>
+
+  <section id="join" class="player">
+    <div class="stage">
+      <div class="logo big">La Pista <span>Movies</span></div>
+      <div class="card" style="width:100%">
+        <label for="room" data-i18n="Room code">Room code</label>
+        <input id="room" maxlength="4" autocapitalize="characters" autocomplete="off" placeholder="ABCD" style="text-transform:uppercase;font-size:28px;text-align:center;letter-spacing:.2em">
+        <label for="name" data-i18n="Your name">Your name</label>
+        <input id="name" maxlength="20" autocomplete="nickname" placeholder="Ricardo D.">
+        <p id="joinErr" class="muted"></p>
+        <button id="joinBtn" class="primary" style="width:100%" data-i18n="Join game">Join game</button>
+      </div>
+      <p class="muted" data-i18n="Tip: “Add to Home Screen” for a full-screen buzzer.">Tip: “Add to Home Screen” for a full-screen buzzer.</p>
+    </div>
+  </section>
+
+  <section id="game" class="player hidden">
+    <header>
+      <span class="chip"><span class="dot" id="myColor"></span><b id="myName"></b></span>
+      <span class="chip" id="roundInfo"></span>
+      <span class="chip">⭐ <b id="myScore">0</b></span>
+    </header>
+    <div class="timer"><i id="timer"></i></div>
+    <div class="clues" id="clues"></div>
+    <div class="stage" id="stage"></div>
+  </section>
+
+  <div id="toast" class="toast hidden"></div>
+  <script type="module" src="/js/player.js"></script>
+</body>
+</html>

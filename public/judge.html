@@ -1,0 +1,43 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+  <meta name="theme-color" content="#0d0b1e">
+  <link rel="icon" href="/icon.svg">
+  <link rel="stylesheet" href="/style.css">
+  <title>La Pista Movies · Judge</title>
+</head>
+<body>
+  <div class="status-dot" id="net"></div>
+
+  <section id="join" class="player">
+    <div class="stage">
+      <div class="logo big">🧑‍⚖️ <span data-i18n="Judge">Judge</span></div>
+      <p class="muted" data-i18n="You’ll see every answer. Keep this screen to yourself!">You’ll see every answer. Keep this screen to yourself!</p>
+      <div class="card" style="width:100%">
+        <label for="name" data-i18n="Your name">Your name</label>
+        <input id="name" maxlength="20" placeholder="Judge" data-i18n-placeholder="Judge">
+        <p id="joinErr" class="warn"></p>
+        <button id="joinBtn" class="primary" style="width:100%" data-i18n="Take the judge’s seat">Take the judge’s seat</button>
+      </div>
+    </div>
+  </section>
+
+  <section id="desk" class="judge hidden">
+    <header class="row" style="justify-content:space-between">
+      <span class="chip">🧑‍⚖️ <b id="judgeName"></b></span>
+      <span class="chip" id="roundInfo"></span>
+    </header>
+    <div class="timer"><i id="timer"></i></div>
+    <div id="now" class="card now"></div>
+    <div id="sheet" class="card sheet hidden"></div>
+    <div id="award" class="card hidden"></div>
+    <div id="scores" class="card"></div>
+    <div class="controls" id="footer"></div>
+  </section>
+
+  <div id="toast" class="toast hidden"></div>
+  <script type="module" src="/js/judge.js"></script>
+</body>
+</html>

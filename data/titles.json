@@ -1,0 +1,5273 @@
+[
+  {
+    "id": "ghost",
+    "kind": "movie",
+    "title": "Ghost: La sombra del amor",
+    "originalTitle": "Ghost",
+    "year": 1990,
+    "country": "US",
+    "cast": [
+      "Patrick Swayze",
+      "Demi Moore",
+      "Whoopi Goldberg"
+    ],
+    "aliases": [
+      "Ghost",
+      "La sombra del amor"
+    ],
+    "tags": [
+      "1990s",
+      "romance"
+    ],
+    "clips": {
+      "music": {
+        "type": "youtube",
+        "videoId": "qiiyq2xrSI0",
+        "at": 10
+      },
+      "scene": {
+        "type": "youtube",
+        "videoId": "YcbZKza_zUg",
+        "at": 30
+      },
+      "famous": {
+        "type": "youtube",
+        "videoId": "YcbZKza_zUg",
+        "at": 63
+      }
+    },
+    "clues": {
+      "text": {
+        "es": "Muere en un asalto pero no se va, y necesita a una vidente trucha para hablar con su novia.",
+        "en": "He dies in a mugging but doesn't leave, and needs a fake psychic to talk to his girlfriend."
+      },
+      "titlePic": {
+        "emoji": "👻🏺❤️",
+        "images": []
+      }
+    }
+  },
+  {
+    "id": "mi-pobre-angelito",
+    "kind": "movie",
+    "title": "Mi pobre angelito",
+    "originalTitle": "Home Alone",
+    "year": 1990,
+    "country": "US",
+    "cast": [
+      "Macaulay Culkin",
+      "Kevin",
+      "Joe Pesci",
+      "Daniel Stern"
+    ],
+    "aliases": [
+      "Solo en casa"
+    ],
+    "tags": [
+      "1990s",
+      "comedia",
+      "navidad"
+    ],
+    "clips": {
+      "music": {
+        "type": "youtube",
+        "videoId": "5kHH6LJpEbQ",
+        "at": 20
+      },
+      "scene": {
+        "type": "youtube",
+        "videoId": "ddXUQu9RC4U",
+        "at": 39
+      },
+      "famous": {
+        "type": "youtube",
+        "videoId": "ddXUQu9RC4U",
+        "at": 79
+      }
+    },
+    "clues": {
+      "text": {
+        "es": "La familia se va de viaje a París y recién en el avión cuentan cuántos hijos subieron.",
+        "en": "The family flies to Paris and only on the plane counts how many kids are on board."
+      },
+      "titlePic": {
+        "emoji": "🏠👦🎄",
+        "images": []
+      }
+    }
+  },
+  {
+    "id": "mujer-bonita",
+    "kind": "movie",
+    "title": "Mujer bonita",
+    "originalTitle": "Pretty Woman",
+    "year": 1990,
+    "country": "US",
+    "cast": [
+      "Julia Roberts",
+      "Richard Gere",
+      "Vivian"
+    ],
+    "aliases": [],
+    "tags": [
+      "1990s",
+      "romance"
+    ],
+    "clips": {
+      "music": {
+        "type": "youtube",
+        "videoId": "_PLq0_7k1jk",
+        "at": 25
+      },
+      "scene": {
+        "type": "youtube",
+        "videoId": "HyQPUuGVXwM",
+        "at": 38,
+        "zoom": 1.35
+      },
+      "famous": {
+        "type": "youtube",
+        "videoId": "HyQPUuGVXwM",
+        "at": 133,
+        "zoom": 1.35
+      }
+    },
+    "clues": {
+      "text": {
+        "es": "Un empresario paga por una semana de compañía y ella vuelve a un negocio a decirles que cometieron un gran error.",
+        "en": "A businessman pays for a week of company, and she returns to a shop to tell them they made a big mistake."
+      },
+      "titlePic": {
+        "emoji": "👠🛍️💋",
+        "images": []
+      }
+    }
+  },
+  {
+    "id": "terminator-2",
+    "kind": "movie",
+    "title": "Terminator 2: El juicio final",
+    "originalTitle": "Terminator 2: Judgment Day",
+    "year": 1991,
+    "country": "US",
+    "cast": [
+      "Arnold Schwarzenegger",
+      "Linda Hamilton",
+      "Sarah Connor",
+      "John Connor"
+    ],
+    "aliases": [
+      "Terminator 2",
+      "Terminator"
+    ],
+    "tags": [
+      "1990s",
+      "accion",
+      "scifi"
+    ],
+    "clips": {
+      "music": {
+        "type": "youtube",
+        "videoId": "1XblVVbqIHU",
+        "at": 5
+      },
+      "scene": {
+        "type": "youtube",
+        "videoId": "6z9qws7M8q8",
+        "at": 74
+      },
+      "famous": {
+        "type": "youtube",
+        "videoId": "6z9qws7M8q8",
+        "at": 223
+      }
+    },
+    "clues": {
+      "text": {
+        "es": "El que antes venía a matar ahora protege a un chico, y aprende a decir \"hasta la vista\".",
+        "en": "The one who once came to kill now protects a boy, and learns to say \"hasta la vista\"."
+      },
+      "titlePic": {
+        "emoji": "🤖👍🔥",
+        "images": []
+      }
+    }
+  },
+  {
+    "id": "el-guardaespaldas",
+    "kind": "movie",
+    "title": "El guardaespaldas",
+    "originalTitle": "The Bodyguard",
+    "year": 1992,
+    "country": "US",
+    "cast": [
+      "Whitney Houston",
+      "Kevin Costner"
+    ],
+    "aliases": [],
+    "tags": [
+      "1990s",
+      "romance"
+    ],
+    "clips": {
+      "music": {
+        "type": "youtube",
+        "videoId": "3JWTaaS7LdU",
+        "at": 180
+      },
+      "scene": {
+        "type": "youtube",
+        "videoId": "tx8u3J7TlWg",
+        "at": 26
+      },
+      "famous": {
+        "type": "youtube",
+        "videoId": "tx8u3J7TlWg",
+        "at": 69
+      }
+    },
+    "clues": {
+      "text": {
+        "es": "Un ex agente del Servicio Secreto acepta un trabajo con una estrella que recibe amenazas.",
+        "en": "A former Secret Service agent takes a job with a star who is receiving threats."
+      },
+      "titlePic": {
+        "emoji": "🕴️🎤❤️",
+        "images": []
+      }
+    }
+  },
+  {
+    "id": "jurassic-park",
+    "kind": "movie",
+    "title": "Jurassic Park",
+    "originalTitle": "Jurassic Park",
+    "year": 1993,
+    "country": "US",
+    "cast": [
+      "Sam Neill",
+      "Laura Dern",
+      "Jeff Goldblum",
+      "Alan Grant"
+    ],
+    "aliases": [
+      "Parque Jurásico"
+    ],
+    "tags": [
+      "1990s",
+      "aventura"
+    ],
+    "clips": {
+      "music": {
+        "type": "youtube",
+        "videoId": "-NqaupGcCpw",
+        "at": 60
+      },
+      "scene": {
+        "type": "youtube",
+        "videoId": "LhB9z3ao1y8",
+        "at": 210
+      },
+      "famous": {
+        "type": "youtube",
+        "videoId": "LhB9z3ao1y8",
+        "at": 120
+      }
+    },
+    "clues": {
+      "text": {
+        "es": "Un millonario invita a unos científicos a conocer su parque antes de abrirlo. Se corta la luz.",
+        "en": "A millionaire invites some scientists to preview his park. Then the power goes out."
+      },
+      "titlePic": {
+        "emoji": "🦖🏝️🚙",
+        "images": []
+      }
+    }
+  },
+  {
+    "id": "tango-feroz",
+    "kind": "movie",
+    "title": "Tango feroz: La leyenda de Tanguito",
+    "originalTitle": "Tango feroz: la leyenda de Tanguito",
+    "year": 1993,
+    "country": "AR",
+    "cast": [
+      "Fernán Mirás",
+      "Cecilia Dopazo",
+      "Imanol Arias",
+      "Tanguito"
+    ],
+    "aliases": [
+      "Tango feroz"
+    ],
+    "tags": [
+      "1990s",
+      "argentina",
+      "musical"
+    ],
+    "clips": {
+      "music": {
+        "type": "youtube",
+        "videoId": "h3HGiVxXg-0",
+        "at": 80
+      },
+      "scene": {
+        "type": "youtube",
+        "videoId": "mKUgVOSouk8",
+        "at": 25
+      },
+      "famous": {
+        "type": "youtube",
+        "videoId": "mKUgVOSouk8",
+        "at": 50
+      }
+    },
+    "clues": {
+      "text": {
+        "es": "Un pibe de los sesenta canta que el amor es más fuerte.",
+        "en": "A kid from the sixties sings that love is stronger."
+      },
+      "titlePic": {
+        "emoji": "🕺🐺🎸",
+        "images": []
+      }
+    }
+  },
+  {
+    "id": "rey-leon",
+    "kind": "movie",
+    "title": "El Rey León",
+    "originalTitle": "The Lion King",
+    "year": 1994,
+    "country": "US",
+    "cast": [
+      "Simba",
+      "Mufasa",
+      "Scar",
+      "Timón",
+      "Pumba"
+    ],
+    "aliases": [
+      "Lion King"
+    ],
+    "tags": [
+      "1990s",
+      "animada",
+      "disney"
+    ],
+    "clips": {
+      "music": {
+        "type": "youtube",
+        "videoId": "GibiNy4d4gc",
+        "at": 2
+      },
+      "scene": {
+        "type": "youtube",
+        "videoId": "FvWapeNNphA",
+        "at": 61
+      },
+      "famous": {
+        "type": "youtube",
+        "videoId": "FvWapeNNphA",
+        "at": 183
+      }
+    },
+    "clues": {
+      "text": {
+        "es": "Un príncipe huye de su casa convencido de que mató a su padre, y crece comiendo bichos con dos amigos.",
+        "en": "A prince flees home believing he killed his father, and grows up eating bugs with two friends."
+      },
+      "titlePic": {
+        "emoji": "🦁👑",
+        "images": []
+      }
+    }
+  },
+  {
+    "id": "forrest-gump",
+    "kind": "movie",
+    "title": "Forrest Gump",
+    "originalTitle": "Forrest Gump",
+    "year": 1994,
+    "country": "US",
+    "cast": [
+      "Tom Hanks",
+      "Robin Wright",
+      "Jenny",
+      "Teniente Dan"
+    ],
+    "aliases": [],
+    "tags": [
+      "1990s",
+      "drama"
+    ],
+    "clips": {
+      "music": {
+        "type": "youtube",
+        "videoId": "u77wp5cAPwY",
+        "at": 44
+      },
+      "scene": {
+        "type": "youtube",
+        "videoId": "bSMxl1V8FSg",
+        "at": 36
+      },
+      "famous": {
+        "type": "youtube",
+        "videoId": "bSMxl1V8FSg",
+        "at": 71
+      }
+    },
+    "clues": {
+      "text": {
+        "es": "Sentado en la parada del colectivo, un hombre cuenta cómo pasó por la guerra, el ping-pong y los camarones.",
+        "en": "At a bus stop, a man tells strangers how he went through war, ping-pong and shrimp."
+      },
+      "titlePic": {
+        "emoji": "🏃🍫🪶",
+        "images": []
+      }
+    }
+  },
+  {
+    "id": "la-mascara",
+    "kind": "movie",
+    "title": "La máscara",
+    "originalTitle": "The Mask",
+    "year": 1994,
+    "country": "US",
+    "cast": [
+      "Jim Carrey",
+      "Cameron Diaz",
+      "Stanley Ipkiss"
+    ],
+    "aliases": [],
+    "tags": [
+      "1990s",
+      "comedia"
+    ],
+    "clips": {
+      "music": {
+        "type": "youtube",
+        "videoId": "qfO_OfmGOl0",
+        "at": 20
+      },
+      "scene": {
+        "type": "youtube",
+        "videoId": "j4_hIUzZdy8",
+        "at": 76
+      },
+      "famous": {
+        "type": "youtube",
+        "videoId": "j4_hIUzZdy8",
+        "at": 152
+      }
+    },
+    "clues": {
+      "text": {
+        "es": "Un empleado de banco tímido encuentra en el río algo que de noche lo vuelve imparable.",
+        "en": "A shy bank clerk finds something in the river that makes him unstoppable at night."
+      },
+      "titlePic": {
+        "emoji": "🟢🎭💃",
+        "images": []
+      }
+    }
+  },
+  {
+    "id": "pulp-fiction",
+    "kind": "movie",
+    "title": "Tiempos violentos",
+    "originalTitle": "Pulp Fiction",
+    "year": 1994,
+    "country": "US",
+    "cast": [
+      "John Travolta",
+      "Uma Thurman",
+      "Samuel L. Jackson",
+      "Bruce Willis",
+      "Vincent Vega"
+    ],
+    "aliases": [],
+    "tags": [
+      "1990s",
+      "tarantino",
+      "crimen"
+    ],
+    "clips": {
+      "music": {
+        "type": "youtube",
+        "videoId": "ZIU0RMV_II8",
+        "at": 1
+      },
+      "scene": {
+        "type": "youtube",
+        "videoId": "o5qXCzknxn8",
+        "at": 118
+      },
+      "famous": {
+        "type": "youtube",
+        "videoId": "o5qXCzknxn8",
+        "at": 176
+      }
+    },
+    "clues": {
+      "text": {
+        "es": "Dos matones hablan de hamburguesas, un boxeador vuelve a buscar un reloj y la historia no va en orden.",
+        "en": "Two hitmen discuss burgers, a boxer goes back for a watch, and the story is out of order."
+      },
+      "titlePic": {
+        "emoji": "💼🍔🕺",
+        "images": []
+      }
+    }
+  },
+  {
+    "id": "toy-story",
+    "kind": "movie",
+    "title": "Toy Story",
+    "originalTitle": "Toy Story",
+    "year": 1995,
+    "country": "US",
+    "cast": [
+      "Woody",
+      "Buzz Lightyear",
+      "Tom Hanks",
+      "Tim Allen"
+    ],
+    "aliases": [],
+    "tags": [
+      "1990s",
+      "animada",
+      "disney"
+    ],
+    "clips": {
+      "music": {
+        "type": "youtube",
+        "videoId": "1MPZRcyTrcU",
+        "at": 2
+      },
+      "scene": {
+        "type": "youtube",
+        "videoId": "m8jrFbNFRrM",
+        "at": 63
+      },
+      "famous": {
+        "type": "youtube",
+        "videoId": "m8jrFbNFRrM",
+        "at": 126
+      }
+    },
+    "clues": {
+      "text": {
+        "es": "El favorito de la casa se pone celoso cuando llega uno nuevo para el cumpleaños, y los dos terminan perdidos.",
+        "en": "The household favourite gets jealous when a birthday newcomer arrives, and both end up lost."
+      },
+      "titlePic": {
+        "emoji": "🤠🚀🧸",
+        "images": []
+      }
+    }
+  },
+  {
+    "id": "mision-imposible",
+    "kind": "movie",
+    "title": "Misión: Imposible",
+    "originalTitle": "Mission: Impossible",
+    "year": 1996,
+    "country": "US",
+    "cast": [
+      "Tom Cruise",
+      "Ethan Hunt"
+    ],
+    "aliases": [
+      "Misión Imposible",
+      "Mission Impossible"
+    ],
+    "tags": [
+      "1990s",
+      "accion",
+      "saga"
+    ],
+    "clips": {
+      "music": {
+        "type": "youtube",
+        "videoId": "XAYhNHhxN0A",
+        "at": 12
+      },
+      "scene": {
+        "type": "youtube",
+        "videoId": "fmEulO8Q7UY",
+        "at": 79
+      },
+      "famous": {
+        "type": "youtube",
+        "videoId": "fmEulO8Q7UY",
+        "at": 167
+      }
+    },
+    "clues": {
+      "text": {
+        "es": "Un agente acusado de traición se descuelga del techo y no puede dejar caer ni una gota.",
+        "en": "An agent accused of treason hangs from the ceiling and can't let a single drop fall."
+      },
+      "titlePic": {
+        "emoji": "💣🎭🕴️",
+        "images": []
+      }
+    }
+  },
+  {
+    "id": "scream",
+    "kind": "movie",
+    "title": "Scream",
+    "originalTitle": "Scream",
+    "year": 1996,
+    "country": "US",
+    "cast": [
+      "Neve Campbell",
+      "Drew Barrymore",
+      "Ghostface",
+      "Sidney",
+      "Courteney Cox"
+    ],
+    "aliases": [
+      "Scream: Grita antes de morir",
+      "Scream vigila quién llama"
+    ],
+    "tags": [
+      "1990s",
+      "terror"
+    ],
+    "clips": {
+      "music": {
+        "type": "youtube",
+        "videoId": "KRjUQXz2tyg",
+        "at": 10
+      },
+      "scene": {
+        "type": "youtube",
+        "videoId": "Sn5SkCvPEYo",
+        "at": 388
+      },
+      "famous": {
+        "type": "youtube",
+        "videoId": "Sn5SkCvPEYo",
+        "at": 194
+      }
+    },
+    "clues": {
+      "text": {
+        "es": "Suena el teléfono mientras prepara pochoclos: del otro lado le preguntan por su película de miedo favorita.",
+        "en": "The phone rings while she makes popcorn: a voice asks about her favourite scary movie."
+      },
+      "titlePic": {
+        "emoji": "📞😱🔪",
+        "images": []
+      }
+    }
+  },
+  {
+    "id": "space-jam",
+    "kind": "movie",
+    "title": "Space Jam",
+    "originalTitle": "Space Jam",
+    "year": 1996,
+    "country": "US",
+    "cast": [
+      "Michael Jordan",
+      "Bugs Bunny",
+      "Lola Bunny"
+    ],
+    "aliases": [
+      "Space Jam: El juego del siglo"
+    ],
+    "tags": [
+      "1990s",
+      "animada",
+      "deporte"
+    ],
+    "clips": {
+      "music": {
+        "type": "youtube",
+        "videoId": "J9FImc2LOr8",
+        "at": 15
+      },
+      "scene": {
+        "type": "youtube",
+        "videoId": "6qwGNB222_A",
+        "at": 150
+      },
+      "famous": {
+        "type": "youtube",
+        "videoId": "6qwGNB222_A",
+        "at": 300
+      }
+    },
+    "clues": {
+      "text": {
+        "es": "Un deportista retirado es raptado por un hoyo de golf para ganar un partido.",
+        "en": "A retired athlete is pulled down a golf hole to help win a game."
+      },
+      "titlePic": {
+        "emoji": "🏀🐰👽",
+        "images": []
+      }
+    }
+  },
+  {
+    "id": "comodines",
+    "kind": "movie",
+    "title": "Comodines",
+    "originalTitle": "Comodines",
+    "year": 1997,
+    "country": "AR",
+    "cast": [
+      "Adrián Suar",
+      "Carlos Calvo",
+      "Carlín Calvo"
+    ],
+    "aliases": [
+      "Cops"
+    ],
+    "tags": [
+      "1990s",
+      "argentina",
+      "accion"
+    ],
+    "clips": {
+      "music": {
+        "type": "youtube",
+        "videoId": "PFC8KlBFStU",
+        "at": 90
+      },
+      "scene": {
+        "type": "youtube",
+        "videoId": "2RCn0ODFUo4",
+        "at": 48
+      },
+      "famous": {
+        "type": "youtube",
+        "videoId": "2RCn0ODFUo4",
+        "at": 144
+      }
+    },
+    "clues": {
+      "text": {
+        "es": "Dos policías que no se soportan, en la primera superproducción argentina de explosiones y persecuciones.",
+        "en": "Two policemen who can't stand each other, in Argentina's first big-budget explosions-and-chases film."
+      },
+      "titlePic": {
+        "emoji": "🃏👮💥",
+        "images": []
+      }
+    }
+  },
+  {
+    "id": "hombres-de-negro",
+    "kind": "movie",
+    "title": "Hombres de negro",
+    "originalTitle": "Men in Black",
+    "year": 1997,
+    "country": "US",
+    "cast": [
+      "Will Smith",
+      "Tommy Lee Jones",
+      "Agente J",
+      "Agente K"
+    ],
+    "aliases": [
+      "MIB"
+    ],
+    "tags": [
+      "1990s",
+      "comedia",
+      "scifi"
+    ],
+    "clips": {
+      "music": {
+        "type": "youtube",
+        "videoId": "9WtPQmZZyOY",
+        "at": 32
+      },
+      "scene": {
+        "type": "youtube",
+        "videoId": "1FkVXCCfg2A",
+        "at": 31
+      },
+      "famous": {
+        "type": "youtube",
+        "videoId": "1FkVXCCfg2A",
+        "at": 62
+      }
+    },
+    "clues": {
+      "text": {
+        "es": "Un policía de Nueva York entra a una agencia que te borra la memoria con una lapicera.",
+        "en": "A New York cop joins an agency that wipes your memory with a pen."
+      },
+      "titlePic": {
+        "emoji": "🕴️🕶️👽",
+        "images": []
+      }
+    }
+  },
+  {
+    "id": "titanic",
+    "kind": "movie",
+    "title": "Titanic",
+    "originalTitle": "Titanic",
+    "year": 1997,
+    "country": "US",
+    "cast": [
+      "Leonardo DiCaprio",
+      "Kate Winslet",
+      "Jack",
+      "Rose"
+    ],
+    "aliases": [],
+    "tags": [
+      "1990s",
+      "romance"
+    ],
+    "clips": {
+      "music": {
+        "type": "youtube",
+        "videoId": "gZXKl36YS9k",
+        "at": 20
+      },
+      "scene": {
+        "type": "youtube",
+        "videoId": "sRkrvgy-feU",
+        "at": 64
+      },
+      "famous": {
+        "type": "youtube",
+        "videoId": "sRkrvgy-feU",
+        "at": 186
+      }
+    },
+    "clues": {
+      "text": {
+        "es": "Un dibujante pobre gana su pasaje jugando al póker y se enamora de una chica de primera clase. No termina bien para casi nadie.",
+        "en": "A penniless artist wins his ticket at poker and falls for a girl in first class. It ends badly for almost everyone."
+      },
+      "titlePic": {
+        "emoji": "🚢🧊💔",
+        "images": []
+      }
+    }
+  },
+  {
+    "id": "armageddon",
+    "kind": "movie",
+    "title": "Armageddon",
+    "originalTitle": "Armageddon",
+    "year": 1998,
+    "country": "US",
+    "cast": [
+      "Bruce Willis",
+      "Ben Affleck",
+      "Liv Tyler"
+    ],
+    "aliases": [
+      "Armagedón"
+    ],
+    "tags": [
+      "1990s",
+      "accion"
+    ],
+    "clips": {
+      "music": {
+        "type": "youtube",
+        "videoId": "JkK8g6FMEXE",
+        "at": 60
+      },
+      "scene": {
+        "type": "youtube",
+        "videoId": "4v9Fm39bVCo",
+        "at": 55
+      },
+      "famous": {
+        "type": "youtube",
+        "videoId": "4v9Fm39bVCo",
+        "at": 110
+      }
+    },
+    "clues": {
+      "text": {
+        "es": "La NASA tiene 18 días y entrena a un equipo de petroleros.",
+        "en": "NASA has 18 days and trains a crew of oil drillers."
+      },
+      "titlePic": {
+        "emoji": "☄️🌍👨‍🚀",
+        "images": []
+      }
+    }
+  },
+  {
+    "id": "manuelita",
+    "kind": "movie",
+    "title": "Manuelita",
+    "originalTitle": "Manuelita",
+    "year": 1999,
+    "country": "AR",
+    "cast": [
+      "Manuelita",
+      "Bartolito",
+      "Rosita Fresita"
+    ],
+    "aliases": [],
+    "tags": [
+      "1990s",
+      "argentina",
+      "animada",
+      "infantil"
+    ],
+    "clips": {
+      "scene": {
+        "type": "youtube",
+        "videoId": "PpDGIOEDBLc",
+        "at": 55
+      },
+      "famous": {
+        "type": "youtube",
+        "videoId": "PpDGIOEDBLc",
+        "at": 110
+      }
+    },
+    "clues": {
+      "text": {
+        "es": "Vivía en Pehuajó, pero un día se marchó.",
+        "en": "She lived in Pehuajó, but one day she left for Paris."
+      },
+      "titlePic": {
+        "emoji": "🐢🗼💄",
+        "images": []
+      }
+    }
+  },
+  {
+    "id": "matrix",
+    "kind": "movie",
+    "title": "Matrix",
+    "originalTitle": "The Matrix",
+    "year": 1999,
+    "country": "US",
+    "cast": [
+      "Keanu Reeves",
+      "Neo",
+      "Laurence Fishburne",
+      "Morfeo",
+      "Trinity",
+      "Carrie-Anne Moss"
+    ],
+    "aliases": [
+      "La Matrix"
+    ],
+    "tags": [
+      "1990s",
+      "accion",
+      "scifi"
+    ],
+    "clips": {
+      "music": {
+        "type": "youtube",
+        "videoId": "pFS4zYWxzNA",
+        "at": 90
+      },
+      "scene": {
+        "type": "youtube",
+        "videoId": "73ytL_HAwt8",
+        "at": 29
+      },
+      "famous": {
+        "type": "youtube",
+        "videoId": "73ytL_HAwt8",
+        "at": 39
+      }
+    },
+    "clues": {
+      "text": {
+        "es": "Un programador tiene que elegir entre dos pastillas para saber si el mundo es real.",
+        "en": "A programmer has to choose between two pills to find out whether the world is real."
+      },
+      "titlePic": {
+        "emoji": "💊🕶️💻",
+        "images": []
+      }
+    }
+  },
+  {
+    "id": "sexto-sentido",
+    "kind": "movie",
+    "title": "Sexto sentido",
+    "originalTitle": "The Sixth Sense",
+    "year": 1999,
+    "country": "US",
+    "cast": [
+      "Bruce Willis",
+      "Haley Joel Osment",
+      "Cole"
+    ],
+    "aliases": [],
+    "tags": [
+      "1990s",
+      "suspenso"
+    ],
+    "clips": {
+      "music": {
+        "type": "youtube",
+        "videoId": "TmJvejkRU8Y",
+        "at": 150
+      },
+      "scene": {
+        "type": "youtube",
+        "videoId": "RoYEEjtDYKw",
+        "at": 95
+      },
+      "famous": {
+        "type": "youtube",
+        "videoId": "RoYEEjtDYKw",
+        "at": 191
+      }
+    },
+    "clues": {
+      "text": {
+        "es": "Un psicólogo infantil trata a un nene con un secreto. El final obliga a verla de nuevo.",
+        "en": "A child psychologist treats a boy with a secret. The ending makes you watch it again."
+      },
+      "titlePic": {
+        "emoji": "👦👻6️⃣",
+        "images": []
+      }
+    }
+  },
+  {
+    "id": "gladiador",
+    "kind": "movie",
+    "title": "Gladiador",
+    "originalTitle": "Gladiator",
+    "year": 2000,
+    "country": "US",
+    "cast": [
+      "Russell Crowe",
+      "Joaquin Phoenix",
+      "Máximo",
+      "Maximus"
+    ],
+    "aliases": [],
+    "tags": [
+      "2000s",
+      "accion",
+      "epica"
+    ],
+    "clips": {
+      "music": {
+        "type": "youtube",
+        "videoId": "mQQKZ5cgybU",
+        "at": 62
+      },
+      "scene": {
+        "type": "youtube",
+        "videoId": "USS_p-4vo2w",
+        "at": 43
+      },
+      "famous": {
+        "type": "youtube",
+        "videoId": "USS_p-4vo2w",
+        "at": 86
+      }
+    },
+    "clues": {
+      "text": {
+        "es": "Un general traicionado vuelve a la capital como esclavo para vengarse del emperador delante de todos.",
+        "en": "A betrayed general returns to the capital as a slave to take revenge on the emperor in public."
+      },
+      "titlePic": {
+        "emoji": "⚔️🏟️🦁",
+        "images": []
+      }
+    }
+  },
+  {
+    "id": "nueve-reinas",
+    "kind": "movie",
+    "title": "Nueve reinas",
+    "originalTitle": "Nueve reinas",
+    "year": 2000,
+    "country": "AR",
+    "cast": [
+      "Ricardo Darín",
+      "Gastón Pauls",
+      "Leticia Brédice",
+      "Marcos",
+      "Juan"
+    ],
+    "aliases": [
+      "Nine Queens",
+      "9 reinas"
+    ],
+    "tags": [
+      "2000s",
+      "argentina",
+      "crimen"
+    ],
+    "clips": {
+      "music": {
+        "type": "youtube",
+        "videoId": "V2Y-sLgmJtY",
+        "at": 10
+      },
+      "scene": {
+        "type": "youtube",
+        "videoId": "NTh0WcAnKVA",
+        "at": 69
+      },
+      "famous": {
+        "type": "youtube",
+        "videoId": "NTh0WcAnKVA",
+        "at": 138
+      }
+    },
+    "clues": {
+      "text": {
+        "es": "Dos estafadores se conocen en una estación de servicio y tienen un día para vender unas estampillas truchas.",
+        "en": "Two con men meet at a petrol station and have one day to sell some fake stamps."
+      },
+      "titlePic": {
+        "emoji": "9️⃣👸📮",
+        "images": []
+      }
+    }
+  },
+  {
+    "id": "senor-de-los-anillos",
+    "kind": "movie",
+    "title": "El Señor de los Anillos: La Comunidad del Anillo",
+    "originalTitle": "The Lord of the Rings: The Fellowship of the Ring",
+    "year": 2001,
+    "country": "NZ",
+    "cast": [
+      "Elijah Wood",
+      "Ian McKellen",
+      "Frodo",
+      "Gandalf",
+      "Viggo Mortensen",
+      "Aragorn"
+    ],
+    "aliases": [
+      "El Señor de los Anillos",
+      "La Comunidad del Anillo",
+      "Lord of the Rings"
+    ],
+    "tags": [
+      "2000s",
+      "fantasia",
+      "saga"
+    ],
+    "clips": {
+      "music": {
+        "type": "youtube",
+        "videoId": "_pGaz_qN0cw",
+        "at": 5
+      },
+      "scene": {
+        "type": "youtube",
+        "videoId": "3bReJswiMGM",
+        "at": 36
+      },
+      "famous": {
+        "type": "youtube",
+        "videoId": "3bReJswiMGM",
+        "at": 86
+      }
+    },
+    "clues": {
+      "text": {
+        "es": "Nueve compañeros salen a pie para destruir una joya en el único lugar donde se puede.",
+        "en": "Nine companions set out on foot to destroy a piece of jewellery in the only place it can be done."
+      },
+      "titlePic": {
+        "emoji": "💍🌋🧝",
+        "images": []
+      }
+    }
+  },
+  {
+    "id": "hijo-de-la-novia",
+    "kind": "movie",
+    "title": "El hijo de la novia",
+    "originalTitle": "El hijo de la novia",
+    "year": 2001,
+    "country": "AR",
+    "cast": [
+      "Ricardo Darín",
+      "Héctor Alterio",
+      "Norma Aleandro",
+      "Natalia Verbeke",
+      "Eduardo Blanco"
+    ],
+    "aliases": [
+      "Son of the Bride"
+    ],
+    "tags": [
+      "2000s",
+      "argentina",
+      "comedia"
+    ],
+    "clips": {
+      "music": {
+        "type": "youtube",
+        "videoId": "JHAbxn27oXs",
+        "at": 20
+      },
+      "scene": {
+        "type": "youtube",
+        "videoId": "6mBeVSghdzM",
+        "at": 34
+      },
+      "famous": {
+        "type": "youtube",
+        "videoId": "6mBeVSghdzM",
+        "at": 69
+      }
+    },
+    "clues": {
+      "text": {
+        "es": "Después de un infarto, el dueño de un restaurante ayuda a su papá a cumplir una promesa de hace 44 años.",
+        "en": "After a heart attack, a restaurant owner helps his father keep a promise made 44 years ago."
+      },
+      "titlePic": {
+        "emoji": "👦👰👵",
+        "images": []
+      }
+    }
+  },
+  {
+    "id": "harry-potter",
+    "kind": "movie",
+    "title": "Harry Potter y la piedra filosofal",
+    "originalTitle": "Harry Potter and the Sorcerer's Stone",
+    "year": 2001,
+    "country": "UK",
+    "cast": [
+      "Daniel Radcliffe",
+      "Emma Watson",
+      "Rupert Grint",
+      "Hermione",
+      "Ron"
+    ],
+    "aliases": [
+      "Harry Potter",
+      "Harry Potter 1"
+    ],
+    "tags": [
+      "2000s",
+      "fantasia",
+      "saga"
+    ],
+    "clips": {
+      "music": {
+        "type": "youtube",
+        "videoId": "qsCZP3wdF4w",
+        "at": 2
+      },
+      "scene": {
+        "type": "youtube",
+        "videoId": "Qgr4dcsY-60",
+        "at": 18
+      },
+      "famous": {
+        "type": "youtube",
+        "videoId": "Qgr4dcsY-60",
+        "at": 36
+      }
+    },
+    "clues": {
+      "text": {
+        "es": "Un chico que duerme bajo una escalera recibe miles de cartas por la chimenea.",
+        "en": "A boy who sleeps under the stairs gets thousands of letters down the chimney."
+      },
+      "titlePic": {
+        "emoji": "⚡🧙‍♂️🦉",
+        "images": []
+      }
+    }
+  },
+  {
+    "id": "rapido-y-furioso",
+    "kind": "movie",
+    "title": "Rápido y furioso",
+    "originalTitle": "The Fast and the Furious",
+    "year": 2001,
+    "country": "US",
+    "cast": [
+      "Vin Diesel",
+      "Paul Walker",
+      "Dominic Toretto",
+      "Brian O'Conner"
+    ],
+    "aliases": [
+      "Fast and Furious",
+      "Rápidos y furiosos"
+    ],
+    "tags": [
+      "2000s",
+      "accion",
+      "saga"
+    ],
+    "clips": {
+      "music": {
+        "type": "youtube",
+        "videoId": "RYnFIRc0k6E",
+        "at": 40
+      },
+      "scene": {
+        "type": "youtube",
+        "videoId": "NQFvz6wyzGU",
+        "at": 87
+      },
+      "famous": {
+        "type": "youtube",
+        "videoId": "NQFvz6wyzGU",
+        "at": 251
+      }
+    },
+    "clues": {
+      "text": {
+        "es": "Un policía infiltrado corre picadas y se encariña con la familia que tiene que investigar.",
+        "en": "An undercover cop street-races and grows fond of the family he's meant to investigate."
+      },
+      "titlePic": {
+        "emoji": "🏎️💨😡",
+        "images": []
+      }
+    }
+  },
+  {
+    "id": "shrek",
+    "kind": "movie",
+    "title": "Shrek",
+    "originalTitle": "Shrek",
+    "year": 2001,
+    "country": "US",
+    "cast": [
+      "Shrek",
+      "Burro",
+      "Fiona",
+      "Donkey",
+      "Mike Myers",
+      "Eddie Murphy"
+    ],
+    "aliases": [],
+    "tags": [
+      "2000s",
+      "animada"
+    ],
+    "clips": {
+      "music": {
+        "type": "youtube",
+        "videoId": "L_jWHffIx5E",
+        "at": 40
+      },
+      "scene": {
+        "type": "youtube",
+        "videoId": "em9lziI07M4",
+        "at": 49
+      },
+      "famous": {
+        "type": "youtube",
+        "videoId": "em9lziI07M4",
+        "at": 98
+      }
+    },
+    "clues": {
+      "text": {
+        "es": "Para recuperar su pantano, alguien poco sociable acepta rescatar a una princesa que guarda un secreto.",
+        "en": "To get his swamp back, someone unsociable agrees to rescue a princess with a secret."
+      },
+      "titlePic": {
+        "emoji": "🟢👹🫏",
+        "images": []
+      }
+    }
+  },
+  {
+    "id": "hombre-arana",
+    "kind": "movie",
+    "title": "El Hombre Araña",
+    "originalTitle": "Spider-Man",
+    "year": 2002,
+    "country": "US",
+    "cast": [
+      "Tobey Maguire",
+      "Peter Parker",
+      "Kirsten Dunst",
+      "Willem Dafoe",
+      "Mary Jane"
+    ],
+    "aliases": [
+      "Spiderman",
+      "Hombre Araña"
+    ],
+    "tags": [
+      "2000s",
+      "superheroes"
+    ],
+    "clips": {
+      "music": {
+        "type": "youtube",
+        "videoId": "Xke6p-LJSlY",
+        "at": 40
+      },
+      "scene": {
+        "type": "youtube",
+        "videoId": "aBpwrORhKWU",
+        "at": 41
+      },
+      "famous": {
+        "type": "youtube",
+        "videoId": "aBpwrORhKWU",
+        "at": 112
+      }
+    },
+    "clues": {
+      "text": {
+        "es": "Una excursión del colegio, una picadura y un tío que le habla de la responsabilidad.",
+        "en": "A school trip, a bite, and an uncle who talks to him about responsibility."
+      },
+      "titlePic": {
+        "emoji": "🕷️🧑🏙️",
+        "images": []
+      }
+    }
+  },
+  {
+    "id": "buscando-a-nemo",
+    "kind": "movie",
+    "title": "Buscando a Nemo",
+    "originalTitle": "Finding Nemo",
+    "year": 2003,
+    "country": "US",
+    "cast": [
+      "Nemo",
+      "Dory",
+      "Marlin",
+      "Ellen DeGeneres"
+    ],
+    "aliases": [],
+    "tags": [
+      "2000s",
+      "animada",
+      "disney"
+    ],
+    "clips": {
+      "music": {
+        "type": "youtube",
+        "videoId": "sKljOD5B71k",
+        "at": 10
+      },
+      "scene": {
+        "type": "youtube",
+        "videoId": "y9FGsJ3PYVw",
+        "at": 35
+      },
+      "famous": {
+        "type": "youtube",
+        "videoId": "y9FGsJ3PYVw",
+        "at": 50
+      }
+    },
+    "clues": {
+      "text": {
+        "es": "Un padre miedoso cruza medio océano con una compañera que se olvida de todo.",
+        "en": "An anxious father crosses half an ocean with a companion who forgets everything."
+      },
+      "titlePic": {
+        "emoji": "🐠🔍🌊",
+        "images": []
+      }
+    }
+  },
+  {
+    "id": "kill-bill",
+    "kind": "movie",
+    "title": "Kill Bill: La venganza",
+    "originalTitle": "Kill Bill: Vol. 1",
+    "year": 2003,
+    "country": "US",
+    "cast": [
+      "Uma Thurman",
+      "Lucy Liu",
+      "La novia",
+      "Beatrix Kiddo"
+    ],
+    "aliases": [
+      "Kill Bill",
+      "Kill Bill Vol 1"
+    ],
+    "tags": [
+      "2000s",
+      "tarantino",
+      "accion"
+    ],
+    "clips": {
+      "music": {
+        "type": "youtube",
+        "videoId": "ebMrRxK5S3U",
+        "at": 1
+      },
+      "scene": {
+        "type": "youtube",
+        "videoId": "fWqnZTTRkm4",
+        "at": 41
+      },
+      "famous": {
+        "type": "youtube",
+        "videoId": "fWqnZTTRkm4",
+        "at": 81
+      }
+    },
+    "clues": {
+      "text": {
+        "es": "Se despierta después de cuatro años en coma y hace una lista con cinco nombres.",
+        "en": "She wakes up after four years in a coma and writes a list of five names."
+      },
+      "titlePic": {
+        "emoji": "👰⚔️💛",
+        "images": []
+      }
+    }
+  },
+  {
+    "id": "piratas-del-caribe",
+    "kind": "movie",
+    "title": "Piratas del Caribe: La maldición del Perla Negra",
+    "originalTitle": "Pirates of the Caribbean: The Curse of the Black Pearl",
+    "year": 2003,
+    "country": "US",
+    "cast": [
+      "Johnny Depp",
+      "Jack Sparrow",
+      "Orlando Bloom",
+      "Keira Knightley"
+    ],
+    "aliases": [
+      "Piratas del Caribe",
+      "Pirates of the Caribbean",
+      "La maldición del Perla Negra"
+    ],
+    "tags": [
+      "2000s",
+      "aventura",
+      "saga",
+      "disney"
+    ],
+    "clips": {
+      "music": {
+        "type": "youtube",
+        "videoId": "BuYf0taXoNw",
+        "at": 1
+      },
+      "scene": {
+        "type": "youtube",
+        "videoId": "LkWQvzrv6gI",
+        "at": 26
+      },
+      "famous": {
+        "type": "youtube",
+        "videoId": "LkWQvzrv6gI",
+        "at": 53
+      }
+    },
+    "clues": {
+      "text": {
+        "es": "Un capitán sin barco llega a puerto justo cuando el suyo se hunde.",
+        "en": "A captain without a ship steps onto the dock just as his boat goes under."
+      },
+      "titlePic": {
+        "emoji": "🏴‍☠️🌊💀",
+        "images": []
+      }
+    }
+  },
+  {
+    "id": "luna-de-avellaneda",
+    "kind": "movie",
+    "title": "Luna de Avellaneda",
+    "originalTitle": "Luna de Avellaneda",
+    "year": 2004,
+    "country": "AR",
+    "cast": [
+      "Ricardo Darín",
+      "Mercedes Morán",
+      "Eduardo Blanco",
+      "Valeria Bertuccelli"
+    ],
+    "aliases": [
+      "Avellaneda's Moon"
+    ],
+    "tags": [
+      "2000s",
+      "argentina",
+      "drama"
+    ],
+    "clips": {
+      "music": {
+        "type": "youtube",
+        "videoId": "iiI-sL1gY6U",
+        "at": 15
+      },
+      "scene": {
+        "type": "youtube",
+        "videoId": "KjaQ7zEpu2o",
+        "at": 26
+      },
+      "famous": {
+        "type": "youtube",
+        "videoId": "KjaQ7zEpu2o",
+        "at": 53
+      }
+    },
+    "clues": {
+      "text": {
+        "es": "Un tipo que nació en pleno baile de carnaval pelea para que no vendan el club del barrio.",
+        "en": "A man born during a carnival dance fights to stop his neighbourhood club being sold."
+      },
+      "titlePic": {
+        "emoji": "🌙🏀🏛️",
+        "images": []
+      }
+    }
+  },
+  {
+    "id": "caballero-de-la-noche",
+    "kind": "movie",
+    "title": "Batman: El caballero de la noche",
+    "originalTitle": "The Dark Knight",
+    "year": 2008,
+    "country": "US",
+    "cast": [
+      "Heath Ledger",
+      "Christian Bale",
+      "Guasón",
+      "Joker",
+      "Batman"
+    ],
+    "aliases": [
+      "El caballero de la noche",
+      "Dark Knight"
+    ],
+    "tags": [
+      "2000s",
+      "superheroes"
+    ],
+    "clips": {
+      "music": {
+        "type": "youtube",
+        "videoId": "KjShkVqz2a4",
+        "at": 200
+      },
+      "scene": {
+        "type": "youtube",
+        "videoId": "ppOVLojanC8",
+        "at": 45
+      },
+      "famous": {
+        "type": "youtube",
+        "videoId": "ppOVLojanC8",
+        "at": 90
+      }
+    },
+    "clues": {
+      "text": {
+        "es": "Un criminal que no quiere plata sino caos pone a prueba al vigilante de la ciudad.",
+        "en": "A criminal who wants chaos, not money, puts the city's vigilante to the test."
+      },
+      "titlePic": {
+        "emoji": "🦇🃏🌃",
+        "images": []
+      }
+    }
+  },
+  {
+    "id": "crepusculo",
+    "kind": "movie",
+    "title": "Crepúsculo",
+    "originalTitle": "Twilight",
+    "year": 2008,
+    "country": "US",
+    "cast": [
+      "Kristen Stewart",
+      "Robert Pattinson",
+      "Bella",
+      "Edward"
+    ],
+    "aliases": [
+      "Twilight"
+    ],
+    "tags": [
+      "2000s",
+      "romance",
+      "saga"
+    ],
+    "clips": {
+      "music": {
+        "type": "youtube",
+        "videoId": "Xsp3_a-PMTw",
+        "at": 2
+      },
+      "scene": {
+        "type": "youtube",
+        "videoId": "qhDPJ7ozL6s",
+        "at": 36
+      },
+      "famous": {
+        "type": "youtube",
+        "videoId": "qhDPJ7ozL6s",
+        "at": 72
+      }
+    },
+    "clues": {
+      "text": {
+        "es": "Una chica se muda a un pueblo lluvioso y su compañero de laboratorio nunca almuerza.",
+        "en": "A girl moves to a rainy town where her lab partner never eats lunch."
+      },
+      "titlePic": {
+        "emoji": "🧛🍎🌲",
+        "images": []
+      }
+    }
+  },
+  {
+    "id": "novio-para-mi-mujer",
+    "kind": "movie",
+    "title": "Un novio para mi mujer",
+    "originalTitle": "Un novio para mi mujer",
+    "year": 2008,
+    "country": "AR",
+    "cast": [
+      "Adrián Suar",
+      "Valeria Bertuccelli",
+      "Gabriel Goity",
+      "El Tenso",
+      "Tana Ferro"
+    ],
+    "aliases": [
+      "La Tana Ferro"
+    ],
+    "tags": [
+      "2000s",
+      "argentina",
+      "comedia"
+    ],
+    "clips": {
+      "music": {
+        "type": "youtube",
+        "videoId": "YvROAXpm2L8",
+        "at": 20
+      },
+      "scene": {
+        "type": "youtube",
+        "videoId": "qOUSl8tGU2k",
+        "at": 26
+      },
+      "famous": {
+        "type": "youtube",
+        "videoId": "qOUSl8tGU2k",
+        "at": 52
+      }
+    },
+    "clues": {
+      "text": {
+        "es": "No se anima a separarse, así que contrata a un seductor para que ella lo deje.",
+        "en": "He can't bring himself to break up, so he hires a seducer to make her leave him."
+      },
+      "titlePic": {
+        "emoji": "🤵‍♂️🔁👩",
+        "images": []
+      }
+    }
+  },
+  {
+    "id": "avatar",
+    "kind": "movie",
+    "title": "Avatar",
+    "originalTitle": "Avatar",
+    "year": 2009,
+    "country": "US",
+    "cast": [
+      "Sam Worthington",
+      "Zoe Saldaña",
+      "Jake Sully",
+      "Neytiri"
+    ],
+    "aliases": [],
+    "tags": [
+      "2000s",
+      "scifi"
+    ],
+    "clips": {
+      "music": {
+        "type": "youtube",
+        "videoId": "5yR3jP_OxUU",
+        "at": 200
+      },
+      "scene": {
+        "type": "youtube",
+        "videoId": "dULrAcg3R-Y",
+        "at": 50
+      },
+      "famous": {
+        "type": "youtube",
+        "videoId": "dULrAcg3R-Y",
+        "at": 100
+      }
+    },
+    "clues": {
+      "text": {
+        "es": "Un exmarine en silla de ruedas vuelve a caminar en otro cuerpo, a años luz de su casa.",
+        "en": "An ex-marine in a wheelchair walks again in another body, light years from home."
+      },
+      "titlePic": {
+        "emoji": "🔵🌳🏹",
+        "images": []
+      }
+    }
+  },
+  {
+    "id": "secreto-de-sus-ojos",
+    "kind": "movie",
+    "title": "El secreto de sus ojos",
+    "originalTitle": "El secreto de sus ojos",
+    "year": 2009,
+    "country": "AR",
+    "cast": [
+      "Ricardo Darín",
+      "Soledad Villamil",
+      "Guillermo Francella",
+      "Sandoval",
+      "Espósito"
+    ],
+    "aliases": [
+      "The Secret in Their Eyes"
+    ],
+    "tags": [
+      "2000s",
+      "argentina",
+      "suspenso"
+    ],
+    "clips": {
+      "music": {
+        "type": "youtube",
+        "videoId": "LOV8Q80RFvA",
+        "at": 30
+      },
+      "scene": {
+        "type": "youtube",
+        "videoId": "0p9oxE3Zqpg",
+        "at": 75
+      },
+      "famous": {
+        "type": "youtube",
+        "videoId": "0p9oxE3Zqpg",
+        "at": 150
+      }
+    },
+    "clues": {
+      "text": {
+        "es": "Un empleado judicial jubilado escribe una novela sobre el caso que nunca pudo soltar. A la máquina le falta una letra.",
+        "en": "A retired court clerk writes a novel about the case he never let go of. The typewriter is missing a letter."
+      },
+      "titlePic": {
+        "emoji": "🤫👀⚖️",
+        "images": []
+      }
+    }
+  },
+  {
+    "id": "que-paso-ayer",
+    "kind": "movie",
+    "title": "¿Qué pasó ayer?",
+    "originalTitle": "The Hangover",
+    "year": 2009,
+    "country": "US",
+    "cast": [
+      "Bradley Cooper",
+      "Zach Galifianakis",
+      "Ed Helms",
+      "Alan"
+    ],
+    "aliases": [
+      "Hangover"
+    ],
+    "tags": [
+      "2000s",
+      "comedia"
+    ],
+    "clips": {
+      "music": {
+        "type": "youtube",
+        "videoId": "ojULkWEUsPs",
+        "at": 17
+      },
+      "scene": {
+        "type": "youtube",
+        "videoId": "DdNfSuTpDbA",
+        "at": 30
+      },
+      "famous": {
+        "type": "youtube",
+        "videoId": "DdNfSuTpDbA",
+        "at": 61
+      }
+    },
+    "clues": {
+      "text": {
+        "es": "Tres amigos amanecen con un tigre en el baño, un bebé en el placard y sin el novio.",
+        "en": "Three friends wake up with a tiger in the bathroom, a baby in the closet and no groom."
+      },
+      "titlePic": {
+        "emoji": "🍻🐯👶",
+        "images": []
+      }
+    }
+  },
+  {
+    "id": "el-origen",
+    "kind": "movie",
+    "title": "El origen",
+    "originalTitle": "Inception",
+    "year": 2010,
+    "country": "US",
+    "cast": [
+      "Leonardo DiCaprio",
+      "Elliot Page",
+      "Cobb",
+      "Tom Hardy"
+    ],
+    "aliases": [],
+    "tags": [
+      "2010s",
+      "scifi"
+    ],
+    "clips": {
+      "music": {
+        "type": "youtube",
+        "videoId": "c56t7upa8Bk",
+        "at": 185
+      },
+      "scene": {
+        "type": "youtube",
+        "videoId": "X-KDt-G1pJ0",
+        "at": 34
+      },
+      "famous": {
+        "type": "youtube",
+        "videoId": "X-KDt-G1pJ0",
+        "at": 51
+      }
+    },
+    "clues": {
+      "text": {
+        "es": "Una banda no roba plata: entra a dormir con alguien para dejarle una idea.",
+        "en": "This crew doesn't steal money: they fall asleep with someone to leave an idea behind."
+      },
+      "titlePic": {
+        "emoji": "😴🌀🏙️",
+        "images": []
+      }
+    }
+  },
+  {
+    "id": "mi-villano-favorito",
+    "kind": "movie",
+    "title": "Mi villano favorito",
+    "originalTitle": "Despicable Me",
+    "year": 2010,
+    "country": "US",
+    "cast": [
+      "Gru",
+      "Minions",
+      "Steve Carell",
+      "Agnes"
+    ],
+    "aliases": [
+      "Gru mi villano favorito"
+    ],
+    "tags": [
+      "2010s",
+      "animada"
+    ],
+    "clips": {
+      "music": {
+        "type": "youtube",
+        "videoId": "SjRu6QwuImg",
+        "at": 20
+      },
+      "scene": {
+        "type": "youtube",
+        "videoId": "82utG7Q3G_k",
+        "at": 24
+      },
+      "famous": {
+        "type": "youtube",
+        "videoId": "82utG7Q3G_k",
+        "at": 38
+      }
+    },
+    "clues": {
+      "text": {
+        "es": "Un hombre malo adopta a tres nenas como parte de su plan para robar la Luna.",
+        "en": "A bad man adopts three girls as part of his plan to steal the Moon."
+      },
+      "titlePic": {
+        "emoji": "🦹‍♂️🍌👧",
+        "images": []
+      }
+    }
+  },
+  {
+    "id": "frozen",
+    "kind": "movie",
+    "title": "Frozen: Una aventura congelada",
+    "originalTitle": "Frozen",
+    "year": 2013,
+    "country": "US",
+    "cast": [
+      "Elsa",
+      "Anna",
+      "Olaf",
+      "Idina Menzel"
+    ],
+    "aliases": [
+      "Frozen",
+      "Frozen una aventura congelada"
+    ],
+    "tags": [
+      "2010s",
+      "animada",
+      "disney"
+    ],
+    "clips": {
+      "music": {
+        "type": "youtube",
+        "videoId": "L0MK7qz13bU",
+        "at": 60
+      },
+      "scene": {
+        "type": "youtube",
+        "videoId": "YVVTZgwYwVo",
+        "at": 56
+      },
+      "famous": {
+        "type": "youtube",
+        "videoId": "YVVTZgwYwVo",
+        "at": 113
+      }
+    },
+    "clues": {
+      "text": {
+        "es": "Una reina huye a la montaña el día de su coronación y su hermana sale a buscarla.",
+        "en": "A queen flees to the mountains on coronation day and her sister goes after her."
+      },
+      "titlePic": {
+        "emoji": "❄️👸⛄",
+        "images": []
+      }
+    }
+  },
+  {
+    "id": "metegol",
+    "kind": "movie",
+    "title": "Metegol",
+    "originalTitle": "Metegol",
+    "year": 2013,
+    "country": "AR",
+    "cast": [
+      "Amadeo",
+      "Capi",
+      "Beto",
+      "Pablo Rago"
+    ],
+    "aliases": [
+      "Underdogs",
+      "Futbolín",
+      "The Unbeatables"
+    ],
+    "tags": [
+      "2010s",
+      "argentina",
+      "animada",
+      "deporte"
+    ],
+    "clips": {
+      "music": {
+        "type": "youtube",
+        "videoId": "R2FqwAPxG3k",
+        "at": 10
+      },
+      "scene": {
+        "type": "youtube",
+        "videoId": "A1rBLosVvGY",
+        "at": 33
+      },
+      "famous": {
+        "type": "youtube",
+        "videoId": "A1rBLosVvGY",
+        "at": 66
+      }
+    },
+    "clues": {
+      "text": {
+        "es": "Un tímido empleado de bar recibe ayuda de once jugadores de plomo.",
+        "en": "A shy bar worker gets help from eleven players made of lead."
+      },
+      "titlePic": {
+        "emoji": "⚽🪵👨‍🌾",
+        "images": []
+      }
+    }
+  },
+  {
+    "id": "interestelar",
+    "kind": "movie",
+    "title": "Interestelar",
+    "originalTitle": "Interstellar",
+    "year": 2014,
+    "country": "US",
+    "cast": [
+      "Matthew McConaughey",
+      "Anne Hathaway",
+      "Cooper",
+      "Murph"
+    ],
+    "aliases": [
+      "Interstellar"
+    ],
+    "tags": [
+      "2010s",
+      "scifi"
+    ],
+    "clips": {
+      "music": {
+        "type": "youtube",
+        "videoId": "JuSsvM8B4Jc",
+        "at": 30
+      },
+      "scene": {
+        "type": "youtube",
+        "videoId": "v2H1s9gj5DA",
+        "at": 107
+      },
+      "famous": {
+        "type": "youtube",
+        "videoId": "v2H1s9gj5DA",
+        "at": 128
+      }
+    },
+    "clues": {
+      "text": {
+        "es": "Un piloto que siembra maíz deja a su hija para buscar otro hogar. Una hora allá son siete años acá.",
+        "en": "A pilot turned corn farmer leaves his daughter to find a new home. One hour there is seven years here."
+      },
+      "titlePic": {
+        "emoji": "🚀🌽🕳️",
+        "images": []
+      }
+    }
+  },
+  {
+    "id": "relatos-salvajes",
+    "kind": "movie",
+    "title": "Relatos salvajes",
+    "originalTitle": "Relatos salvajes",
+    "year": 2014,
+    "country": "AR",
+    "cast": [
+      "Ricardo Darín",
+      "Oscar Martínez",
+      "Érica Rivas",
+      "Leonardo Sbaraglia",
+      "Bombita",
+      "Darío Grandinetti",
+      "Rita Cortese"
+    ],
+    "aliases": [
+      "Wild Tales"
+    ],
+    "tags": [
+      "2010s",
+      "argentina",
+      "comedia"
+    ],
+    "clips": {
+      "music": {
+        "type": "youtube",
+        "videoId": "_ueDO0HpCQw",
+        "at": 5
+      },
+      "scene": {
+        "type": "youtube",
+        "videoId": "fwvUt5xKuDQ",
+        "at": 46
+      },
+      "famous": {
+        "type": "youtube",
+        "videoId": "fwvUt5xKuDQ",
+        "at": 93
+      }
+    },
+    "clues": {
+      "text": {
+        "es": "Seis historias de gente que pierde el control: un avión, una ruta, una grúa, un casamiento.",
+        "en": "Six stories of people losing control: a plane, a highway, a tow truck, a wedding."
+      },
+      "titlePic": {
+        "emoji": "💣👰🚗",
+        "images": []
+      }
+    }
+  },
+  {
+    "id": "el-clan",
+    "kind": "movie",
+    "title": "El clan",
+    "originalTitle": "El clan",
+    "year": 2015,
+    "country": "AR",
+    "cast": [
+      "Guillermo Francella",
+      "Peter Lanzani",
+      "Arquímedes Puccio",
+      "Alejandro Puccio"
+    ],
+    "aliases": [
+      "The Clan"
+    ],
+    "tags": [
+      "2010s",
+      "argentina",
+      "crimen"
+    ],
+    "clips": {
+      "music": {
+        "type": "youtube",
+        "videoId": "TYIl6n_SRCI",
+        "at": 15
+      },
+      "scene": {
+        "type": "youtube",
+        "videoId": "YhezuQ4WtYE",
+        "at": 35
+      },
+      "famous": {
+        "type": "youtube",
+        "videoId": "YhezuQ4WtYE",
+        "at": 86
+      }
+    },
+    "clues": {
+      "text": {
+        "es": "Una familia de San Isidro reza antes de cenar mientras alguien grita en el sótano.",
+        "en": "A family in a wealthy suburb says grace while someone screams in the basement."
+      },
+      "titlePic": {
+        "emoji": "👨‍👩‍👦🏉🔒",
+        "images": []
+      }
+    }
+  },
+  {
+    "id": "intensamente",
+    "kind": "movie",
+    "title": "Intensa Mente",
+    "originalTitle": "Inside Out",
+    "year": 2015,
+    "country": "US",
+    "cast": [
+      "Alegría",
+      "Tristeza",
+      "Riley",
+      "Furia"
+    ],
+    "aliases": [
+      "Intensamente",
+      "Inside Out"
+    ],
+    "tags": [
+      "2010s",
+      "animada",
+      "disney"
+    ],
+    "clips": {
+      "music": {
+        "type": "youtube",
+        "videoId": "32lI1Z1MBx0",
+        "at": 5
+      },
+      "scene": {
+        "type": "youtube",
+        "videoId": "JhAzwl6pWq0",
+        "at": 36
+      },
+      "famous": {
+        "type": "youtube",
+        "videoId": "JhAzwl6pWq0",
+        "at": 72
+      }
+    },
+    "clues": {
+      "text": {
+        "es": "Una mudanza a San Francisco vista desde adentro de la cabeza de una nena de 11 años.",
+        "en": "A move to San Francisco, seen from inside an 11-year-old girl's head."
+      },
+      "titlePic": {
+        "emoji": "😄😢🧠",
+        "images": []
+      }
+    }
+  },
+  {
+    "id": "la-la-land",
+    "kind": "movie",
+    "title": "La La Land",
+    "originalTitle": "La La Land",
+    "year": 2016,
+    "country": "US",
+    "cast": [
+      "Emma Stone",
+      "Ryan Gosling",
+      "Mia",
+      "Sebastian"
+    ],
+    "aliases": [
+      "La La Land: Una historia de amor"
+    ],
+    "tags": [
+      "2010s",
+      "musical",
+      "romance"
+    ],
+    "clips": {
+      "music": {
+        "type": "youtube",
+        "videoId": "8zscp5a7gk0",
+        "at": 20
+      },
+      "scene": {
+        "type": "youtube",
+        "videoId": "_8w9rOpV3gc",
+        "at": 56
+      },
+      "famous": {
+        "type": "youtube",
+        "videoId": "_8w9rOpV3gc",
+        "at": 126
+      }
+    },
+    "clues": {
+      "text": {
+        "es": "Una actriz que sirve café y un pianista de jazz se cruzan en un embotellamiento.",
+        "en": "An actress who serves coffee and a jazz pianist cross paths in a traffic jam."
+      },
+      "titlePic": {
+        "emoji": "💛💃🎹",
+        "images": []
+      }
+    }
+  },
+  {
+    "id": "coco",
+    "kind": "movie",
+    "title": "Coco",
+    "originalTitle": "Coco",
+    "year": 2017,
+    "country": "US",
+    "cast": [
+      "Miguel",
+      "Héctor",
+      "Gael García Bernal"
+    ],
+    "aliases": [],
+    "tags": [
+      "2010s",
+      "animada",
+      "disney"
+    ],
+    "clips": {
+      "music": {
+        "type": "youtube",
+        "videoId": "E7VPdpEV1m0",
+        "at": 30
+      },
+      "scene": {
+        "type": "youtube",
+        "videoId": "xYUw8ESMXoc",
+        "at": 72,
+        "zoom": 1.35
+      },
+      "famous": {
+        "type": "youtube",
+        "videoId": "xYUw8ESMXoc",
+        "at": 144,
+        "zoom": 1.35
+      }
+    },
+    "clues": {
+      "text": {
+        "es": "En una familia de zapateros la música está prohibida. Un chico agarra una guitarra la noche menos indicada.",
+        "en": "Music is banned in a family of shoemakers. A boy picks up a guitar on the wrong night."
+      },
+      "titlePic": {
+        "emoji": "💀🎸🌼",
+        "images": []
+      }
+    }
+  },
+  {
+    "id": "it",
+    "kind": "movie",
+    "title": "It",
+    "originalTitle": "It",
+    "year": 2017,
+    "country": "US",
+    "cast": [
+      "Pennywise",
+      "Bill Skarsgård",
+      "Finn Wolfhard"
+    ],
+    "aliases": [
+      "Eso",
+      "It Eso"
+    ],
+    "tags": [
+      "2010s",
+      "terror"
+    ],
+    "clips": {
+      "music": {
+        "type": "youtube",
+        "videoId": "y6lQMPE6MVE",
+        "at": 20
+      },
+      "scene": {
+        "type": "youtube",
+        "videoId": "I0J9GC4gHFc",
+        "at": 399
+      },
+      "famous": {
+        "type": "youtube",
+        "videoId": "I0J9GC4gHFc",
+        "at": 490
+      }
+    },
+    "clues": {
+      "text": {
+        "es": "Un nene corre detrás de su barquito de papel hasta una alcantarilla.",
+        "en": "A boy chases his paper boat to a storm drain."
+      },
+      "titlePic": {
+        "emoji": "🤡🎈⛈️",
+        "images": []
+      }
+    }
+  },
+  {
+    "id": "avengers-endgame",
+    "kind": "movie",
+    "title": "Avengers: Endgame",
+    "originalTitle": "Avengers: Endgame",
+    "year": 2019,
+    "country": "US",
+    "cast": [
+      "Robert Downey Jr.",
+      "Chris Evans",
+      "Tony Stark",
+      "Iron Man",
+      "Capitán América",
+      "Thanos",
+      "Thor"
+    ],
+    "aliases": [
+      "Endgame",
+      "Avengers 4",
+      "Los Vengadores Endgame"
+    ],
+    "tags": [
+      "2010s",
+      "superheroes",
+      "saga"
+    ],
+    "clips": {
+      "music": {
+        "type": "youtube",
+        "videoId": "F_mhWxOjxp4",
+        "at": 110
+      },
+      "scene": {
+        "type": "youtube",
+        "videoId": "4WGMhicoCa8",
+        "at": 58
+      },
+      "famous": {
+        "type": "youtube",
+        "videoId": "4WGMhicoCa8",
+        "at": 116
+      }
+    },
+    "clues": {
+      "text": {
+        "es": "Cinco años después de perder a la mitad del mundo, los que quedaron planean un robo en el tiempo.",
+        "en": "Five years after losing half the world, those left behind plan a heist through time."
+      },
+      "titlePic": {
+        "emoji": "🧤💎⏳",
+        "images": []
+      }
+    }
+  },
+  {
+    "id": "guason",
+    "kind": "movie",
+    "title": "Guasón",
+    "originalTitle": "Joker",
+    "year": 2019,
+    "country": "US",
+    "cast": [
+      "Joaquin Phoenix",
+      "Arthur Fleck",
+      "Robert De Niro"
+    ],
+    "aliases": [
+      "El Guasón"
+    ],
+    "tags": [
+      "2010s",
+      "drama"
+    ],
+    "clips": {
+      "music": {
+        "type": "youtube",
+        "videoId": "8z5-Wum2enQ",
+        "at": 10
+      },
+      "scene": {
+        "type": "youtube",
+        "videoId": "Tl5zk46i0Bs",
+        "at": 14,
+        "zoom": 1.15
+      },
+      "famous": {
+        "type": "youtube",
+        "videoId": "Tl5zk46i0Bs",
+        "at": 27,
+        "zoom": 1.15
+      }
+    },
+    "clues": {
+      "text": {
+        "es": "Un payaso de alquiler que cuida a su mamá sueña con ir al programa que mira todas las noches.",
+        "en": "A clown for hire who cares for his mother dreams of being on the show he watches every night."
+      },
+      "titlePic": {
+        "emoji": "🤡🪜🚬",
+        "images": []
+      }
+    }
+  },
+  {
+    "id": "odisea-de-los-giles",
+    "kind": "movie",
+    "title": "La odisea de los giles",
+    "originalTitle": "La odisea de los giles",
+    "year": 2019,
+    "country": "AR",
+    "cast": [
+      "Ricardo Darín",
+      "Luis Brandoni",
+      "Chino Darín",
+      "Verónica Llinás"
+    ],
+    "aliases": [
+      "Heroic Losers"
+    ],
+    "tags": [
+      "2010s",
+      "argentina",
+      "comedia"
+    ],
+    "clips": {
+      "music": {
+        "type": "youtube",
+        "videoId": "_K1FXcYjBdY",
+        "at": 40
+      },
+      "scene": {
+        "type": "youtube",
+        "videoId": "Hp31bxv-AQQ",
+        "at": 28
+      },
+      "famous": {
+        "type": "youtube",
+        "videoId": "Hp31bxv-AQQ",
+        "at": 56
+      }
+    },
+    "clues": {
+      "text": {
+        "es": "En un pueblo juntan sus ahorros para una acopiadora. Los depositan en el banco en diciembre de 2001.",
+        "en": "Villagers pool their savings for a grain silo. They put it in the bank in December 2001."
+      },
+      "titlePic": {
+        "emoji": "🌾💰⚡",
+        "images": []
+      }
+    }
+  },
+  {
+    "id": "robo-del-siglo",
+    "kind": "movie",
+    "title": "El robo del siglo",
+    "originalTitle": "El robo del siglo",
+    "year": 2020,
+    "country": "AR",
+    "cast": [
+      "Guillermo Francella",
+      "Diego Peretti",
+      "Mario Vitette",
+      "Fernando Araujo"
+    ],
+    "aliases": [
+      "The Heist of the Century"
+    ],
+    "tags": [
+      "2020s",
+      "argentina",
+      "crimen"
+    ],
+    "clips": {
+      "music": {
+        "type": "youtube",
+        "videoId": "vQjgKIzrQG8",
+        "at": 20
+      },
+      "scene": {
+        "type": "youtube",
+        "videoId": "rLk1KkEul3I",
+        "at": 61
+      },
+      "famous": {
+        "type": "youtube",
+        "videoId": "rLk1KkEul3I",
+        "at": 91
+      }
+    },
+    "clues": {
+      "text": {
+        "es": "Toman un banco en Acassuso con armas de juguete, piden pizzas y se van en gomón.",
+        "en": "They take over a bank with toy guns, order pizza and leave in a dinghy."
+      },
+      "titlePic": {
+        "emoji": "🏦🚣💰",
+        "images": []
+      }
+    }
+  },
+  {
+    "id": "argentina-1985",
+    "kind": "movie",
+    "title": "Argentina, 1985",
+    "originalTitle": "Argentina, 1985",
+    "year": 2022,
+    "country": "AR",
+    "cast": [
+      "Ricardo Darín",
+      "Peter Lanzani",
+      "Strassera",
+      "Moreno Ocampo"
+    ],
+    "aliases": [
+      "Argentina 1985"
+    ],
+    "tags": [
+      "2020s",
+      "argentina",
+      "drama"
+    ],
+    "clips": {
+      "music": {
+        "type": "youtube",
+        "videoId": "bjPp4ryQScs",
+        "at": 20
+      },
+      "scene": {
+        "type": "youtube",
+        "videoId": "EDK2FtU5oxg",
+        "at": 35
+      },
+      "famous": {
+        "type": "youtube",
+        "videoId": "EDK2FtU5oxg",
+        "at": 106
+      }
+    },
+    "clues": {
+      "text": {
+        "es": "Un fiscal con pocas ganas arma un equipo de pibes sin experiencia para el juicio más importante del país.",
+        "en": "A reluctant prosecutor builds a team of inexperienced kids for the most important trial in the country."
+      },
+      "titlePic": {
+        "emoji": "🇦🇷⚖️📜",
+        "images": []
+      }
+    }
+  },
+  {
+    "id": "top-gun-maverick",
+    "kind": "movie",
+    "title": "Top Gun: Maverick",
+    "originalTitle": "Top Gun: Maverick",
+    "year": 2022,
+    "country": "US",
+    "cast": [
+      "Tom Cruise",
+      "Miles Teller",
+      "Maverick",
+      "Rooster"
+    ],
+    "aliases": [
+      "Top Gun 2",
+      "Top Gun"
+    ],
+    "tags": [
+      "2020s",
+      "accion"
+    ],
+    "clips": {
+      "music": {
+        "type": "youtube",
+        "videoId": "xeQUxNf3G6k",
+        "at": 60
+      },
+      "scene": {
+        "type": "youtube",
+        "videoId": "IXbnzEHZDPg",
+        "at": 48
+      },
+      "famous": {
+        "type": "youtube",
+        "videoId": "IXbnzEHZDPg",
+        "at": 96
+      }
+    },
+    "clues": {
+      "text": {
+        "es": "Más de treinta años después, un piloto que nunca ascendió vuelve a la escuela como instructor.",
+        "en": "Over thirty years on, a pilot who never got promoted returns to the school as a teacher."
+      },
+      "titlePic": {
+        "emoji": "✈️🕶️🏖️",
+        "images": []
+      }
+    }
+  },
+  {
+    "id": "barbie",
+    "kind": "movie",
+    "title": "Barbie",
+    "originalTitle": "Barbie",
+    "year": 2023,
+    "country": "US",
+    "cast": [
+      "Margot Robbie",
+      "Ryan Gosling",
+      "Ken"
+    ],
+    "aliases": [],
+    "tags": [
+      "2020s",
+      "comedia"
+    ],
+    "clips": {
+      "music": {
+        "type": "youtube",
+        "videoId": "OiC1rgCPmUQ",
+        "at": 30
+      },
+      "scene": {
+        "type": "youtube",
+        "videoId": "1TgNVNoxPw8",
+        "at": 77
+      },
+      "famous": {
+        "type": "youtube",
+        "videoId": "1TgNVNoxPw8",
+        "at": 99
+      }
+    },
+    "clues": {
+      "text": {
+        "es": "En un mundo perfecto, a alguien se le apoyan los talones en el piso y tiene que viajar al mundo real.",
+        "en": "In a perfect world, someone's heels touch the ground and she has to visit the real one."
+      },
+      "titlePic": {
+        "emoji": "👱‍♀️🩷👠",
+        "images": []
+      }
+    }
+  },
+  {
+    "id": "sociedad-de-la-nieve",
+    "kind": "movie",
+    "title": "La sociedad de la nieve",
+    "originalTitle": "La sociedad de la nieve",
+    "year": 2023,
+    "country": "ES",
+    "cast": [
+      "Enzo Vogrincic",
+      "Agustín Pardella",
+      "Matías Recalt",
+      "Numa",
+      "Nando Parrado",
+      "Roberto Canessa"
+    ],
+    "aliases": [
+      "Society of the Snow"
+    ],
+    "tags": [
+      "2020s",
+      "drama"
+    ],
+    "clips": {
+      "music": {
+        "type": "youtube",
+        "videoId": "SliN5oTlY44",
+        "at": 60
+      },
+      "scene": {
+        "type": "youtube",
+        "videoId": "23V2CLZJr3E",
+        "at": 61,
+        "zoom": 1.35
+      },
+      "famous": {
+        "type": "youtube",
+        "videoId": "23V2CLZJr3E",
+        "at": 95,
+        "zoom": 1.35
+      }
+    },
+    "clues": {
+      "text": {
+        "es": "Un equipo de rugby viaja a Chile en 1972. Vuelven 16.",
+        "en": "A rugby team flies to Chile in 1972. Sixteen come back."
+      },
+      "titlePic": {
+        "emoji": "✈️🏔️❄️",
+        "images": []
+      }
+    }
+  },
+  {
+    "id": "oppenheimer",
+    "kind": "movie",
+    "title": "Oppenheimer",
+    "originalTitle": "Oppenheimer",
+    "year": 2023,
+    "country": "US",
+    "cast": [
+      "Cillian Murphy",
+      "Robert Downey Jr.",
+      "Emily Blunt",
+      "Matt Damon"
+    ],
+    "aliases": [],
+    "tags": [
+      "2020s",
+      "drama"
+    ],
+    "clips": {
+      "music": {
+        "type": "youtube",
+        "videoId": "K02qdybmT8g",
+        "at": 50
+      },
+      "scene": {
+        "type": "youtube",
+        "videoId": "tK0IDmSYYGk",
+        "at": 26
+      },
+      "famous": {
+        "type": "youtube",
+        "videoId": "tK0IDmSYYGk",
+        "at": 52
+      }
+    },
+    "clues": {
+      "text": {
+        "es": "Un físico reúne a los mejores en medio del desierto y después no puede dormir por lo que hizo.",
+        "en": "A physicist gathers the best minds in the desert, then can't sleep over what he made."
+      },
+      "titlePic": {
+        "emoji": "💣👨‍🔬🎩",
+        "images": []
+      }
+    }
+  },
+  {
+    "id": "dragon-ball-z",
+    "kind": "series",
+    "title": "Dragon Ball Z",
+    "originalTitle": "Dragon Ball Z",
+    "year": 1989,
+    "country": "JP",
+    "cast": [
+      "Gokú",
+      "Goku",
+      "Vegeta",
+      "Gohan",
+      "Freezer",
+      "Mario Castañeda"
+    ],
+    "aliases": [
+      "Dragon Ball",
+      "DBZ"
+    ],
+    "tags": [
+      "1980s",
+      "anime",
+      "animada"
+    ],
+    "clips": {
+      "music": {
+        "type": "youtube",
+        "videoId": "cie7scVUdQE",
+        "at": 10
+      },
+      "scene": {
+        "type": "youtube",
+        "videoId": "ZaIAihDR_X0",
+        "at": 45
+      },
+      "famous": {
+        "type": "youtube",
+        "videoId": "ZaIAihDR_X0",
+        "at": 90
+      }
+    },
+    "clues": {
+      "text": {
+        "es": "Un tipo de buen corazón y pelo parado descubre que vino de otro planeta. Las peleas duran varios capítulos.",
+        "en": "A kind-hearted man with spiky hair learns he came from another planet. Fights last several episodes."
+      },
+      "titlePic": {
+        "emoji": "🐉🟠💥",
+        "images": []
+      }
+    }
+  },
+  {
+    "id": "los-simpson",
+    "kind": "series",
+    "title": "Los Simpson",
+    "originalTitle": "The Simpsons",
+    "year": 1989,
+    "country": "US",
+    "cast": [
+      "Homero",
+      "Bart",
+      "Marge",
+      "Lisa",
+      "Homer"
+    ],
+    "aliases": [
+      "Los Simpsons",
+      "Simpsons"
+    ],
+    "tags": [
+      "1980s",
+      "animada",
+      "comedia"
+    ],
+    "clips": {
+      "music": {
+        "type": "youtube",
+        "videoId": "NL4KPS51gxs",
+        "at": 2
+      },
+      "scene": {
+        "type": "youtube",
+        "videoId": "qPSLLBIR6v8",
+        "at": 50
+      },
+      "famous": {
+        "type": "youtube",
+        "videoId": "qPSLLBIR6v8",
+        "at": 99
+      }
+    },
+    "clues": {
+      "text": {
+        "es": "Una familia que en más de treinta años no cumplió ninguno, con el padre trabajando en una planta nuclear.",
+        "en": "A family that hasn't aged in over thirty years, with a dad who works at a nuclear plant."
+      },
+      "titlePic": {
+        "emoji": "💛🍩☢️",
+        "images": []
+      }
+    }
+  },
+  {
+    "id": "beverly-hills",
+    "kind": "series",
+    "title": "Beverly Hills, 90210",
+    "originalTitle": "Beverly Hills, 90210",
+    "year": 1990,
+    "country": "US",
+    "cast": [
+      "Luke Perry",
+      "Jason Priestley",
+      "Shannen Doherty",
+      "Brandon",
+      "Brenda",
+      "Dylan",
+      "Kelly"
+    ],
+    "aliases": [
+      "Beverly Hills",
+      "Beverly Hills 90210",
+      "Sensación de vivir"
+    ],
+    "tags": [
+      "1990s",
+      "drama",
+      "juvenil"
+    ],
+    "clips": {
+      "music": {
+        "type": "youtube",
+        "videoId": "JDOrOMuo-9o",
+        "at": 5
+      },
+      "scene": {
+        "type": "youtube",
+        "videoId": "GmvH_PweHe4",
+        "at": 60
+      },
+      "famous": {
+        "type": "youtube",
+        "videoId": "GmvH_PweHe4",
+        "at": 121
+      }
+    },
+    "clues": {
+      "text": {
+        "es": "Dos mellizos de Minnesota cambian de colegio y de código postal.",
+        "en": "Twins from Minnesota change schools and zip codes."
+      },
+      "titlePic": {
+        "emoji": "🌴🏫9️⃣",
+        "images": []
+      }
+    }
+  },
+  {
+    "id": "principe-del-rap",
+    "kind": "series",
+    "title": "El príncipe del rap",
+    "originalTitle": "The Fresh Prince of Bel-Air",
+    "year": 1990,
+    "country": "US",
+    "cast": [
+      "Will Smith",
+      "Alfonso Ribeiro",
+      "Carlton",
+      "Tío Phil"
+    ],
+    "aliases": [
+      "El príncipe de Bel-Air",
+      "Fresh Prince",
+      "El principe del rap en Bel Air"
+    ],
+    "tags": [
+      "1990s",
+      "comedia",
+      "sitcom"
+    ],
+    "clips": {
+      "music": {
+        "type": "youtube",
+        "videoId": "1nCqRmx3Dnw",
+        "at": 8
+      },
+      "scene": {
+        "type": "youtube",
+        "videoId": "EZGXCDJATDs",
+        "at": 38
+      },
+      "famous": {
+        "type": "youtube",
+        "videoId": "EZGXCDJATDs",
+        "at": 99
+      }
+    },
+    "clues": {
+      "text": {
+        "es": "Por una pelea en la canchita, su mamá lo manda a vivir con los tíos ricos.",
+        "en": "After one little fight on the court, his mum sends him to live with rich relatives."
+      },
+      "titlePic": {
+        "emoji": "🤴🎤🏀",
+        "images": []
+      }
+    }
+  },
+  {
+    "id": "la-ninera",
+    "kind": "series",
+    "title": "La niñera",
+    "originalTitle": "The Nanny",
+    "year": 1993,
+    "country": "US",
+    "cast": [
+      "Fran Drescher",
+      "Fran Fine",
+      "Niles",
+      "C.C. Babcock"
+    ],
+    "aliases": [
+      "Nanny"
+    ],
+    "tags": [
+      "1990s",
+      "comedia",
+      "sitcom"
+    ],
+    "clips": {
+      "music": {
+        "type": "youtube",
+        "videoId": "GGFAlgsZkik",
+        "at": 3
+      },
+      "scene": {
+        "type": "youtube",
+        "videoId": "3I7jUq2gHW8",
+        "at": 140
+      },
+      "famous": {
+        "type": "youtube",
+        "videoId": "3I7jUq2gHW8",
+        "at": 47
+      }
+    },
+    "clues": {
+      "text": {
+        "es": "La echan del local de novias en Queens y termina vendiendo cosméticos en la puerta de un productor viudo.",
+        "en": "Fired from a bridal shop in Queens, she ends up selling cosmetics at a widowed producer's door."
+      },
+      "titlePic": {
+        "emoji": "👜💄👶",
+        "images": []
+      }
+    }
+  },
+  {
+    "id": "expedientes-x",
+    "kind": "series",
+    "title": "Los expedientes secretos X",
+    "originalTitle": "The X-Files",
+    "year": 1993,
+    "country": "US",
+    "cast": [
+      "David Duchovny",
+      "Gillian Anderson",
+      "Mulder",
+      "Scully"
+    ],
+    "aliases": [
+      "Expedientes X",
+      "X Files",
+      "Expedientes secretos X",
+      "Los archivos X"
+    ],
+    "tags": [
+      "1990s",
+      "scifi",
+      "suspenso"
+    ],
+    "clips": {
+      "music": {
+        "type": "youtube",
+        "videoId": "Qz2wnSVeITg",
+        "at": 5
+      },
+      "scene": {
+        "type": "youtube",
+        "videoId": "KomquOrtcCc",
+        "at": 52
+      },
+      "famous": {
+        "type": "youtube",
+        "videoId": "KomquOrtcCc",
+        "at": 105
+      }
+    },
+    "clues": {
+      "text": {
+        "es": "Ella es médica y no cree en nada; él tiene un póster que dice que quiere creer.",
+        "en": "She's a doctor who believes nothing; he has a poster saying he wants to believe."
+      },
+      "titlePic": {
+        "emoji": "👽🔦❌",
+        "images": []
+      }
+    }
+  },
+  {
+    "id": "friends",
+    "kind": "series",
+    "title": "Friends",
+    "originalTitle": "Friends",
+    "year": 1994,
+    "country": "US",
+    "cast": [
+      "Jennifer Aniston",
+      "Courteney Cox",
+      "Matthew Perry",
+      "Rachel",
+      "Ross",
+      "Chandler",
+      "Joey",
+      "Monica",
+      "Phoebe"
+    ],
+    "aliases": [],
+    "tags": [
+      "1990s",
+      "comedia",
+      "sitcom"
+    ],
+    "clips": {
+      "music": {
+        "type": "youtube",
+        "videoId": "S8PNXgLhkT0",
+        "at": 8
+      },
+      "scene": {
+        "type": "youtube",
+        "videoId": "UJHa8Bjjy1k",
+        "at": 72
+      },
+      "famous": {
+        "type": "youtube",
+        "videoId": "UJHa8Bjjy1k",
+        "at": 144
+      }
+    },
+    "clues": {
+      "text": {
+        "es": "Seis personas en Nueva York pasan demasiado tiempo en el sillón de un café.",
+        "en": "Six people in New York spend too much time on a coffee shop sofa."
+      },
+      "titlePic": {
+        "emoji": "🛋️☕☂️",
+        "images": []
+      }
+    }
+  },
+  {
+    "id": "chiquititas",
+    "kind": "series",
+    "title": "Chiquititas",
+    "originalTitle": "Chiquititas",
+    "year": 1995,
+    "country": "AR",
+    "cast": [
+      "Romina Yan",
+      "Belén",
+      "Cris Morena",
+      "Agustina Cherri",
+      "Mili"
+    ],
+    "aliases": [
+      "Chiquititas Rincón de Luz"
+    ],
+    "tags": [
+      "1990s",
+      "argentina",
+      "infantil",
+      "crismorena"
+    ],
+    "clips": {
+      "music": {
+        "type": "youtube",
+        "videoId": "ctXhdxTNlHc",
+        "at": 40
+      },
+      "scene": {
+        "type": "youtube",
+        "videoId": "FKldg5EIqIA",
+        "at": 33
+      },
+      "famous": {
+        "type": "youtube",
+        "videoId": "FKldg5EIqIA",
+        "at": 66
+      }
+    },
+    "clues": {
+      "text": {
+        "es": "En un hogar de huérfanos hay canciones, un libro de la vida y un pan con pan para compartir.",
+        "en": "In a home for orphans there are songs, secrets and very little food to share."
+      },
+      "titlePic": {
+        "emoji": "👧🏠🌟",
+        "images": []
+      }
+    }
+  },
+  {
+    "id": "poliladron",
+    "kind": "series",
+    "title": "Poliladron",
+    "originalTitle": "Poliladron",
+    "year": 1995,
+    "country": "AR",
+    "cast": [
+      "Adrián Suar",
+      "Laura Novoa",
+      "Gabriel Nielsen",
+      "El Gitano"
+    ],
+    "aliases": [
+      "Poliladron: Una historia de amor"
+    ],
+    "tags": [
+      "1990s",
+      "argentina",
+      "crimen",
+      "romance"
+    ],
+    "clips": {
+      "music": {
+        "type": "youtube",
+        "videoId": "OjgIFInZfjs",
+        "at": 5
+      },
+      "scene": {
+        "type": "youtube",
+        "videoId": "9cYuYY5Vyuc",
+        "at": 30
+      },
+      "famous": {
+        "type": "youtube",
+        "videoId": "9cYuYY5Vyuc",
+        "at": 60
+      }
+    },
+    "clues": {
+      "text": {
+        "es": "Ella es policía, él es jefe de una banda. El título es un juego de chicos.",
+        "en": "She's a cop, he runs a gang. The title is a children's game."
+      },
+      "titlePic": {
+        "emoji": "👮‍♀️❤️🦹‍♂️",
+        "images": []
+      }
+    }
+  },
+  {
+    "id": "pokemon",
+    "kind": "series",
+    "title": "Pokémon",
+    "originalTitle": "Pokémon",
+    "year": 1997,
+    "country": "JP",
+    "cast": [
+      "Ash",
+      "Pikachu",
+      "Misty",
+      "Brock",
+      "Equipo Rocket"
+    ],
+    "aliases": [
+      "Pokemon"
+    ],
+    "tags": [
+      "1990s",
+      "anime",
+      "animada",
+      "infantil"
+    ],
+    "clips": {
+      "music": {
+        "type": "youtube",
+        "videoId": "8RXz6Uru9WY",
+        "at": 5
+      },
+      "scene": {
+        "type": "youtube",
+        "videoId": "Zyt2GKb6qWw",
+        "at": 671
+      },
+      "famous": {
+        "type": "youtube",
+        "videoId": "Zyt2GKb6qWw",
+        "at": 1007
+      }
+    },
+    "clues": {
+      "text": {
+        "es": "Sale de su pueblo a los diez años para ser el mejor. Llegó tarde y le tocó el último que quedaba.",
+        "en": "He leaves home at ten to be the very best. He overslept and got the last one left."
+      },
+      "titlePic": {
+        "emoji": "⚡🐭🔴",
+        "images": []
+      }
+    }
+  },
+  {
+    "id": "gasoleros",
+    "kind": "series",
+    "title": "Gasoleros",
+    "originalTitle": "Gasoleros",
+    "year": 1998,
+    "country": "AR",
+    "cast": [
+      "Juan Leyrado",
+      "Mercedes Morán",
+      "Panigassi",
+      "Roxi",
+      "Nicolás Cabré"
+    ],
+    "aliases": [],
+    "tags": [
+      "1990s",
+      "argentina",
+      "novela"
+    ],
+    "clips": {
+      "music": {
+        "type": "youtube",
+        "videoId": "iAeOXCN4lwE",
+        "at": 5
+      },
+      "scene": {
+        "type": "youtube",
+        "videoId": "EVFQ_-Q_aVc",
+        "at": 115
+      },
+      "famous": {
+        "type": "youtube",
+        "videoId": "EVFQ_-Q_aVc",
+        "at": 57
+      }
+    },
+    "clues": {
+      "text": {
+        "es": "Un mecánico de micros y una taxista se enamoran en la Argentina que ahorraba hasta el último peso.",
+        "en": "A bus mechanic and a taxi driver fall in love in an Argentina counting every peso."
+      },
+      "titlePic": {
+        "emoji": "⛽🚕🔧",
+        "images": []
+      }
+    }
+  },
+  {
+    "id": "muneca-brava",
+    "kind": "series",
+    "title": "Muñeca brava",
+    "originalTitle": "Muñeca brava",
+    "year": 1998,
+    "country": "AR",
+    "cast": [
+      "Natalia Oreiro",
+      "Facundo Arana",
+      "Milagros",
+      "Cholito",
+      "Ivo Di Carlo"
+    ],
+    "aliases": [
+      "Wild Angel"
+    ],
+    "tags": [
+      "1990s",
+      "argentina",
+      "novela"
+    ],
+    "clips": {
+      "music": {
+        "type": "youtube",
+        "videoId": "G6OYDUomYwI",
+        "at": 50
+      },
+      "scene": {
+        "type": "youtube",
+        "videoId": "b2LjYQY066g",
+        "at": 59
+      },
+      "famous": {
+        "type": "youtube",
+        "videoId": "b2LjYQY066g",
+        "at": 118
+      }
+    },
+    "clues": {
+      "text": {
+        "es": "Criada en un convento y fanática del fútbol, entra como mucama a la mansión de su propio padre sin saberlo.",
+        "en": "Raised in a convent and mad about football, she becomes a maid in her own father's mansion without knowing."
+      },
+      "titlePic": {
+        "emoji": "👧😠⚽",
+        "images": []
+      }
+    }
+  },
+  {
+    "id": "sex-and-the-city",
+    "kind": "series",
+    "title": "Sex and the City",
+    "originalTitle": "Sex and the City",
+    "year": 1998,
+    "country": "US",
+    "cast": [
+      "Sarah Jessica Parker",
+      "Carrie Bradshaw",
+      "Samantha",
+      "Mr. Big",
+      "Kim Cattrall"
+    ],
+    "aliases": [
+      "Sexo en Nueva York",
+      "Sexo en la ciudad"
+    ],
+    "tags": [
+      "1990s",
+      "comedia",
+      "romance"
+    ],
+    "clips": {
+      "music": {
+        "type": "youtube",
+        "videoId": "ntr62qu1kd0",
+        "at": 3
+      },
+      "scene": {
+        "type": "youtube",
+        "videoId": "yGDIK-w6npc",
+        "at": 23
+      },
+      "famous": {
+        "type": "youtube",
+        "videoId": "yGDIK-w6npc",
+        "at": 46
+      }
+    },
+    "clues": {
+      "text": {
+        "es": "Una columnista se pregunta cosas frente a la computadora y gasta el alquiler en zapatos.",
+        "en": "A columnist wonders about things at her laptop and spends her rent on shoes."
+      },
+      "titlePic": {
+        "emoji": "👠🍸🗽",
+        "images": []
+      }
+    }
+  },
+  {
+    "id": "verano-del-98",
+    "kind": "series",
+    "title": "Verano del '98",
+    "originalTitle": "Verano del '98",
+    "year": 1998,
+    "country": "AR",
+    "cast": [
+      "Nancy Dupláa",
+      "Dolores Fonzi",
+      "Celeste Cid",
+      "Marcela Kloosterboer",
+      "Juan Ponce de León",
+      "Tomás Fonzi"
+    ],
+    "aliases": [
+      "Verano del 98"
+    ],
+    "tags": [
+      "1990s",
+      "argentina",
+      "juvenil",
+      "crismorena"
+    ],
+    "clips": {
+      "music": {
+        "type": "youtube",
+        "videoId": "ZHz3Bjp2bRc",
+        "at": 20
+      },
+      "scene": {
+        "type": "youtube",
+        "videoId": "bKLZvAF2lzI",
+        "at": 405
+      },
+      "famous": {
+        "type": "youtube",
+        "videoId": "bKLZvAF2lzI",
+        "at": 607
+      }
+    },
+    "clues": {
+      "text": {
+        "es": "Amores y secretos de un grupo de jóvenes en Costa Esperanza.",
+        "en": "Loves and secrets of a group of young people in a small coastal town."
+      },
+      "titlePic": {
+        "emoji": "☀️🏖️9️⃣",
+        "images": []
+      }
+    }
+  },
+  {
+    "id": "campeones",
+    "kind": "series",
+    "title": "Campeones de la vida",
+    "originalTitle": "Campeones de la vida",
+    "year": 1999,
+    "country": "AR",
+    "cast": [
+      "Osvaldo Laport",
+      "Soledad Silveyra",
+      "María Valenzuela",
+      "Guevara",
+      "Mariano Martínez"
+    ],
+    "aliases": [
+      "Campeones"
+    ],
+    "tags": [
+      "1990s",
+      "argentina",
+      "novela"
+    ],
+    "clips": {
+      "music": {
+        "type": "youtube",
+        "videoId": "6RR5MglmgkE",
+        "at": 20
+      },
+      "scene": {
+        "type": "youtube",
+        "videoId": "ejauUBDo--U",
+        "at": 37
+      },
+      "famous": {
+        "type": "youtube",
+        "videoId": "ejauUBDo--U",
+        "at": 55
+      }
+    },
+    "clues": {
+      "text": {
+        "es": "Un boxeador, una familia de Barracas y el prime time de Canal 13 a fin de los noventa.",
+        "en": "A boxer, a neighbourhood family and Argentine prime time at the end of the nineties."
+      },
+      "titlePic": {
+        "emoji": "🥊🏆❤️",
+        "images": []
+      }
+    }
+  },
+  {
+    "id": "los-soprano",
+    "kind": "series",
+    "title": "Los Soprano",
+    "originalTitle": "The Sopranos",
+    "year": 1999,
+    "country": "US",
+    "cast": [
+      "James Gandolfini",
+      "Tony Soprano",
+      "Carmela",
+      "Edie Falco"
+    ],
+    "aliases": [
+      "Sopranos",
+      "The Sopranos"
+    ],
+    "tags": [
+      "1990s",
+      "crimen",
+      "drama"
+    ],
+    "clips": {
+      "music": {
+        "type": "youtube",
+        "videoId": "9W3A34TTxFU",
+        "at": 20
+      },
+      "scene": {
+        "type": "youtube",
+        "videoId": "1x9YACdBUrU",
+        "at": 70
+      },
+      "famous": {
+        "type": "youtube",
+        "videoId": "1x9YACdBUrU",
+        "at": 141
+      }
+    },
+    "clues": {
+      "text": {
+        "es": "Un jefe de Nueva Jersey empieza terapia porque se le fueron los patos de la pileta.",
+        "en": "A New Jersey boss starts therapy because the ducks left his pool."
+      },
+      "titlePic": {
+        "emoji": "🦆🔫🛋️",
+        "images": []
+      }
+    }
+  },
+  {
+    "id": "malcolm",
+    "kind": "series",
+    "title": "Malcolm el de en medio",
+    "originalTitle": "Malcolm in the Middle",
+    "year": 2000,
+    "country": "US",
+    "cast": [
+      "Frankie Muniz",
+      "Bryan Cranston",
+      "Hal",
+      "Lois",
+      "Reese",
+      "Dewey"
+    ],
+    "aliases": [
+      "Malcolm",
+      "Malcolm in the Middle",
+      "Malcolm el del medio"
+    ],
+    "tags": [
+      "2000s",
+      "comedia"
+    ],
+    "clips": {
+      "music": {
+        "type": "youtube",
+        "videoId": "J8y8Ziwswe0",
+        "at": 10
+      },
+      "scene": {
+        "type": "youtube",
+        "videoId": "OUcw3P8JlNM",
+        "at": 29
+      },
+      "famous": {
+        "type": "youtube",
+        "videoId": "OUcw3P8JlNM",
+        "at": 58
+      }
+    },
+    "clues": {
+      "text": {
+        "es": "Un chico superdotado le habla a la cámara para contar lo imposible que es su familia.",
+        "en": "A gifted kid talks to the camera about how impossible his family is."
+      },
+      "titlePic": {
+        "emoji": "👦🏠🤯",
+        "images": []
+      }
+    }
+  },
+  {
+    "id": "okupas",
+    "kind": "series",
+    "title": "Okupas",
+    "originalTitle": "Okupas",
+    "year": 2000,
+    "country": "AR",
+    "cast": [
+      "Rodrigo de la Serna",
+      "Ariel Staltari",
+      "Diego Alonso",
+      "Franco Tirri",
+      "Ricardo",
+      "Walter",
+      "El Pollo",
+      "Chiqui"
+    ],
+    "aliases": [],
+    "tags": [
+      "2000s",
+      "argentina",
+      "drama"
+    ],
+    "clips": {
+      "music": {
+        "type": "youtube",
+        "videoId": "ptb1H2hCkcA",
+        "at": 5
+      },
+      "scene": {
+        "type": "youtube",
+        "videoId": "3H5sbAjncjo",
+        "at": 67
+      },
+      "famous": {
+        "type": "youtube",
+        "videoId": "3H5sbAjncjo",
+        "at": 134
+      }
+    },
+    "clues": {
+      "text": {
+        "es": "Le prestan un caserón del centro con una condición: que no se meta nadie. Se meten tres amigos y un perro.",
+        "en": "He's lent a big old house on one condition: nobody else gets in. Three friends and a dog get in."
+      },
+      "titlePic": {
+        "emoji": "🏚️🔑🐕",
+        "images": []
+      }
+    }
+  },
+  {
+    "id": "los-simuladores",
+    "kind": "series",
+    "title": "Los simuladores",
+    "originalTitle": "Los simuladores",
+    "year": 2002,
+    "country": "AR",
+    "cast": [
+      "Diego Peretti",
+      "Federico D'Elía",
+      "Alejandro Fiore",
+      "Martín Seefeld",
+      "Mario Santos",
+      "Ravenna",
+      "Medina",
+      "Lamponne"
+    ],
+    "aliases": [
+      "Simuladores"
+    ],
+    "tags": [
+      "2000s",
+      "argentina",
+      "comedia"
+    ],
+    "clips": {
+      "music": {
+        "type": "youtube",
+        "videoId": "k5qfXBvxVQA",
+        "at": 5
+      },
+      "scene": {
+        "type": "youtube",
+        "videoId": "vdMXZC-e9oM",
+        "at": 16
+      },
+      "famous": {
+        "type": "youtube",
+        "videoId": "vdMXZC-e9oM",
+        "at": 33
+      }
+    },
+    "clues": {
+      "text": {
+        "es": "Cuatro tipos de traje resuelven problemas ajenos montando grandes mentiras.",
+        "en": "Four men in suits solve other people's problems by staging elaborate lies."
+      },
+      "titlePic": {
+        "emoji": "🎭4️⃣🕴️",
+        "images": []
+      }
+    }
+  },
+  {
+    "id": "rebelde-way",
+    "kind": "series",
+    "title": "Rebelde Way",
+    "originalTitle": "Rebelde Way",
+    "year": 2002,
+    "country": "AR",
+    "cast": [
+      "Luisana Lopilato",
+      "Camila Bordonaba",
+      "Benjamín Rojas",
+      "Felipe Colombo",
+      "Mía Colucci",
+      "Marizza",
+      "Manuel",
+      "Pablo"
+    ],
+    "aliases": [
+      "Rebelde"
+    ],
+    "tags": [
+      "2000s",
+      "argentina",
+      "juvenil",
+      "crismorena"
+    ],
+    "clips": {
+      "music": {
+        "type": "youtube",
+        "videoId": "WkcT-hbKsK8",
+        "at": 40
+      },
+      "scene": {
+        "type": "youtube",
+        "videoId": "zWaMBNKvA-A",
+        "at": 50
+      },
+      "famous": {
+        "type": "youtube",
+        "videoId": "zWaMBNKvA-A",
+        "at": 100
+      }
+    },
+    "clues": {
+      "text": {
+        "es": "En el Elite Way School, cuatro alumnos que se llevan mal arman una banda en secreto.",
+        "en": "At an elite boarding school, four students who don't get along secretly start a band."
+      },
+      "titlePic": {
+        "emoji": "🎸👔🏫",
+        "images": []
+      }
+    }
+  },
+  {
+    "id": "son-amores",
+    "kind": "series",
+    "title": "Son amores",
+    "originalTitle": "Son amores",
+    "year": 2002,
+    "country": "AR",
+    "cast": [
+      "Mariano Martínez",
+      "Nicolás Cabré",
+      "Miguel Ángel Rodríguez",
+      "Florencia Bertotti",
+      "Valentino",
+      "Martín Marquesi"
+    ],
+    "aliases": [],
+    "tags": [
+      "2000s",
+      "argentina",
+      "comedia"
+    ],
+    "clips": {
+      "music": {
+        "type": "youtube",
+        "videoId": "r68wxrCdnZ0",
+        "at": 5
+      },
+      "scene": {
+        "type": "youtube",
+        "videoId": "VzCm6MnqepU",
+        "at": 18
+      },
+      "famous": {
+        "type": "youtube",
+        "videoId": "VzCm6MnqepU",
+        "at": 37
+      }
+    },
+    "clues": {
+      "text": {
+        "es": "Dos hermanos que juegan en Atlanta se van a vivir con su tío, que es árbitro.",
+        "en": "Two football-playing brothers move in with their uncle, a referee."
+      },
+      "titlePic": {
+        "emoji": "⚽❤️👬",
+        "images": []
+      }
+    }
+  },
+  {
+    "id": "resistire",
+    "kind": "series",
+    "title": "Resistiré",
+    "originalTitle": "Resistiré",
+    "year": 2003,
+    "country": "AR",
+    "cast": [
+      "Pablo Echarri",
+      "Celeste Cid",
+      "Fabián Vena",
+      "Mauricio Doval",
+      "Julia",
+      "Diego"
+    ],
+    "aliases": [],
+    "tags": [
+      "2000s",
+      "argentina",
+      "novela"
+    ],
+    "clips": {
+      "music": {
+        "type": "youtube",
+        "videoId": "t0wMqDFdHb4",
+        "at": 20
+      },
+      "scene": {
+        "type": "youtube",
+        "videoId": "TwIDZ2CjXXc",
+        "at": 225
+      },
+      "famous": {
+        "type": "youtube",
+        "videoId": "TwIDZ2CjXXc",
+        "at": 450
+      }
+    },
+    "clues": {
+      "text": {
+        "es": "Ella se casa con un empresario siniestro y se enamora del sastre que le hace el traje.",
+        "en": "She's marrying a sinister businessman and falls for the tailor making his suit."
+      },
+      "titlePic": {
+        "emoji": "💪👔🩸",
+        "images": []
+      }
+    }
+  },
+  {
+    "id": "dr-house",
+    "kind": "series",
+    "title": "Dr. House",
+    "originalTitle": "House",
+    "year": 2004,
+    "country": "US",
+    "cast": [
+      "Hugh Laurie",
+      "Gregory House",
+      "Wilson",
+      "Cuddy"
+    ],
+    "aliases": [
+      "House",
+      "Doctor House",
+      "House MD"
+    ],
+    "tags": [
+      "2000s",
+      "drama",
+      "medica"
+    ],
+    "clips": {
+      "music": {
+        "type": "youtube",
+        "videoId": "u7K72X4eo_s",
+        "at": 5
+      },
+      "scene": {
+        "type": "youtube",
+        "videoId": "5xQECpfAiy8",
+        "at": 116
+      },
+      "famous": {
+        "type": "youtube",
+        "videoId": "5xQECpfAiy8",
+        "at": 431
+      }
+    },
+    "clues": {
+      "text": {
+        "es": "Un médico que odia a los pacientes resuelve casos imposibles. Nunca es lupus.",
+        "en": "A doctor who hates patients solves impossible cases. It's never lupus."
+      },
+      "titlePic": {
+        "emoji": "💊🩺🦯",
+        "images": []
+      }
+    }
+  },
+  {
+    "id": "floricienta",
+    "kind": "series",
+    "title": "Floricienta",
+    "originalTitle": "Floricienta",
+    "year": 2004,
+    "country": "AR",
+    "cast": [
+      "Florencia Bertotti",
+      "Juan Gil Navarro",
+      "Flor",
+      "Federico Fritzenwalden",
+      "Fabio Di Tomaso",
+      "Delfina"
+    ],
+    "aliases": [
+      "Flor"
+    ],
+    "tags": [
+      "2000s",
+      "argentina",
+      "juvenil",
+      "crismorena"
+    ],
+    "clips": {
+      "music": {
+        "type": "youtube",
+        "videoId": "8Td0X2ZUhiM",
+        "at": 40
+      },
+      "scene": {
+        "type": "youtube",
+        "videoId": "aQqnhTQ3q-k",
+        "at": 59
+      },
+      "famous": {
+        "type": "youtube",
+        "videoId": "aQqnhTQ3q-k",
+        "at": 118
+      }
+    },
+    "clues": {
+      "text": {
+        "es": "Una chica que cree en las hadas entra a cuidar a seis hermanos y se enamora del mayor.",
+        "en": "A girl who believes in fairies looks after six siblings and falls for the eldest."
+      },
+      "titlePic": {
+        "emoji": "🌼👗👟",
+        "images": []
+      }
+    }
+  },
+  {
+    "id": "los-roldan",
+    "kind": "series",
+    "title": "Los Roldán",
+    "originalTitle": "Los Roldán",
+    "year": 2004,
+    "country": "AR",
+    "cast": [
+      "Miguel Ángel Rodríguez",
+      "Florencia de la V",
+      "Laisa",
+      "Tito Roldán",
+      "Gabriel Goity",
+      "Andrea Frigerio"
+    ],
+    "aliases": [
+      "Roldán"
+    ],
+    "tags": [
+      "2000s",
+      "argentina",
+      "comedia",
+      "novela"
+    ],
+    "clips": {
+      "music": {
+        "type": "youtube",
+        "videoId": "YRfXPs_yGgw",
+        "at": 5
+      },
+      "scene": {
+        "type": "youtube",
+        "videoId": "CaT_-ndAbEQ",
+        "at": 116,
+        "zoom": 1.35
+      },
+      "famous": {
+        "type": "youtube",
+        "videoId": "CaT_-ndAbEQ",
+        "at": 58,
+        "zoom": 1.35
+      }
+    },
+    "clues": {
+      "text": {
+        "es": "Un puestero viudo del mercado salva a una millonaria y se muda con toda la familia a una mansión.",
+        "en": "A widowed market trader saves a millionaire and moves his whole family into a mansion."
+      },
+      "titlePic": {
+        "emoji": "🍅💰🏰",
+        "images": []
+      }
+    }
+  },
+  {
+    "id": "lost",
+    "kind": "series",
+    "title": "Lost",
+    "originalTitle": "Lost",
+    "year": 2004,
+    "country": "US",
+    "cast": [
+      "Matthew Fox",
+      "Evangeline Lilly",
+      "Jack",
+      "Kate",
+      "Sawyer",
+      "Hurley",
+      "Locke"
+    ],
+    "aliases": [
+      "Perdidos"
+    ],
+    "tags": [
+      "2000s",
+      "suspenso"
+    ],
+    "clips": {
+      "music": {
+        "type": "youtube",
+        "videoId": "9MlA5ZvLZFs",
+        "at": 5
+      },
+      "scene": {
+        "type": "youtube",
+        "videoId": "xrkFsSgp6MI",
+        "at": 52
+      },
+      "famous": {
+        "type": "youtube",
+        "videoId": "xrkFsSgp6MI",
+        "at": 104
+      }
+    },
+    "clues": {
+      "text": {
+        "es": "Cae un avión y los sobrevivientes descubren un oso polar, una escotilla y seis números.",
+        "en": "A plane crashes and the survivors find a polar bear, a hatch and six numbers."
+      },
+      "titlePic": {
+        "emoji": "✈️🏝️🔢",
+        "images": []
+      }
+    }
+  },
+  {
+    "id": "casados-con-hijos",
+    "kind": "series",
+    "title": "Casados con hijos",
+    "originalTitle": "Casados con hijos",
+    "year": 2005,
+    "country": "AR",
+    "cast": [
+      "Guillermo Francella",
+      "Florencia Peña",
+      "Luisana Lopilato",
+      "Darío Lopilato",
+      "Pepe Argento",
+      "Moni",
+      "Paola",
+      "Coqui",
+      "Érica Rivas"
+    ],
+    "aliases": [],
+    "tags": [
+      "2000s",
+      "argentina",
+      "comedia",
+      "sitcom"
+    ],
+    "clips": {
+      "music": {
+        "type": "youtube",
+        "videoId": "M_On7bYXpOE",
+        "at": 5
+      },
+      "scene": {
+        "type": "youtube",
+        "videoId": "bIdFVt37VS0",
+        "at": 126,
+        "zoom": 1.35
+      },
+      "famous": {
+        "type": "youtube",
+        "videoId": "bIdFVt37VS0",
+        "at": 252,
+        "zoom": 1.35
+      }
+    },
+    "clues": {
+      "text": {
+        "es": "Un vendedor de zapatos de Flores, su mujer que no cocina, dos hijos y unos vecinos insoportables.",
+        "en": "A shoe salesman, his wife who won't cook, two kids and some unbearable neighbours."
+      },
+      "titlePic": {
+        "emoji": "💍👨‍👩‍👧‍👦👞",
+        "images": []
+      }
+    }
+  },
+  {
+    "id": "greys-anatomy",
+    "kind": "series",
+    "title": "Grey's Anatomy",
+    "originalTitle": "Grey's Anatomy",
+    "year": 2005,
+    "country": "US",
+    "cast": [
+      "Ellen Pompeo",
+      "Patrick Dempsey",
+      "Meredith",
+      "Derek",
+      "Cristina Yang"
+    ],
+    "aliases": [
+      "Anatomía de Grey",
+      "Anatomía según Grey"
+    ],
+    "tags": [
+      "2000s",
+      "drama",
+      "medica"
+    ],
+    "clips": {
+      "music": {
+        "type": "youtube",
+        "videoId": "cjVQ36NhbMk",
+        "at": 60
+      },
+      "scene": {
+        "type": "youtube",
+        "videoId": "ax4Hu1zuGkI",
+        "at": 19
+      },
+      "famous": {
+        "type": "youtube",
+        "videoId": "ax4Hu1zuGkI",
+        "at": 38
+      }
+    },
+    "clues": {
+      "text": {
+        "es": "La noche antes de empezar la residencia sale con un desconocido. A la mañana es su jefe.",
+        "en": "The night before her residency she goes home with a stranger. In the morning he's her boss."
+      },
+      "titlePic": {
+        "emoji": "🏥❤️🔪",
+        "images": []
+      }
+    }
+  },
+  {
+    "id": "the-office",
+    "kind": "series",
+    "title": "The Office",
+    "originalTitle": "The Office",
+    "year": 2005,
+    "country": "US",
+    "cast": [
+      "Steve Carell",
+      "Michael Scott",
+      "Dwight",
+      "Jim",
+      "Pam",
+      "John Krasinski",
+      "Rainn Wilson"
+    ],
+    "aliases": [
+      "La oficina"
+    ],
+    "tags": [
+      "2000s",
+      "comedia",
+      "sitcom"
+    ],
+    "clips": {
+      "music": {
+        "type": "youtube",
+        "videoId": "uyIVAm9PVrI",
+        "at": 2
+      },
+      "scene": {
+        "type": "youtube",
+        "videoId": "gO8N3L_aERg",
+        "at": 148
+      },
+      "famous": {
+        "type": "youtube",
+        "videoId": "gO8N3L_aERg",
+        "at": 92
+      }
+    },
+    "clues": {
+      "text": {
+        "es": "Un equipo filma el día a día de una empresa que vende papel en Pensilvania.",
+        "en": "A crew films daily life at a paper company in Pennsylvania."
+      },
+      "titlePic": {
+        "emoji": "📄🏢🎥",
+        "images": []
+      }
+    }
+  },
+  {
+    "id": "casi-angeles",
+    "kind": "series",
+    "title": "Casi Ángeles",
+    "originalTitle": "Casi Ángeles",
+    "year": 2007,
+    "country": "AR",
+    "cast": [
+      "Lali Espósito",
+      "Peter Lanzani",
+      "Eugenia Suárez",
+      "Nicolás Riera",
+      "Gastón Dalmau",
+      "Emilia Attias",
+      "Mar",
+      "Thiago",
+      "Teen Angels"
+    ],
+    "aliases": [
+      "Teen Angels"
+    ],
+    "tags": [
+      "2000s",
+      "argentina",
+      "juvenil",
+      "crismorena"
+    ],
+    "clips": {
+      "music": {
+        "type": "youtube",
+        "videoId": "RT60PfgoNFU",
+        "at": 20
+      },
+      "scene": {
+        "type": "youtube",
+        "videoId": "ZdbGFxZFfjY",
+        "at": 137
+      },
+      "famous": {
+        "type": "youtube",
+        "videoId": "ZdbGFxZFfjY",
+        "at": 410
+      }
+    },
+    "clues": {
+      "text": {
+        "es": "Chicos de la calle, un reloj gigante, un arqueólogo y una banda que llenaba el Gran Rex.",
+        "en": "Street kids, a giant clock, an archaeologist, and a band that sold out theatres."
+      },
+      "titlePic": {
+        "emoji": "😇🕰️🎤",
+        "images": []
+      }
+    }
+  },
+  {
+    "id": "big-bang-theory",
+    "kind": "series",
+    "title": "La teoría del Big Bang",
+    "originalTitle": "The Big Bang Theory",
+    "year": 2007,
+    "country": "US",
+    "cast": [
+      "Jim Parsons",
+      "Kaley Cuoco",
+      "Sheldon",
+      "Penny",
+      "Leonard",
+      "Johnny Galecki"
+    ],
+    "aliases": [
+      "The Big Bang Theory",
+      "Big Bang Theory"
+    ],
+    "tags": [
+      "2000s",
+      "comedia",
+      "sitcom"
+    ],
+    "clips": {
+      "music": {
+        "type": "youtube",
+        "videoId": "8KTA50Z9Z0U",
+        "at": 2
+      },
+      "scene": {
+        "type": "youtube",
+        "videoId": "gIdcvIqkSBA",
+        "at": 22
+      },
+      "famous": {
+        "type": "youtube",
+        "videoId": "gIdcvIqkSBA",
+        "at": 70
+      }
+    },
+    "clues": {
+      "text": {
+        "es": "Dos físicos comparten departamento, y uno tiene un lugar fijo en el sillón. Enfrente se muda una vecina.",
+        "en": "Two physicists share a flat, and one has a fixed spot on the sofa. A neighbour moves in across the hall."
+      },
+      "titlePic": {
+        "emoji": "🤓💥⚛️",
+        "images": []
+      }
+    }
+  },
+  {
+    "id": "patito-feo",
+    "kind": "series",
+    "title": "Patito feo",
+    "originalTitle": "Patito feo",
+    "year": 2007,
+    "country": "AR",
+    "cast": [
+      "Laura Esquivel",
+      "Brenda Asnicar",
+      "Patito",
+      "Antonella",
+      "Juan Darthés"
+    ],
+    "aliases": [
+      "Ugly Duckling"
+    ],
+    "tags": [
+      "2000s",
+      "argentina",
+      "infantil",
+      "juvenil"
+    ],
+    "clips": {
+      "music": {
+        "type": "youtube",
+        "videoId": "dlbKzQEBILA",
+        "at": 10
+      },
+      "scene": {
+        "type": "youtube",
+        "videoId": "tRsjZrXFZF4",
+        "at": 31
+      },
+      "famous": {
+        "type": "youtube",
+        "videoId": "tRsjZrXFZF4",
+        "at": 62
+      }
+    },
+    "clues": {
+      "text": {
+        "es": "Las Divinas contra Las Populares en un colegio con comedia musical.",
+        "en": "The Divine girls against the Popular girls at a school with a musical."
+      },
+      "titlePic": {
+        "emoji": "🦆👓👑",
+        "images": []
+      }
+    }
+  },
+  {
+    "id": "breaking-bad",
+    "kind": "series",
+    "title": "Breaking Bad",
+    "originalTitle": "Breaking Bad",
+    "year": 2008,
+    "country": "US",
+    "cast": [
+      "Bryan Cranston",
+      "Aaron Paul",
+      "Walter White",
+      "Jesse Pinkman",
+      "Heisenberg",
+      "Saul Goodman"
+    ],
+    "aliases": [],
+    "tags": [
+      "2000s",
+      "drama",
+      "crimen"
+    ],
+    "clips": {
+      "music": {
+        "type": "youtube",
+        "videoId": "l2uqEUiLizs",
+        "at": 2
+      },
+      "scene": {
+        "type": "youtube",
+        "videoId": "Ca3kPemW2CE",
+        "at": 20
+      },
+      "famous": {
+        "type": "youtube",
+        "videoId": "Ca3kPemW2CE",
+        "at": 40
+      }
+    },
+    "clues": {
+      "text": {
+        "es": "Un profesor de química se compra una casa rodante con un exalumno.",
+        "en": "A chemistry teacher buys an RV with a former student."
+      },
+      "titlePic": {
+        "emoji": "⚗️💎🚐",
+        "images": []
+      }
+    }
+  },
+  {
+    "id": "walking-dead",
+    "kind": "series",
+    "title": "The Walking Dead",
+    "originalTitle": "The Walking Dead",
+    "year": 2010,
+    "country": "US",
+    "cast": [
+      "Andrew Lincoln",
+      "Rick Grimes",
+      "Daryl",
+      "Norman Reedus",
+      "Negan",
+      "Glenn"
+    ],
+    "aliases": [
+      "Los muertos vivientes"
+    ],
+    "tags": [
+      "2010s",
+      "terror"
+    ],
+    "clips": {
+      "music": {
+        "type": "youtube",
+        "videoId": "v5ISBJc1wFk",
+        "at": 5
+      },
+      "scene": {
+        "type": "youtube",
+        "videoId": "3MmSeu0pksc",
+        "at": 26
+      },
+      "famous": {
+        "type": "youtube",
+        "videoId": "3MmSeu0pksc",
+        "at": 79
+      }
+    },
+    "clues": {
+      "text": {
+        "es": "Un sheriff despierta solo en el hospital y afuera no queda nadie normal.",
+        "en": "A sheriff wakes up alone in hospital and there's nobody normal left outside."
+      },
+      "titlePic": {
+        "emoji": "🚶‍♂️🧟🏹",
+        "images": []
+      }
+    }
+  },
+  {
+    "id": "game-of-thrones",
+    "kind": "series",
+    "title": "Game of Thrones",
+    "originalTitle": "Game of Thrones",
+    "year": 2011,
+    "country": "US",
+    "cast": [
+      "Emilia Clarke",
+      "Kit Harington",
+      "Jon Snow",
+      "Daenerys",
+      "Tyrion",
+      "Peter Dinklage",
+      "Cersei"
+    ],
+    "aliases": [
+      "Juego de tronos",
+      "GOT"
+    ],
+    "tags": [
+      "2010s",
+      "fantasia",
+      "drama"
+    ],
+    "clips": {
+      "music": {
+        "type": "youtube",
+        "videoId": "eCemS3f-LDU",
+        "at": 8
+      },
+      "scene": {
+        "type": "youtube",
+        "videoId": "O-O8Er94TJI",
+        "at": 42
+      },
+      "famous": {
+        "type": "youtube",
+        "videoId": "O-O8Er94TJI",
+        "at": 84
+      }
+    },
+    "clues": {
+      "text": {
+        "es": "Varias familias pelean por una silla incomodísima mientras algo baja del norte.",
+        "en": "Several families fight over a very uncomfortable chair while something comes down from the north."
+      },
+      "titlePic": {
+        "emoji": "🐉👑❄️",
+        "images": []
+      }
+    }
+  },
+  {
+    "id": "graduados",
+    "kind": "series",
+    "title": "Graduados",
+    "originalTitle": "Graduados",
+    "year": 2012,
+    "country": "AR",
+    "cast": [
+      "Daniel Hendler",
+      "Nancy Dupláa",
+      "Luciano Cáceres",
+      "Isabel Macedo",
+      "Andy",
+      "Loli",
+      "Pablo",
+      "Vero"
+    ],
+    "aliases": [],
+    "tags": [
+      "2010s",
+      "argentina",
+      "comedia",
+      "novela"
+    ],
+    "clips": {
+      "music": {
+        "type": "youtube",
+        "videoId": "bdB7dj_aJvQ",
+        "at": 5
+      },
+      "scene": {
+        "type": "youtube",
+        "videoId": "KWGImERVt7c",
+        "at": 144
+      },
+      "famous": {
+        "type": "youtube",
+        "videoId": "KWGImERVt7c",
+        "at": 288
+      }
+    },
+    "clues": {
+      "text": {
+        "es": "Un paseador de perros que nunca dejó los ochenta descubre que tuvo un hijo la noche del egreso.",
+        "en": "A dog walker stuck in the eighties finds out he fathered a son on graduation night."
+      },
+      "titlePic": {
+        "emoji": "🎓📼👨‍🎤",
+        "images": []
+      }
+    }
+  },
+  {
+    "id": "violetta",
+    "kind": "series",
+    "title": "Violetta",
+    "originalTitle": "Violetta",
+    "year": 2012,
+    "country": "AR",
+    "cast": [
+      "Martina Stoessel",
+      "Tini",
+      "Jorge Blanco",
+      "León",
+      "Diego Ramos",
+      "Mercedes Lambre",
+      "Ludmila"
+    ],
+    "aliases": [
+      "Violeta"
+    ],
+    "tags": [
+      "2010s",
+      "argentina",
+      "juvenil",
+      "disney"
+    ],
+    "clips": {
+      "music": {
+        "type": "youtube",
+        "videoId": "htr5lQW0Z-4",
+        "at": 20
+      },
+      "scene": {
+        "type": "youtube",
+        "videoId": "e5wn2skutb4",
+        "at": 36
+      },
+      "famous": {
+        "type": "youtube",
+        "videoId": "e5wn2skutb4",
+        "at": 73
+      }
+    },
+    "clues": {
+      "text": {
+        "es": "Vuelve a Buenos Aires después de años en Europa y se anota a escondidas en un estudio de música.",
+        "en": "She returns to Buenos Aires after years in Europe and secretly enrols in a music studio."
+      },
+      "titlePic": {
+        "emoji": "💜🎤🎹",
+        "images": []
+      }
+    }
+  },
+  {
+    "id": "peaky-blinders",
+    "kind": "series",
+    "title": "Peaky Blinders",
+    "originalTitle": "Peaky Blinders",
+    "year": 2013,
+    "country": "UK",
+    "cast": [
+      "Cillian Murphy",
+      "Thomas Shelby",
+      "Tommy Shelby",
+      "Arthur Shelby"
+    ],
+    "aliases": [],
+    "tags": [
+      "2010s",
+      "crimen",
+      "drama"
+    ],
+    "clips": {
+      "music": {
+        "type": "youtube",
+        "videoId": "RrxePKps87k",
+        "at": 10
+      },
+      "scene": {
+        "type": "youtube",
+        "videoId": "iSpEYm3BRgw",
+        "at": 36
+      },
+      "famous": {
+        "type": "youtube",
+        "videoId": "iSpEYm3BRgw",
+        "at": 72
+      }
+    },
+    "clues": {
+      "text": {
+        "es": "En Birmingham, después de la Primera Guerra, una familia lleva hojitas de afeitar en la gorra.",
+        "en": "In Birmingham after the First World War, a family keeps razor blades in their caps."
+      },
+      "titlePic": {
+        "emoji": "🧢🚬🐎",
+        "images": []
+      }
+    }
+  },
+  {
+    "id": "el-marginal",
+    "kind": "series",
+    "title": "El marginal",
+    "originalTitle": "El marginal",
+    "year": 2016,
+    "country": "AR",
+    "cast": [
+      "Juan Minujín",
+      "Nicolás Furtado",
+      "Claudio Rissi",
+      "Diosito",
+      "Borges",
+      "Pastor",
+      "Gerardo Romano"
+    ],
+    "aliases": [
+      "Marginal"
+    ],
+    "tags": [
+      "2010s",
+      "argentina",
+      "crimen"
+    ],
+    "clips": {
+      "music": {
+        "type": "youtube",
+        "videoId": "3HTFcWmaEn0",
+        "at": 24
+      },
+      "scene": {
+        "type": "youtube",
+        "videoId": "QaiIKL9VArM",
+        "at": 42
+      },
+      "famous": {
+        "type": "youtube",
+        "videoId": "QaiIKL9VArM",
+        "at": 84
+      }
+    },
+    "clues": {
+      "text": {
+        "es": "Un expolicía entra con otra identidad a San Onofre para encontrar a una chica secuestrada.",
+        "en": "An ex-cop goes into prison under a false name to find a kidnapped girl."
+      },
+      "titlePic": {
+        "emoji": "⛓️🔪🏚️",
+        "images": []
+      }
+    }
+  },
+  {
+    "id": "stranger-things",
+    "kind": "series",
+    "title": "Stranger Things",
+    "originalTitle": "Stranger Things",
+    "year": 2016,
+    "country": "US",
+    "cast": [
+      "Millie Bobby Brown",
+      "Eleven",
+      "Winona Ryder",
+      "Once",
+      "Hopper",
+      "David Harbour",
+      "Mike",
+      "Dustin"
+    ],
+    "aliases": [
+      "Cosas extrañas"
+    ],
+    "tags": [
+      "2010s",
+      "scifi",
+      "suspenso"
+    ],
+    "clips": {
+      "music": {
+        "type": "youtube",
+        "videoId": "2-McxnHrP-I",
+        "at": 8
+      },
+      "scene": {
+        "type": "youtube",
+        "videoId": "bV0RAcuG2Ao",
+        "at": 63
+      },
+      "famous": {
+        "type": "youtube",
+        "videoId": "bV0RAcuG2Ao",
+        "at": 188
+      }
+    },
+    "clues": {
+      "text": {
+        "es": "Desaparece un chico en Indiana y sus amigos encuentran a una nena rapada que ama los waffles.",
+        "en": "A boy vanishes in Indiana and his friends find a girl with a shaved head who loves waffles."
+      },
+      "titlePic": {
+        "emoji": "🚲🧇🔦",
+        "images": []
+      }
+    }
+  },
+  {
+    "id": "casa-de-papel",
+    "kind": "series",
+    "title": "La casa de papel",
+    "originalTitle": "La casa de papel",
+    "year": 2017,
+    "country": "ES",
+    "cast": [
+      "Úrsula Corberó",
+      "Álvaro Morte",
+      "Tokio",
+      "El Profesor",
+      "Berlín",
+      "Pedro Alonso"
+    ],
+    "aliases": [
+      "Money Heist"
+    ],
+    "tags": [
+      "2010s",
+      "crimen"
+    ],
+    "clips": {
+      "music": {
+        "type": "youtube",
+        "videoId": "9KKqFjCpPL4",
+        "at": 15
+      },
+      "scene": {
+        "type": "youtube",
+        "videoId": "BvhF0phFa0g",
+        "at": 72
+      },
+      "famous": {
+        "type": "youtube",
+        "videoId": "BvhF0phFa0g",
+        "at": 145
+      }
+    },
+    "clues": {
+      "text": {
+        "es": "Ocho personas con nombre de ciudad entran a un lugar donde se fabrica la plata.",
+        "en": "Eight people named after cities break into the place where money is printed."
+      },
+      "titlePic": {
+        "emoji": "🏠📄💶",
+        "images": []
+      }
+    }
+  },
+  {
+    "id": "juego-del-calamar",
+    "kind": "series",
+    "title": "El juego del calamar",
+    "originalTitle": "Squid Game",
+    "year": 2021,
+    "country": "KR",
+    "cast": [
+      "Lee Jung-jae",
+      "Gi-hun",
+      "Seong Gi-hun"
+    ],
+    "aliases": [
+      "Squid Game",
+      "Ojingeo Geim"
+    ],
+    "tags": [
+      "2020s",
+      "suspenso"
+    ],
+    "clips": {
+      "music": {
+        "type": "youtube",
+        "videoId": "81hTGbPIXx4",
+        "at": 3
+      },
+      "scene": {
+        "type": "youtube",
+        "videoId": "N6Bn9-oKEOY",
+        "at": 50
+      },
+      "famous": {
+        "type": "youtube",
+        "videoId": "N6Bn9-oKEOY",
+        "at": 100
+      }
+    },
+    "clues": {
+      "text": {
+        "es": "456 personas endeudadas aceptan volver a jugar en el patio. El que pierde no vuelve.",
+        "en": "456 people in debt agree to play playground games again. Losers don't come back."
+      },
+      "titlePic": {
+        "emoji": "🦑🟢🔺",
+        "images": []
+      }
+    }
+  },
+  {
+    "id": "el-encargado",
+    "kind": "series",
+    "title": "El encargado",
+    "originalTitle": "El encargado",
+    "year": 2022,
+    "country": "AR",
+    "cast": [
+      "Guillermo Francella",
+      "Eliseo",
+      "Gabriel Goity",
+      "Zambrano"
+    ],
+    "aliases": [
+      "The Boss"
+    ],
+    "tags": [
+      "2020s",
+      "argentina",
+      "comedia"
+    ],
+    "clips": {
+      "music": {
+        "type": "youtube",
+        "videoId": "tdAeaEQdFRM",
+        "at": 2
+      },
+      "scene": {
+        "type": "youtube",
+        "videoId": "8j8f8d0cO-k",
+        "at": 28
+      },
+      "famous": {
+        "type": "youtube",
+        "videoId": "8j8f8d0cO-k",
+        "at": 56
+      }
+    },
+    "clues": {
+      "text": {
+        "es": "Parece servicial, pero conoce los secretos de todo el edificio y no piensa irse por una pileta.",
+        "en": "He seems helpful, but he knows everyone's secrets and won't lose his job over a swimming pool."
+      },
+      "titlePic": {
+        "emoji": "🧹🏢😈",
+        "images": []
+      }
+    }
+  },
+  {
+    "id": "merlina",
+    "kind": "series",
+    "title": "Merlina",
+    "originalTitle": "Wednesday",
+    "year": 2022,
+    "country": "US",
+    "cast": [
+      "Jenna Ortega",
+      "Merlina Addams",
+      "Dedos",
+      "Enid",
+      "Catherine Zeta-Jones"
+    ],
+    "aliases": [
+      "Wednesday",
+      "Merlina Addams",
+      "Miércoles"
+    ],
+    "tags": [
+      "2020s",
+      "comedia",
+      "fantasia"
+    ],
+    "clips": {
+      "music": {
+        "type": "youtube",
+        "videoId": "RVhdHAqoE_c",
+        "at": 5
+      },
+      "scene": {
+        "type": "youtube",
+        "videoId": "NakTu_VZxJ0",
+        "at": 51
+      },
+      "famous": {
+        "type": "youtube",
+        "videoId": "NakTu_VZxJ0",
+        "at": 20
+      }
+    },
+    "clues": {
+      "text": {
+        "es": "La expulsan por tirar pirañas en la pileta y la mandan al internado donde se conocieron sus padres.",
+        "en": "Expelled for putting piranhas in the pool, she's sent to the boarding school where her parents met."
+      },
+      "titlePic": {
+        "emoji": "🖤🎻🖐️",
+        "images": []
+      }
+    }
+  },
+  {
+    "id": "last-of-us",
+    "kind": "series",
+    "title": "The Last of Us",
+    "originalTitle": "The Last of Us",
+    "year": 2023,
+    "country": "US",
+    "cast": [
+      "Pedro Pascal",
+      "Bella Ramsey",
+      "Joel",
+      "Ellie"
+    ],
+    "aliases": [],
+    "tags": [
+      "2020s",
+      "drama",
+      "scifi"
+    ],
+    "clips": {
+      "music": {
+        "type": "youtube",
+        "videoId": "Pt1pOY3_W64",
+        "at": 10
+      },
+      "scene": {
+        "type": "youtube",
+        "videoId": "36WRGT4TRRY",
+        "at": 63
+      },
+      "famous": {
+        "type": "youtube",
+        "videoId": "36WRGT4TRRY",
+        "at": 126
+      }
+    },
+    "clues": {
+      "text": {
+        "es": "Un contrabandista cruza el país con una chica de 14 años inmune a un hongo.",
+        "en": "A smuggler crosses the country with a 14-year-old immune to a fungus."
+      },
+      "titlePic": {
+        "emoji": "🍄👨‍👧🎸",
+        "images": []
+      }
+    }
+  },
+  {
+    "id": "eternauta",
+    "kind": "series",
+    "title": "El Eternauta",
+    "originalTitle": "El Eternauta",
+    "year": 2025,
+    "country": "AR",
+    "cast": [
+      "Ricardo Darín",
+      "Juan Salvo",
+      "Carla Peterson",
+      "César Troncoso",
+      "Favalli"
+    ],
+    "aliases": [
+      "The Eternaut"
+    ],
+    "tags": [
+      "2020s",
+      "argentina",
+      "scifi"
+    ],
+    "clips": {
+      "music": {
+        "type": "youtube",
+        "videoId": "v0yWNtaraok",
+        "at": 20
+      },
+      "scene": {
+        "type": "youtube",
+        "videoId": "ykLTd5aTa88",
+        "at": 30,
+        "zoom": 1.35
+      },
+      "famous": {
+        "type": "youtube",
+        "videoId": "ykLTd5aTa88",
+        "at": 91,
+        "zoom": 1.35
+      }
+    },
+    "clues": {
+      "text": {
+        "es": "Una partida de truco se corta cuando empieza a nevar en Buenos Aires en pleno verano.",
+        "en": "A card game is interrupted when it starts snowing in Buenos Aires in the middle of summer."
+      },
+      "titlePic": {
+        "emoji": "❄️🤿🃏",
+        "images": []
+      }
+    }
+  }
+]

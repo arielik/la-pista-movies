@@ -1,0 +1,42 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <link rel="stylesheet" href="/style.css">
+  <title>La Pista Movies · Host</title>
+</head>
+<body>
+  <div class="status-dot" id="net"></div>
+  <div class="overlay" id="startOverlay">
+    <div>
+      <div class="logo" style="font-size:56px">La Pista <span>Movies</span></div>
+      <p class="muted" data-i18n="This is the cinema screen and scoreboard. Put it on a TV or laptop with speakers.">This is the cinema screen and scoreboard. Put it on a TV or laptop with speakers.</p>
+      <button class="primary" id="enable" style="font-size:24px;padding:18px 36px">🔊 <span data-i18n="Start the show">Start the show</span></button>
+      <p class="muted" id="keyErr"></p>
+    </div>
+  </div>
+
+  <div class="host">
+    <div class="main">
+      <div class="screen parked" id="screen">
+        <div class="slot" id="musicSlot"></div>
+        <div class="slot" id="videoSlot"></div>
+        <div class="cover" id="cover"></div>
+        <div class="caption" id="caption"></div>
+      </div>
+      <div class="main" id="main"></div>
+    </div>
+    <aside class="scores">
+      <div class="row" style="justify-content:space-between">
+        <div class="logo" style="font-size:22px;flex:0;white-space:nowrap">La Pista <span>Movies</span></div>
+        <span class="chip" style="flex:0;white-space:nowrap" id="roomChip"></span>
+      </div>
+      <div id="scores" class="scores"></div>
+      <div class="controls" id="controls"></div>
+    </aside>
+  </div>
+  <div id="toast" class="toast hidden"></div>
+  <script type="module" src="/js/host.js"></script>
+</body>
+</html>

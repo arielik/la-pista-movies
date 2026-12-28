@@ -1,0 +1,66 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <link rel="icon" href="/icon.svg">
+  <link rel="stylesheet" href="/style.css">
+  <title>La Pista Movies · Title editor</title>
+</head>
+<body>
+  <div class="editor">
+    <div class="row" style="justify-content:space-between">
+      <h1 class="logo" style="flex:0;white-space:nowrap" data-i18n="Title editor">Title editor</h1>
+      <button id="newBtn" class="primary" style="flex:0;white-space:nowrap">＋ <span data-i18n="New title">New title</span></button>
+    </div>
+
+    <form id="form" class="card hidden" autocomplete="off">
+      <input type="hidden" name="id">
+      <b id="formTitle"></b>
+      <div class="grid2">
+        <div>
+          <div class="row">
+            <div><label data-i18n="Movie or series">Movie or series</label>
+              <select name="kind"><option value="movie" data-i18n="Movie">Movie</option><option value="series" data-i18n="Series">Series</option></select></div>
+            <div><label data-i18n="Year">Year</label><input name="year" type="number" min="1900" max="2100"></div>
+            <div><label data-i18n="Country code">Country code</label><input name="country" maxlength="2" placeholder="AR"></div>
+          </div>
+          <label data-i18n="Title">Title</label><input name="title" required>
+          <label data-i18n="Original title">Original title</label><input name="originalTitle">
+          <label data-i18n="Also accept (comma separated)">Also accept (comma separated)</label><input name="aliases">
+          <label data-i18n="Cast and characters (comma separated)">Cast and characters (comma separated)</label><input name="cast">
+          <label data-i18n="Tags (comma separated)">Tags (comma separated)</label><input name="tags" placeholder="1990s, comedia">
+          <label data-i18n="Written clue in Spanish">Written clue in Spanish</label><textarea name="textEs" rows="2" maxlength="300"></textarea>
+          <label data-i18n="Written clue in English">Written clue in English</label><textarea name="textEn" rows="2" maxlength="300"></textarea>
+          <div id="pics"></div>
+          <label data-i18n="Notes for the judge (optional)">Notes for the judge (optional)</label><textarea name="notes" rows="2" maxlength="1000"></textarea>
+        </div>
+        <div>
+          <label><span data-i18n="Preview">Preview</span> <span class="muted" id="pos">0.0s</span></label>
+          <div id="previewBox" style="aspect-ratio:16/9;background:#0006;border-radius:12px;overflow:hidden">
+            <div id="ytBox" style="width:100%;height:100%"><div id="ytEditor"></div></div>
+            <video id="fileEl" controls playsinline class="hidden" style="width:100%;height:100%"></video>
+          </div>
+          <p class="muted" data-i18n="Load a clip, play it, and press “◀ now” to stamp the current second.">Load a clip, play it, and press “◀ now” to stamp the current second.</p>
+          <div id="clips"></div>
+          <label class="chip" style="cursor:pointer;margin-top:12px;display:inline-block">⬆ <span data-i18n="Upload a video or audio file">Upload a video or audio file</span><input type="file" id="upload" accept="audio/*,video/*" class="hidden"></label>
+        </div>
+      </div>
+      <div class="controls" style="margin-top:16px">
+        <button class="primary" type="submit">💾 <span data-i18n="Save">Save</span></button>
+        <button type="button" id="cancel" data-i18n="Cancel">Cancel</button>
+        <button type="button" id="del" class="bad" data-i18n="Delete">Delete</button>
+      </div>
+    </form>
+
+    <div class="card">
+      <input id="filter" type="search" placeholder="Search" data-i18n-placeholder="Search">
+      <table><thead><tr>
+        <th data-i18n="Title">Title</th><th data-i18n="Year">Year</th><th data-i18n="Clips">Clips</th><th data-i18n="Pictures">Pictures</th><th></th>
+      </tr></thead><tbody id="list"></tbody></table>
+    </div>
+  </div>
+  <div id="toast" class="toast hidden"></div>
+  <script type="module" src="/js/editor.js"></script>
+</body>
+</html>
