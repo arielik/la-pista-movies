@@ -1,7 +1,7 @@
 import { Net, $, h, countdown } from './net.js';
 import { voiceSupport, listen } from './voice.js';
 import { initI18n, t } from './i18n.js';
-import { stageLabel, kindLabel, textClue, pictureClue, sec, awardText } from './ui.js';
+import { stageLabel, kindLabel, textClue, pictureClue, sec, awardText, bonusPlaceholder, bonusQuestion, bonusWorth, creditsLine, wonPoints } from './ui.js';
 
 const params = new URLSearchParams(location.search);
 let state = null;
@@ -87,8 +87,8 @@ function render() {
     const stage = s.tiers[s.tier];
     clues.append(h('div', { class: 'clue' }, `${t('Round {n}/{total}', { n: s.tier + 1, total: s.tiers.length })} · ${stageLabel(stage.key)} · `, h('b', {}, t('{n} pts', { n: s.points }))));
   }
-  const live = !['reveal', 'cast', 'gameover', 'lobby'].includes(s.phase);
-  if (s.revealed.year && live) clues.append(h('div', { class: 'clue' }, `${kindLabel(s.revealed.kind)} · `, h('b', {}, s.revealed.year)));
+  const live = !['reveal', 'bonus', 'gameover', 'lobby'].includes(s.phase);
+  if (s.revealed.kind && live) clues.append(h('div', { class: 'clue' }, kindLabel(s.revealed.kind), s.revealed.year ? h('b', {}, ` · ${s.revealed.year}`) : ''));
   if (live && s.revealed.text) clues.append(textClue(s.revealed.text, 'small'));
   if (live && s.revealed.titlePic) clues.append(pictureClue(s.revealed.titlePic, 'small'));
 
@@ -97,6 +97,7 @@ function render() {
   const canBuzz = (s.phase === 'playing' || s.phase === 'window') && !mine.locked;
   const retry = iGuess && s.lastGuess && s.lastGuess.wrong ? s.lastGuess.text : '';
   const key = [s.phase, iGuess, canBuzz, mine.locked, s.guesser, s.round, s.tier, retry, mine.team, s.ready.join(','),
+    s.bonus && [s.bonus.step, s.bonus.got.length].join(),
     s.phase === 'reveal' && JSON.stringify(s.result)].join('|');
   if (key === stageKey && s.phase !== 'lobby' && s.phase !== 'gameover') return;
   stageKey = key;
@@ -142,18 +143,18 @@ function stageFor(s, mine, iGuess, retry) {
     case 'buzzing':
       return [buzzer(false, pressed ? '…' : t('LOCKED'), pressed)];
     case 'guess':
-    case 'cast': {
+    case 'bonus': {
       if (iGuess) return answerForm(s, retry);
       const name = guesser ? guesser.name : t('Someone');
       return [buzzer(false, t('WAIT')), h('div', { class: 'big' },
-        s.phase === 'cast' ? t('{name} is naming the cast for a bonus…', { name }) : t('{name} is guessing…', { name }))];
+        s.phase === 'bonus' ? `⭐ ${name}: ${bonusQuestion(s.bonus)}` : t('{name} is guessing…', { name }))];
     }
     case 'reveal': {
       const r = s.result;
       const w = r.winner;
       const won = w && (w.id === me.playerId || (teamPlay && w.team === mine.team));
       if (won) vibrate([40, 30, 40, 30, 120]);
-      const pts = w ? `+${w.points}${w.castPoints ? ` (${t('+{n} cast', { n: w.castPoints })})` : ''}` : '';
+      const pts = w ? wonPoints(w) : '';
       const who = w ? (teamPlay && w.teamName && w.name !== w.teamName ? `${w.name} (${w.teamName})` : w.name) : '';
       let headline;
       if (!w) headline = `${t('Nobody got it')} 😅`;
@@ -161,7 +162,7 @@ function stageFor(s, mine, iGuess, retry) {
       else headline = t('{who} got it {pts}', { who, pts });
       return [
         h('div', { class: 'big' }, headline),
-        h('div', { class: 'answer' }, r.title, h('small', {}, [r.cast, r.year].filter(Boolean).join(' · '))),
+        h('div', { class: 'answer' }, r.title, h('small', {}, creditsLine(r))),
         ranking(s),
       ];
     }
@@ -220,8 +221,9 @@ function stopListening() {
 
 function answerForm(s, retry) {
   const mode = s.settings.judge ? 'host' : s.settings.guessMode; // a judge always decides
-  const cast = s.phase === 'cast';
-  const input = h('input', { id: 'guessInput', placeholder: cast ? t('Actor or character…') : t('Title of the movie or series…'), autocomplete: 'off', autocorrect: 'off', spellcheck: 'false', enterkeyhint: 'send' });
+  const bonus = s.phase === 'bonus' ? s.bonus : null;
+  const yearStep = !!bonus && bonus.step === 'year';
+  const input = h('input', { id: 'guessInput', placeholder: bonus ? bonusPlaceholder(bonus) : t('Title of the movie or series…'), inputmode: yearStep ? 'numeric' : 'text', autocomplete: 'off', autocorrect: 'off', spellcheck: 'false', enterkeyhint: 'send' });
   const btn = h('button', { class: mode === 'voice' ? '' : 'primary' }, t('Submit'));
   const sendGuess = (text, alternatives = []) => {
     stopListening();
@@ -240,7 +242,7 @@ function answerForm(s, retry) {
   let mic = null;
   const v = voiceSupport();
   if (mode === 'voice' && v.ok) {
-    mic = h('button', { class: 'mic' }, '🎤', h('small', {}, cast ? t('Tap & say an actor or character') : t('Tap & say the title')));
+    mic = h('button', { class: 'mic' }, '🎤', h('small', {}, bonus ? t('Tap & say it') : t('Tap & say the title')));
     mic.addEventListener('click', () => {
       if (listening) return stopListening();
       mic.classList.add('on');
@@ -258,16 +260,19 @@ function answerForm(s, retry) {
 
   vibrate(80);
   const title = {
-    host: cast ? `🎤 ${t('Bonus! Say an actor or character out loud!')}` : `🎤 ${t('Say it out loud!')}`,
-    voice: cast ? `⭐ ${t('Bonus! Who’s in the cast?')}` : `🎤 ${t('Your guess!')}`,
-    auto: cast ? `⭐ ${t('Bonus! Who’s in the cast?')}` : `✍️ ${t('Your guess!')}`,
+    host: `🎤 ${t('Say it out loud!')}`,
+    voice: `🎤 ${t('Your guess!')}`,
+    auto: `✍️ ${t('Your guess!')}`,
   }[mode];
   return [
-    h('div', { class: 'big' }, title),
+    h('div', { class: 'big' }, bonus ? `⭐ ${bonusQuestion(bonus)}` : title),
+    bonus ? h('p', { class: 'muted' }, `${t('Bonus {i}/{n}', { i: bonus.index, n: bonus.total })} · ${bonusWorth(bonus)} · ${t('a miss costs nothing')}`) : null,
+    bonus && bonus.got.length ? h('p', { class: 'heard' }, `✓ ${bonus.got.join(', ')}. ${t('One more!')}`) : null,
     mic,
     heard,
     mode === 'voice' && !v.ok ? h('p', { class: 'warn' }, `⚠️ ${t(v.reason)}`) : null,
     h('div', { class: 'guessbox' }, input, btn),
+    bonus ? h('button', { onclick: () => { stopListening(); net.send({ type: 'pass' }); } }, `⏭ ${t('Skip this question')}`) : null,
     mode === 'host' ? h('p', { class: 'muted' }, s.settings.judge ? t('Or type it. The judge decides.') : t('Or type it. The host decides.')) : null,
   ];
 }

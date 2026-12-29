@@ -12,7 +12,7 @@ Each title is played over 3, 4 or 5 rounds, from hardest to easiest:
 | Scene, no sound | a few seconds of video | ✓ | ✓ | ✓ |
 | Famous scene | the well-known moment, with sound | ✓ | ✓ | ✓ |
 
-The year, and whether it's a movie or a series, show from the start. Points drop each round: 100, 80, 60, 40, 20.
+Whether it's a movie or a series shows from the start (and the year too, if its bonus is off). Points drop each round: 100, 80, 60, 40, 20.
 
 | Difficulty | Soundtrack | Scene | Famous scene |
 |---|---|---|---|
@@ -42,7 +42,7 @@ The server prints the addresses:
 
 ## Titles and clips
 
-The library is `data/titles.json`: 106 titles, listed with a link to every clip in [docs/TITLES.md](docs/TITLES.md) (spoilers!). Clips stream from YouTube out of the box, so the host computer needs internet. If YouTube refuses one (removed, or blocked in your country), the game moves on to the next clue and the server prints which clip it was, so you can swap it in the editor.
+The library is `data/titles.json`: 547 titles from 1989 to 2025 (394 movies, 189 of them Oscar winners, and 153 series), listed with a link to every clip in [docs/TITLES.md](docs/TITLES.md) (spoilers!). Clips stream from YouTube out of the box, so the host computer needs internet. If YouTube refuses one (removed, or blocked in your country), the game moves on to the next clue and the server prints which clip it was, so you can swap it in the editor.
 
 ```bash
 npm run check                          # does every video still exist and allow embedding?
@@ -68,7 +68,8 @@ npm run list                           # rewrite docs/TITLES.md after editing
 | 🎯 **Solo / together · score attack** | One player or the whole room against the maximum score. |
 
 - **Teams (2–4):** points are pooled, and a wrong answer locks out the whole team for that round.
-- **Cast bonus:** set above 0, a correct title is followed by 8 s to name an actor or character for extra points. The surname alone counts ("Darín").
+- **Movies, series or both:** the first choice in the lobby. **Only Oscar winners** narrows it down further; it goes by the `oscar` tag.
+- **Bonus questions:** the title is the main score. Whoever names it is then asked for the director (the creator, for a series), the main actors and the year: 10 points, 5 for each of up to two actors, and 10 with one year of slack. A miss or a skip costs nothing. The surname alone counts ("Darín"), and both actors can go in one answer. Cartoons ask for characters instead of actors, and a question is left out when the title has no data for it. Set any of them to 0 to turn it off.
 - **Host override:** without a judge, the host screen has ✓/✗ buttons in case the matcher gets one wrong.
 
 ### Playing with a judge
@@ -76,8 +77,8 @@ npm run list                           # rewrite docs/TITLES.md after editing
 Press **📱 Show judge QR** in the lobby, let only the judge scan it, then hide it. Only one device can hold the seat; it reconnects after the screen locks, and **🚪 Free the judge seat** invalidates the old code.
 
 - **Pacing:** before every round the game waits. Players tap **I'm ready** on their phones, and the judge sees who is ready and presses **▶ Play round**. The judge can also **🔁 Replay** a clip or **⏭ Skip** to the next round.
-- **Answer sheet:** the judge sees title, cast, year, accepted aliases, both clues and your notes.
-- **Rulings:** after a buzz, the player says (or types) the answer, and the judge taps ✓ or ✗ for the title and then for the cast bonus.
+- **Answer sheet:** the judge sees title, director, cast, characters, year, accepted aliases, both clues and your notes.
+- **Rulings:** after a buzz, the player says (or types) the answer, and the judge taps ✓ or ✗ for the title and then for each bonus question (for the actors, how many they got right).
 - **Give this title to:** at any moment, the judge can hand the current title to any player or team, for example someone who shouted it without buzzing, or to nobody.
 - **Score corrections:** −10 / +10 for each player or team, also after the last title, so the judge settles the final winner.
 

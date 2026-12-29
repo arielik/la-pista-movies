@@ -25,17 +25,20 @@ const yt = (videoId, at, extra) => ({ type: 'youtube', videoId, at, ...extra });
 
 const TITANIC = {
   id: 'titanic', kind: 'movie', title: 'Titanic', originalTitle: 'Titanic', year: 1997, country: 'US',
-  cast: ['Leonardo DiCaprio', 'Kate Winslet', 'Jack Dawson'], aliases: [], tags: ['1990s'],
+  director: ['James Cameron'], cast: ['Leonardo DiCaprio', 'Kate Winslet'], characters: ['Jack Dawson'], aliases: [], tags: ['1990s'],
   clips: { music: yt('music000000', 10), scene: yt('scene000000', 20, { zoom: 1.35 }), famous: yt('famous00000', 40) },
   clues: { text: { es: 'Un barco y un iceberg.', en: 'A ship and an iceberg.' }, titlePic: { emoji: '🚢🧊', images: [] } },
 };
 
 const make = (id, title, cast, extra = {}) => ({ ...TITANIC, id, title, originalTitle: title, cast, ...extra });
 
+// The bonus questions are on by default in the app; most tests are about the rest.
+const NO_BONUS = { bonusDirector: 0, bonusCast: 0, bonusYear: 0 };
+
 /** A one-title room with two players, Ana and Beto. */
 function setup(settings = {}, titles = [TITANIC], opts = {}) {
   const clock = new FakeClock();
-  const room = new Room({ code: 'TEST', getTracks: () => titles, clock, rand: () => 0.5, settings: { rounds: 1, ...settings }, ...opts });
+  const room = new Room({ code: 'TEST', getTracks: () => titles, clock, rand: () => 0.5, settings: { rounds: 1, ...NO_BONUS, ...settings }, ...opts });
   const media = [];
   room.on('media', (c) => media.push(c));
   const a = room.join('Ana');
@@ -45,4 +48,4 @@ function setup(settings = {}, titles = [TITANIC], opts = {}) {
 
 const plays = (media) => media.filter((c) => c.action === 'play' && c.stage !== 'reveal');
 
-module.exports = { FakeClock, TITANIC, make, setup, plays };
+module.exports = { NO_BONUS, FakeClock, TITANIC, make, setup, plays };

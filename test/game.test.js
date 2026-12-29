@@ -166,50 +166,103 @@ test('wrong guess penalty', () => {
   assert.strictEqual(a.score, -10);
 });
 
-test('cast bonus step: correct title, then the same player names the cast', () => {
-  const { clock, room, a } = setup({ castBonus: 30 });
-  room.start();
-  toFirstClip(clock);
-  buzzIn(clock, room, a.id);
-  room.guess(a.id, 'titanic');
-  assert.strictEqual(room.phase, 'cast');
-  assert.strictEqual(a.score, 100);
-  assert.strictEqual(room.view('player').result, null, 'still hidden during the bonus step');
+const ALL_BONUS = { bonusDirector: 10, bonusCast: 5, bonusYear: 10 };
+
+/** Ana names the title with the first clip and gets the bonus questions. */
+function toBonus(settings = {}, titles) {
+  const s = setup({ ...ALL_BONUS, ...settings }, titles);
+  s.room.start();
+  toFirstClip(s.clock);
+  buzzIn(s.clock, s.room, s.a.id);
+  if (settings.guessMode === 'host') s.room.judge(true);
+  else s.room.guess(s.a.id, s.room.track.title);
+  return s;
+}
+
+test('bonus questions: director, two actors and the year, all by the same player', () => {
+  const { room, a, b } = toBonus();
+  assert.strictEqual(room.phase, 'bonus');
+  assert.deepStrictEqual([room.bonus.step, room.bonus.index, room.bonus.total], ['director', 1, 3]);
+  assert.strictEqual(room.view('player').result, null, 'still hidden during the questions');
+  assert.ok(!room.guess(b.id, 'james cameron'), 'only whoever named the title');
+  room.guess(a.id, 'cameron');
+  assert.strictEqual(room.bonus.step, 'cast');
+  assert.strictEqual(a.score, 110);
   room.guess(a.id, 'dicaprio');
-  assert.strictEqual(room.phase, 'reveal');
-  assert.strictEqual(a.score, 130);
-  assert.strictEqual(room.result.winner.castPoints, 30);
-});
-
-test('cast bonus step: wrong cast or timeout keeps only the title points', () => {
-  const s1 = setup({ castBonus: 30 });
-  s1.room.start();
-  toFirstClip(s1.clock);
-  buzzIn(s1.clock, s1.room, s1.a.id);
-  s1.room.guess(s1.a.id, 'titanic');
-  s1.room.guess(s1.a.id, 'tom hanks');
-  assert.strictEqual(s1.room.phase, 'reveal');
-  assert.strictEqual(s1.a.score, 100);
-
-  const s2 = setup({ castBonus: 30, castMs: 8000 });
-  s2.room.start();
-  toFirstClip(s2.clock);
-  buzzIn(s2.clock, s2.room, s2.a.id);
-  s2.room.guess(s2.a.id, 'titanic');
-  s2.clock.advance(8000);
-  assert.strictEqual(s2.room.phase, 'reveal');
-  assert.strictEqual(s2.a.score, 100);
-});
-
-test('host judges the cast step too', () => {
-  const { clock, room, a } = setup({ guessMode: 'host', castBonus: 20 });
-  room.start();
-  toFirstClip(clock);
-  buzzIn(clock, room, a.id);
-  room.judge(true);
-  assert.strictEqual(room.phase, 'cast');
-  room.judge(true);
+  assert.deepStrictEqual(room.bonus.got, ['Leonardo DiCaprio'], 'one more to go');
+  room.guess(a.id, 'leonardo dicaprio y winslet');
+  assert.strictEqual(room.bonus.step, 'year');
   assert.strictEqual(a.score, 120);
+  room.guess(a.id, '1998');
+  assert.strictEqual(room.phase, 'reveal', 'one year off is fine');
+  assert.strictEqual(a.score, 130);
+  assert.deepStrictEqual([room.result.winner.points, room.result.winner.bonusPoints], [100, 30]);
+});
+
+test('bonus questions: both actors in one answer', () => {
+  const { room, a } = toBonus({ bonusDirector: 0, bonusYear: 0 });
+  room.guess(a.id, 'Kate Winslet y Leo Di Caprio, DiCaprio');
+  assert.strictEqual(room.phase, 'reveal');
+  assert.strictEqual(a.score, 110);
+});
+
+test('bonus questions: a miss, a skip or running out of time costs nothing and moves on', () => {
+  const { clock, room, a } = toBonus({ bonusMs: 9000 });
+  room.guess(a.id, 'spielberg');
+  assert.strictEqual(room.bonus.step, 'cast');
+  room.guess(a.id, 'winslet');
+  clock.advance(9000);
+  assert.strictEqual(room.bonus.step, 'year', 'keeps the actor they did name');
+  assert.ok(room.pass(a.id));
+  assert.strictEqual(room.phase, 'reveal');
+  assert.strictEqual(a.score, 105);
+  assert.deepStrictEqual(room.rec.attempts.map((x) => [x.kind, x.correct]), [['title', true], ['director', false], ['cast', true]]);
+});
+
+test('bonus questions: the ones without data are not asked, and a series asks for its creator', () => {
+  const series = { ...TITANIC, kind: 'series', cast: [], characters: ['Titanic', 'Jack Dawson'], year: null };
+  const { room, a } = toBonus({}, [series]);
+  assert.deepStrictEqual([room.bonus.ask, room.bonus.total], ['creator', 2]);
+  room.pass(a.id);
+  assert.deepStrictEqual([room.bonus.ask, room.bonus.need], ['characters', 1], 'a cartoon asks for characters, but not the one in the title');
+  room.guess(a.id, 'jack dawson');
+  assert.strictEqual(a.score, 105);
+});
+
+test('bonus questions: the host judges them too, counting the actors', () => {
+  const { room, a } = toBonus({ guessMode: 'host' });
+  room.judge(true);
+  room.judge(true, 1);
+  assert.strictEqual(a.score, 115);
+  room.judge(false);
+  assert.strictEqual(room.phase, 'reveal');
+  assert.strictEqual(a.score, 115);
+});
+
+test('bonus questions: removing the player ends them', () => {
+  const { room, a } = toBonus();
+  room.kick(a.id);
+  assert.strictEqual(room.phase, 'reveal');
+});
+
+test('the year stays hidden while it is worth points', () => {
+  const on = setup(ALL_BONUS);
+  on.room.start();
+  assert.deepStrictEqual(on.room.view('player').revealed, { year: null, kind: 'movie' });
+  const off = setup();
+  off.room.start();
+  assert.strictEqual(off.room.view('player').revealed.year, 1997);
+});
+
+test('movies, series or both, and only Oscar winners', () => {
+  const list = [TITANIC, { ...TITANIC, id: 'o', tags: ['1990s', 'oscar'] }, { ...TITANIC, id: 's', kind: 'series' }];
+  const { room } = setup({}, list);
+  assert.deepStrictEqual(room.view('host').kindCounts, { movie: 2, series: 1, all: 3 });
+  room.updateSettings({ kind: 'series' });
+  assert.strictEqual(room.view('host').trackCount, 1);
+  room.updateSettings({ kind: 'all', oscar: true });
+  assert.strictEqual(room.view('host').trackCount, 1);
+  assert.deepStrictEqual(room.view('host').kindCounts, { movie: 1, series: 1, all: 1 });
 });
 
 test('voice mode: any recognition alternative may match, and a misheard guess gets one retry', () => {

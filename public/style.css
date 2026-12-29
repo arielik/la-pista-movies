@@ -229,3 +229,14 @@ table.stats th.sorted { color: var(--accent2); }
 .pic-big.pic-text { max-width: 760px; }
 .pic-big.pic-text p { font-size: 28px; line-height: 1.35; }
 .pic-small.pic-text p { font-size: 17px; }
+
+/* first choice in the lobby: movies, series or both */
+.kinds { display: grid; grid-template-columns: repeat(3, 1fr); gap: 12px; margin-top: 10px; }
+.kind { display: grid; justify-items: center; gap: 4px; padding: 18px 10px; border: 2px solid transparent; }
+.kind b { font-size: 20px; }
+.kind small { opacity: .7; font-weight: 400; }
+.kind.on { border-color: var(--accent2); background: #ffd1661f; }
+.kind-icon { font-size: 38px; line-height: 1.1; }
+.oscar { display: flex; align-items: center; gap: 8px; margin-top: 12px; font-size: 16px; cursor: pointer; width: fit-content; }
+.oscar input { width: 20px; height: 20px; }
+.verdicts button { font-size: 24px; }

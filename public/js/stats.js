@@ -27,7 +27,7 @@ const PLAYER_COLS = [
   [t('Avg round'), 'avgSolveTier', (p) => dash(p.avgSolveTier), -1],
   [t('Round 1'), 'teaseSolves', (p) => p.teaseSolves, 1],
   [t('Avg answer'), 'avgAnswerMs', (p) => sec(p.avgAnswerMs), -1],
-  [t('Cast'), 'castRate', (p) => (p.castTries ? `${p.castHits}/${p.castTries}` : '—'), 1],
+  [t('Bonus'), 'bonusRate', (p) => (p.bonusTries ? `${p.bonusHits}/${p.bonusTries}` : '—'), 1],
   [t('Wrong'), 'wrong', (p) => p.wrong, -1],
   [t('Streak'), 'bestStreak', (p) => p.bestStreak, 1],
 ];

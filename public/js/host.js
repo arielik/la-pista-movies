@@ -1,7 +1,7 @@
 import { Net, $, h, countdown } from './net.js';
 import { Screen } from './screen.js';
 import { initI18n, t } from './i18n.js';
-import { stageLabel, kindLabel, textClue, pictureClue, sec, awardText } from './ui.js';
+import { stageLabel, kindLabel, textClue, pictureClue, sec, awardText, bonusQuestion, bonusVerdict, bonusWorth, creditsLine, wonPoints } from './ui.js';
 
 const key = new URLSearchParams(location.search).get('key') || '';
 let state = null;
@@ -77,7 +77,7 @@ function renderScreen(s) {
   const live = !['lobby', 'gameover'].includes(s.phase);
   $('#screen').classList.toggle('parked', !live);
   if (!live) return;
-  const icon = s.clipBroken ? '📵' : s.phase === 'reveal' ? '🍿' : s.phase === 'guess' || s.phase === 'buzzing' || s.phase === 'cast' ? '🔔'
+  const icon = s.clipBroken ? '📵' : s.phase === 'reveal' ? '🍿' : s.phase === 'guess' || s.phase === 'buzzing' ? '🔔' : s.phase === 'bonus' ? '⭐'
     : { music: '🎵', text: '📖', title: '🧩', scene: '🎞️', famous: '🎬' }[(s.tiers[s.tier] || {}).key] || '🎬';
   const facts = [s.revealed.kind && kindLabel(s.revealed.kind), s.revealed.year].filter(Boolean).join(' · ');
   const r = s.phase === 'reveal' ? s.result : null;
@@ -87,7 +87,7 @@ function renderScreen(s) {
       h('div', { class: 'cover-icon' }, icon),
       h('div', { class: 'reveal-title' }, r.title),
       r.originalTitle ? h('div', { class: 'reveal-sub' }, `“${r.originalTitle}”`) : '',
-      h('div', { class: 'reveal-sub' }, [r.cast, r.year].filter(Boolean).join(' · ')));
+      h('div', { class: 'reveal-sub' }, creditsLine(r)));
   } else if (s.revealed.text || s.revealed.titlePic) {
     // The written and picture clues stay here between clips, where everyone looks.
     $('#cover').replaceChildren(...[h('div', { class: 'cover-kind' }, facts), textClue(s.revealed.text, 'big'), pictureClue(s.revealed.titlePic, 'big')].filter(Boolean));
@@ -120,6 +120,7 @@ function lobby(s) {
         h('div', { class: 'code' }, s.code))),
     s.settings.judge ? judgeCard(s) : null,
     s.teams && s.settings.playMode === 'versus' ? teamsLobby(s) : null,
+    kindChoice(s),
     settingsForm(s),
     agentTeaser(),
     h('div', { class: 'controls' },
@@ -129,6 +130,24 @@ function lobby(s) {
       h('a', { href: `/stats?key=${encodeURIComponent(key)}`, target: '_blank' }, h('button', {}, `🏆 ${t('Leaderboard')}`))),
     h('p', { class: 'muted' }, t('{n} title(s) match the current filters.', { n: s.trackCount })),
   ];
+}
+
+// First choice of the night: movies, series or both, and maybe only Oscar winners.
+function kindChoice(s) {
+  const st = s.settings;
+  const option = (kind, icon, label) => h('button', {
+    class: `kind ${st.kind === kind ? 'on' : ''}`, 'aria-pressed': String(st.kind === kind),
+    onclick: () => send('settings', { patch: kind === 'series' ? { kind, oscar: false } : { kind } }),
+  }, h('span', { class: 'kind-icon' }, icon), h('b', {}, label), h('small', {}, t('{n} titles', { n: s.kindCounts[kind] })));
+  return h('div', { class: 'card' },
+    h('b', {}, t('What do you want to play with?')),
+    h('div', { class: 'kinds' },
+      option('movie', '🎬', t('Only movies')),
+      option('series', '📺', t('Only series')),
+      option('all', '🍿', t('Both'))),
+    st.kind === 'series' ? null : h('label', { class: 'oscar' },
+      h('input', { type: 'checkbox', checked: st.oscar, onchange: (e) => send('settings', { patch: { oscar: e.target.checked } }) }),
+      `🏆 ${t('Only Oscar winners')}`));
 }
 
 function settingsForm(s) {
@@ -147,13 +166,12 @@ function settingsForm(s) {
   return h('div', { class: 'card' },
     h('b', {}, t('Game settings')),
     h('div', { class: 'presets' },
-      preset(`🧑‍⚖️ ${t('Team vs team · with a judge')}`, { playMode: 'versus', teams: 2, judge: true, guessMode: 'host', castBonus: 20 }),
-      preset(`👥 ${t('Team vs team · voice, no judge')}`, { playMode: 'versus', teams: 2, judge: false, guessMode: 'voice', castBonus: 20 }),
-      preset(`🙋 ${t('Everyone for themselves · typed')}`, { playMode: 'versus', teams: 0, judge: false, guessMode: 'auto', castBonus: 0 }),
-      preset(`🎯 ${t('Solo / together · score attack')}`, { playMode: 'coop', judge: false, guessMode: 'voice', castBonus: 20 })),
+      preset(`🧑‍⚖️ ${t('Team vs team · with a judge')}`, { playMode: 'versus', teams: 2, judge: true, guessMode: 'host' }),
+      preset(`👥 ${t('Team vs team · voice, no judge')}`, { playMode: 'versus', teams: 2, judge: false, guessMode: 'voice' }),
+      preset(`🙋 ${t('Everyone for themselves · typed')}`, { playMode: 'versus', teams: 0, judge: false, guessMode: 'auto' }),
+      preset(`🎯 ${t('Solo / together · score attack')}`, { playMode: 'coop', judge: false, guessMode: 'voice' })),
     h('div', { class: 'settings' },
       numIn('rounds', t('Titles per game'), { min: 1 }),
-      sel('kind', t('What to guess'), [['all', t('Movies and series')], ['movie', t('Only movies')], ['series', t('Only series')]]),
       sel('origin', t('Where from'), [['all', t('Argentina and the world')], ['argentina', t('Only from Argentina')], ['world', t('Only from the rest of the world')]]),
       sel('stages', t('Rounds per title'), [
         [3, t('3 · soundtrack, scene, famous scene')],
@@ -174,7 +192,10 @@ function settingsForm(s) {
             .map(([v, l]) => h('option', { value: v, selected: judgeChoice(st) === v }, l)))),
       st.judge ? null : sel('guessMode', t('How guesses work'), [['auto', t('Typed on the phone')], ['voice', t('Voice on the phone (no judge)')], ['host', t('Spoken, host judges')]]),
       !st.judge && st.guessMode === 'voice' ? sel('voiceLang', t('Voice language'), [['es-AR', 'Español (Argentina)'], ['es-ES', 'Español (España)'], ['es-MX', 'Español (México)'], ['es-US', 'Español (EE. UU.)'], ['en-US', 'English (US)'], ['en-GB', 'English (UK)'], ['pt-BR', 'Português (Brasil)'], ['fr-FR', 'Français'], ['it-IT', 'Italiano']]) : null,
-      numIn('castBonus', t('Cast bonus step (pts, 0 = off)')),
+      numIn('bonusDirector', t('Bonus: director (pts, 0 = off)')),
+      numIn('bonusCast', t('Bonus: each main actor, up to 2 (pts, 0 = off)')),
+      numIn('bonusYear', t('Bonus: year, ±1 (pts, 0 = off)')),
+      numIn('bonusMs', t('Time per bonus question (s)'), { scale: 1000, min: 3 }),
       sel('lockScope', st.teams ? t('Wrong guess locks the team out for') : t('Wrong guess locks you out for'), [['tier', t('This round')], ['round', t('The whole title')]]),
       numIn('wrongPenalty', t('Wrong guess penalty (pts)')),
       numIn('windowMs', t('Buzz window (s)'), { scale: 1000, min: 1 }),
@@ -274,9 +295,9 @@ function inGame(s) {
     const r = s.result;
     const w = r.winner;
     out.push(h('div', { class: 'status buzz' }, w
-      ? `🎉 ${w.name}${w.teamName && w.teamName !== w.name ? ` (${w.teamName})` : ''} +${w.points}${w.castPoints ? ` · ${t('+{n} cast', { n: w.castPoints })} ⭐` : ''}`
+      ? `🎉 ${w.name}${w.teamName && w.teamName !== w.name ? ` (${w.teamName})` : ''} ${wonPoints(w)}`
       : t('Nobody got it!')));
-    out.push(h('div', { class: 'reveal-sub' }, [r.originalTitle && `“${r.originalTitle}”`, r.cast, r.year].filter(Boolean).join(' · ')));
+    out.push(h('div', { class: 'reveal-sub' }, [r.originalTitle && `“${r.originalTitle}”`, creditsLine(r)].filter(Boolean).join(' · ')));
     return out;
   }
 
@@ -290,17 +311,21 @@ function inGame(s) {
   else if (s.phase === 'window') status = t('Buzz if you know it!');
   else if (s.phase === 'buzzing') status = `🔔 ${t('BUZZ!')}`;
   else if (s.phase === 'guess') status = `🔔 ${t('{name} is guessing…', { name: guesser ? guesser.name : '?' })}`;
-  else if (s.phase === 'cast') status = `✅ ${t('Correct! {name}: name the cast for +{n}', { name: guesser ? guesser.name : '?', n: s.settings.castBonus })}`;
+  else if (s.phase === 'bonus') status = `⭐ ${guesser ? guesser.name : '?'}: ${bonusQuestion(s.bonus)}`;
   out.push(h('div', { class: `status ${s.phase === 'guess' || s.phase === 'buzzing' ? 'buzz' : ''}` }, status));
 
+  if (s.phase === 'bonus') {
+    out.push(h('div', { class: 'hostclue muted' }, `${t('Correct! Bonus {i}/{n}', { i: s.bonus.index, n: s.bonus.total })} · ${bonusWorth(s.bonus)}`));
+    if (s.bonus.got.length) out.push(h('div', { class: 'hostclue' }, `✓ ${s.bonus.got.join(', ')}`));
+  }
+
   // With a judge, rulings happen on the judge's phone, not on the shared TV.
-  if ((s.phase === 'guess' || s.phase === 'cast') && !(guesser && guesser.bot) && !s.settings.judge) {
+  if ((s.phase === 'guess' || s.phase === 'bonus') && !(guesser && guesser.bot) && !s.settings.judge) {
     if (s.lastGuess) out.push(h('div', { class: 'hostclue' }, `“${s.lastGuess.text}”${s.lastGuess.wrong ? ` · ${t('not quite, one more try')}` : ''}`));
-    const cast = s.phase === 'cast';
     // In typed/voice modes these are overrides for when the matcher or the mic gets it wrong.
-    out.push(h('div', { class: 'controls', style: 'justify-content:center' },
-      h('button', { class: 'ok', style: 'font-size:24px', onclick: () => send('judge', { correct: true }) }, `✓ ${cast ? t('Correct cast') : t('Correct title')}`),
-      h('button', { class: 'bad', style: 'font-size:24px', onclick: () => send('judge', { correct: false }) }, `✗ ${cast ? t('Wrong cast') : t('Wrong title')}`)));
+    out.push(h('div', { class: 'controls verdicts', style: 'justify-content:center' }, s.phase === 'bonus' ? bonusVerdict(s.bonus, send) : [
+      h('button', { class: 'ok', onclick: () => send('judge', { correct: true }) }, `✓ ${t('Correct title')}`),
+      h('button', { class: 'bad', onclick: () => send('judge', { correct: false }) }, `✗ ${t('Wrong title')}`)]));
   }
   if (s.lastWrong && s.phase !== 'guess') {
     const w = s.lastWrong;
@@ -367,7 +392,7 @@ function statsTable(sum) {
     [t('Fastest'), (p) => sec(p.fastestCorrectMs)],
     [t('Avg round'), (p) => dash(p.avgSolveTier)],
     [t('Round 1'), (p) => p.teaseSolves],
-    [t('Cast'), (p) => (p.castTries ? `${p.castHits}/${p.castTries}` : '—')],
+    [t('Bonus'), (p) => (p.bonusTries ? `${p.bonusHits}/${p.bonusTries}` : '—')],
     [t('Streak'), (p) => p.bestStreak],
   ];
   return h('div', { class: 'card', style: 'overflow-x:auto' },
@@ -382,7 +407,7 @@ function renderScores(s) {
       h('div', { class: `teamscore ${team.locked ? 'locked' : ''}`, style: `--team:${team.color}` },
         h('span', {}, h('span', { style: `color:${team.color}` }, team.name),
           h('small', {}, s.players.filter((p) => p.team === team.id)
-            .map((p) => `${p.id === s.guesser && ['guess', 'cast'].includes(s.phase) ? '🔔 ' : ''}${p.name}${p.connected ? '' : ` (${t('away')})`}`)
+            .map((p) => `${p.id === s.guesser && ['guess', 'bonus'].includes(s.phase) ? '🔔 ' : ''}${p.name}${p.connected ? '' : ` (${t('away')})`}`)
             .join(', ') || t('no players'))),
         h('b', {}, team.score))));
   }
@@ -395,7 +420,7 @@ function renderScores(s) {
 
 function renderControls(s) {
   const btns = [];
-  if (['intro', 'playing', 'window'].includes(s.phase)) btns.push(h('button', { onclick: () => send('skip') }, `⏭ ${t('Next round')}`));
+  if (['intro', 'playing', 'window', 'bonus'].includes(s.phase)) btns.push(h('button', { onclick: () => send('skip') }, `⏭ ${s.phase === 'bonus' ? t('Skip this question') : t('Next round')}`));
   if (s.phase === 'reveal') btns.push(h('button', { class: 'primary', onclick: () => send('next') }, s.round >= s.rounds ? `🏁 ${t('Results')}` : `▶ ${t('Next title')}`));
   if (!['lobby', 'gameover'].includes(s.phase)) btns.push(h('button', { onclick: () => confirm(t('End the game now?')) && send('end') }, `⏹ ${t('End')}`));
   const soundLabel = () => (screen.muted ? `🔇 ${t('Muted')}` : `🔊 ${t('Sound')}`);
