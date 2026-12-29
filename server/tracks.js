@@ -2,8 +2,10 @@
 // Library of movies and series, persisted as JSON. One entry:
 // {
 //   id, kind: 'movie' | 'series', title, originalTitle, year, country: 'AR',
-//   cast: ['Leonardo DiCaprio', 'Jack'],   // actors and characters; any of them wins the cast bonus
-//   aliases: [], tags: [],
+//   director: ['James Cameron'],           // for a series, whoever created it
+//   cast: ['Leonardo DiCaprio'],           // main actors; empty for cartoons
+//   characters: ['Jack', 'Rose'],
+//   aliases: [], tags: [],                 // the tag 'oscar' marks Oscar winners
 //   clips: {                               // where each clip comes from and the second it starts at
 //     music:  { type: 'youtube', videoId, at },
 //     scene:  { type: 'youtube', videoId, at, zoom },   // zoom > 1 crops the edges (channel logos, on-screen titles)
@@ -112,7 +114,9 @@ function sanitize(t) {
     originalTitle: String(t.originalTitle || title).trim(),
     year: parseInt(t.year, 10) || null,
     country: String(t.country || '').trim().toUpperCase().slice(0, 2),
+    director: list(t.director),
     cast: list(t.cast),
+    characters: list(t.characters),
     aliases: list(t.aliases),
     tags: list(t.tags).map((x) => x.toLowerCase()),
     clips,

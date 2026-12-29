@@ -240,6 +240,7 @@ function onConnection(ws) {
     if (ws.role === 'player') {
       if (m.type === 'buzz') room.buzz(ws.playerId, Number(m.tapAt));
       else if (m.type === 'guess') room.guess(ws.playerId, m.text, m.alternatives);
+      else if (m.type === 'pass') room.pass(ws.playerId);
       else if (m.type === 'team') room.setTeam(ws.playerId, m.team);
       else if (m.type === 'ready') room.setReady(ws.playerId, m.ready !== false);
       return;
@@ -254,7 +255,7 @@ function onConnection(ws) {
       case 'adjust': room.adjust(m.target, m.delta); break;
       case 'skip': room.skip(); break;
       case 'next': room.next(); break;
-      case 'judge': room.judge(!!m.correct); break;
+      case 'judge': room.judge(!!m.correct, m.count); break;
       case 'end': room.endGame(); break;
       case 'settings': if (isHost) room.updateSettings(m.patch); break;
       case 'clipFailed': {

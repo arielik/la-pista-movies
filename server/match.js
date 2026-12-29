@@ -59,27 +59,54 @@ function matchesOne(guess, answer) {
   return false;
 }
 
-/** True when `guess` names the track's title (or one of its aliases). */
-function isCorrectGuess(guess, track) {
-  const g = normalize(guess);
-  if (!g) return false;
-  const answers = [track.title, track.originalTitle, ...(track.aliases || [])].map(normalize).filter(Boolean);
-  return answers.some((a) => matchesOne(g, a));
+const answers = new WeakMap(); // normalizing the whole library on every guess adds up
+function answersFor(track) {
+  if (!answers.has(track)) answers.set(track, [track.title, track.originalTitle, ...(track.aliases || [])].map(normalize).filter(Boolean));
+  return answers.get(track);
 }
 
 /**
- * True when `guess` names anyone in the cast list, actor or character. People
- * usually say just the surname ("DiCaprio", "Darín"), so trailing parts of a
- * name count too.
+ * True when `guess` names the track's title (or one of its aliases). With the
+ * whole library at hand, a guess that is closer to some other title is wrong:
+ * "Fargo" is not a typo of "Argo", and "V de venganza" is not "Venganza".
  */
-function isCastGuess(guess, track) {
+function isCorrectGuess(guess, track, library = []) {
   const g = normalize(guess);
   if (!g) return false;
-  return (track.cast || []).map(normalize).filter(Boolean).some((name) => {
+  const mine = answersFor(track);
+  if (!mine.some((a) => matchesOne(g, a))) return false;
+  const distance = Math.min(...mine.map((a) => levenshtein(g, a)));
+  return !distance || !library.some((t) => t.id !== track.id && answersFor(t).some((a) => levenshtein(g, a) < distance && matchesOne(g, a)));
+}
+
+/**
+ * The names on `names` that a guess mentions. People usually say just the
+ * surname ("DiCaprio", "Darín"), so trailing parts of a name count too, and one
+ * guess may hold several names ("DiCaprio y Winslet"). A surname two people
+ * share counts for one of them.
+ */
+function namesIn(guess, names) {
+  const g = normalize(guess);
+  if (!g) return [];
+  const used = new Set();
+  return (names || []).filter((raw) => {
+    const name = normalize(raw).replace(/ (jr|sr)$/, '');
+    if (!name) return false;
     const words = name.split(' ');
-    const spans = words.map((_, i) => words.slice(i).join(' ')).filter((x) => x.length >= 4);
-    return [name, ...spans].some((x) => matchesOne(g, x));
+    const spans = [name, ...words.map((_, i) => words.slice(i).join(' ')).filter((x) => x.length >= 3)];
+    const hit = spans.find((x) => matchesOne(g, x));
+    if (!hit || used.has(hit)) return false;
+    used.add(hit);
+    return true;
   });
 }
 
-module.exports = { normalize, levenshtein, isCorrectGuess, isCastGuess };
+/** The year in a guess ("1994", "en el 94"), or null. */
+function yearIn(guess) {
+  const m = String(guess || '').match(/\b(?:19|20)\d\d\b/) || String(guess || '').match(/\b\d\d\b/);
+  if (!m) return null;
+  const n = Number(m[0]);
+  return n > 99 ? n : n >= 50 ? 1900 + n : 2000 + n;
+}
+
+module.exports = { normalize, levenshtein, isCorrectGuess, namesIn, yearIn };

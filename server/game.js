@@ -9,7 +9,7 @@
 //              │                     guess (10s) ── wrong/timeout → lock player (or team),
 //              │                       │ correct          resume clip/window
 //              │                       ▼
-//              │                  cast (8s, optional bonus)
+//              │                  bonus (director, actors, year; optional)
 //              └──── next ──── reveal ◄┘
 //
 // With a judge (settings.judge) the round pauses in `cue` before every clue:
@@ -23,7 +23,7 @@ const { EventEmitter } = require('events');
 const crypto = require('crypto');
 const { DIFFICULTY, stagesFor, lengthFor, textClue, pictureClue } = require('./clues');
 const { clipFor } = require('./tracks');
-const { isCorrectGuess, isCastGuess } = require('./match');
+const { normalize, isCorrectGuess, namesIn, yearIn } = require('./match');
 const { MatchRecorder, summarize } = require('./stats');
 const { BotDriver, LEVELS } = require('./bots');
 
@@ -51,11 +51,16 @@ const DEFAULT_SETTINGS = {
   windowMs: 5000,
   hintWindowMs: 12000,      // buzz window for written and picture clues (nothing plays, so a bit longer)
   guessMs: 10000,
-  castMs: 8000,
+  bonusMs: 12000,           // time for each bonus question
   lockScope: 'tier',        // 'tier' = locked out for this clue, 'round' = for the whole title
   wrongPenalty: 0,          // points lost on a wrong guess
-  castBonus: 0,           // > 0: after a correct title the same player may name someone from the cast for these extra points
+  // After a correct title the same player may answer up to three bonus questions.
+  // A miss costs nothing and 0 turns a question off.
+  bonusDirector: 10,        // the director (or, for a series, its creator)
+  bonusCast: 5,             // each main actor, up to CAST_WANTED
+  bonusYear: 10,            // the release year, give or take YEAR_SLACK
   revealMs: 0,              // 0 = host presses "next"; otherwise auto-advance
+  oscar: false,             // only Oscar winners
   kind: 'all',              // 'all' | 'movie' | 'series'
   origin: 'all',            // 'all' | 'argentina' | 'world' (= everything but Argentina)
   yearMin: null,
@@ -66,6 +71,8 @@ const DEFAULT_SETTINGS = {
 const TIE_WINDOW_MS = 40;   // buzzes this close together are compared by tap time
 const MAX_TAP_COMP_MS = 150; // how far back a client-reported tap time may reach
 const LEAD_MS = 350;  // clips are scheduled this far ahead so every device starts together
+const CAST_WANTED = 2;      // main actors that score in the bonus question
+const YEAR_SLACK = 1;
 const VOICE_ATTEMPTS = 2;   // misheard voice guesses get one retry within the answer time
 const TEAMS = [
   { id: 't1', name: 'Red', color: '#ff4d6d' },
@@ -160,7 +167,7 @@ class Room extends EventEmitter {
     this.players.delete(id);
     this.lockouts.delete(id);
     if (this.guesser === id && this.phase === 'guess') this._wrong(id, 'left');
-    else if (this.guesser === id && this.phase === 'cast') this._castResult(false);
+    else if (this.guesser === id && this.phase === 'bonus') this._reveal(this.winner);
     this._changed();
   }
 
@@ -181,6 +188,8 @@ class Room extends EventEmitter {
     if (!DIFFICULTY[this.settings.difficulty]) this.settings.difficulty = 'normal';
     if (!['all', 'movie', 'series'].includes(this.settings.kind)) this.settings.kind = 'all';
     if (!['all', 'argentina', 'world'].includes(this.settings.origin)) this.settings.origin = 'all';
+    for (const k of ['bonusDirector', 'bonusCast', 'bonusYear']) this.settings[k] = Math.max(0, Math.min(100, Number(this.settings[k]) || 0));
+    this.settings.oscar = !!this.settings.oscar;
     this._syncBots();
     // Re-home players whose team no longer exists (or who joined in another mode).
     if (this._teamPlay()) {
@@ -212,6 +221,7 @@ class Room extends EventEmitter {
   /** Host "skip": jump to the next clue, or to the next title from the reveal screen. */
   skip() {
     if (this.phase === 'reveal') return this.next();
+    if (this.phase === 'bonus') return this._bonusResult(this.bonus.got.length, 'skipped'), true;
     if (this.phase === 'buzzing' || this.phase === 'guess') return false;
     if (['intro', 'cue', 'playing', 'window'].includes(this.phase)) {
       this._stopMedia();
@@ -299,7 +309,7 @@ class Room extends EventEmitter {
     }
     this.winner = {
       id: p ? p.id : null, name: p ? p.name : team.name, team: team ? team.id : null, teamName: team ? team.name : null,
-      points, castPoints: 0, awarded: true,
+      points, bonusPoints: 0, bonuses: [], awarded: true,
     };
     this._reveal(this.winner);
     return true;
@@ -365,11 +375,15 @@ class Room extends EventEmitter {
     this._changed();
   }
 
-  /** Host verdict, used in spoken-guess mode or to override the matcher. */
-  judge(correct) {
+  /**
+   * Host verdict, used in spoken-guess mode or to override the matcher.
+   * @param {number} [count] in the actors question: how many they named
+   */
+  judge(correct, count) {
     if (!this.guesser) return false;
-    if (this.phase === 'cast') {
-      this._castResult(!!correct);
+    if (this.phase === 'bonus') {
+      const { need } = this.bonus;
+      this._bonusResult(!correct ? 0 : Math.max(1, Math.min(need, Number(count) || need)));
       return true;
     }
     if (this.phase !== 'guess') return false;
@@ -420,7 +434,7 @@ class Room extends EventEmitter {
    * @param {string[]} [alternatives] other speech-recognition candidates; any match counts
    */
   guess(id, text, alternatives = []) {
-    if ((this.phase !== 'guess' && this.phase !== 'cast') || this.guesser !== id) return false;
+    if ((this.phase !== 'guess' && this.phase !== 'bonus') || this.guesser !== id) return false;
     text = String(text || '').slice(0, 120);
     const candidates = [text, ...(Array.isArray(alternatives) ? alternatives : [])]
       .map((x) => String(x || '').slice(0, 120)).filter(Boolean).slice(0, 6);
@@ -430,11 +444,9 @@ class Room extends EventEmitter {
       this._changed(); // host sees the text and judges
       return true;
     }
-    if (this.phase === 'cast') {
-      this._castResult(candidates.some((c) => isCastGuess(c, this.track)));
-      return true;
-    }
-    if (candidates.some((c) => isCorrectGuess(c, this.track))) return this._correct(id), true;
+    if (this.phase === 'bonus') return this._bonusGuess(candidates), true;
+    const library = this.getTracks();
+    if (candidates.some((c) => isCorrectGuess(c, this.track, library))) return this._correct(id), true;
     this.attempts++;
     if (this.settings.guessMode === 'voice' && !(p && p.bot) && this.attempts < VOICE_ATTEMPTS) {
       this.lastGuess.wrong = true; // probably misheard: let them say it again
@@ -442,6 +454,13 @@ class Room extends EventEmitter {
       return true;
     }
     this._wrong(id, 'wrong', text);
+    return true;
+  }
+
+  /** "I don't know": the player gives up on the current bonus question. */
+  pass(id) {
+    if (this.phase !== 'bonus' || this.guesser !== id) return false;
+    this._bonusResult(this.bonus.got.length, 'skipped');
     return true;
   }
 
@@ -467,17 +486,20 @@ class Room extends EventEmitter {
     this.brokenClips = new Set();
     this.attempts = 0;
     this.winner = null;
+    this.bonus = null; // the bonus question being asked: { step, ask, points, need, got, index, total }
+    this.bonusQueue = [];
     this.pauseStart = null;
     this.pausedMs = 0;
     this.cueTier = null;
     this.ready = new Set();
   }
 
-  _eligibleTracks() {
-    const { kind, origin, yearMin, yearMax, tags } = this.settings;
+  _eligibleTracks(override = {}) {
+    const { kind, origin, yearMin, yearMax, tags, oscar } = { ...this.settings, ...override };
     return this.getTracks().filter((t) => {
       if (kind !== 'all' && t.kind !== kind) return false;
       if (origin !== 'all' && (t.country === 'AR') !== (origin === 'argentina')) return false;
+      if (oscar && !(t.tags || []).includes('oscar')) return false;
       if (yearMin && t.year < yearMin) return false;
       if (yearMax && t.year > yearMax) return false;
       if (tags && tags.length && !(t.tags || []).some((x) => tags.includes(x))) return false;
@@ -491,7 +513,8 @@ class Room extends EventEmitter {
     this.track = this.queue[this.roundIndex];
     this.mediaToken = crypto.randomBytes(8).toString('hex');
     this.clipToken = crypto.randomBytes(8).toString('hex');
-    this.revealed = { year: this.track.year, kind: this.track.kind };
+    // The year is a free hint, unless it is worth points later.
+    this.revealed = { year: this.settings.bonusYear ? null : this.track.year, kind: this.track.kind };
     this._preload();
     if (this.settings.judge) return this._cue(0);
     this.phase = 'intro';
@@ -594,7 +617,7 @@ class Room extends EventEmitter {
   _record(id, kind, correct, reason) {
     if (!this.rec) return;
     const p = this.players.get(id);
-    const start = kind === 'cast' ? this.castStart : this.guessStart;
+    const start = kind === 'title' ? this.guessStart : this.bonusStart;
     this.rec.attempt({
       playerId: id, round: this.roundIndex, tier: this.tier, seq: this.currentSeq, kind, correct, reason: reason || null,
       answerMs: this.clock.now() - start,
@@ -609,26 +632,76 @@ class Room extends EventEmitter {
     const points = this.settings.points[this.tier] ?? 0;
     this._award(id, points);
     const team = p && this._teamPlay() ? this._teams().find((t) => t.id === p.team) : null;
-    this.winner = { id, name: p && p.name, team: team && team.id, teamName: team && team.name, points, castPoints: 0 };
-    if (!this.settings.castBonus) return this._reveal(this.winner);
-    // Bonus step: same player, name the cast.
-    this.phase = 'cast';
-    this.castStart = this.clock.now();
-    this.lastGuess = null;
-    this.deadline = this.clock.now() + this.settings.castMs;
-    this._changed();
-    this._setTimer(this.settings.castMs, () => this._castResult(false));
+    this.winner = { id, name: p && p.name, team: team && team.id, teamName: team && team.name, points, bonusPoints: 0, bonuses: [] };
+    this.bonusQueue = this._bonusQuestions();
+    this._nextBonus();
   }
 
-  _castResult(ok) {
-    if (this.phase !== 'cast') return;
+  /** The bonus questions this title can answer, in order. */
+  _bonusQuestions() {
+    const { bonusDirector, bonusCast, bonusYear } = this.settings;
+    const { director = [], cast = [], year, kind } = this.track;
+    const people = this._bonusPeople();
+    const all = [
+      { step: 'director', ask: kind === 'series' ? 'creator' : 'director', points: director.length ? bonusDirector : 0, need: 1 },
+      { step: 'cast', ask: cast.length ? 'actors' : 'characters', points: people.length ? bonusCast : 0, need: Math.min(CAST_WANTED, people.length) },
+      { step: 'year', ask: 'year', points: year ? bonusYear : 0, need: 1 },
+    ].filter((q) => q.points > 0);
+    return all.map((q, i) => ({ ...q, got: [], index: i + 1, total: all.length }));
+  }
+
+  /** Who counts in the actors question. Cartoons ask for characters, except the ones named in the title. */
+  _bonusPeople() {
+    const { cast = [], characters = [], title, originalTitle } = this.track;
+    if (cast.length) return cast;
+    const given = new Set(normalize(`${title} ${originalTitle}`).split(' '));
+    return characters.filter((c) => !normalize(c).split(' ').some((w) => given.has(w)));
+  }
+
+  _nextBonus() {
     this._clearTimer();
-    this._record(this.winner.id, 'cast', ok);
-    if (ok) {
-      this._award(this.winner.id, this.settings.castBonus);
-      this.winner.castPoints = this.settings.castBonus;
+    this.bonus = this.bonusQueue.shift() || null;
+    if (!this.bonus) return this._reveal(this.winner);
+    this.phase = 'bonus';
+    this.bonusStart = this.clock.now();
+    this.lastGuess = null;
+    this.attempts = 0;
+    this.deadline = this.clock.now() + this.settings.bonusMs;
+    this._changed();
+    this._setTimer(this.settings.bonusMs, () => this._bonusResult(this.bonus.got.length, 'timeout'));
+  }
+
+  _bonusGuess(candidates) {
+    const { step, need, got } = this.bonus;
+    const { track } = this;
+    if (step === 'year') {
+      if (candidates.map(yearIn).some((y) => y && Math.abs(y - track.year) <= YEAR_SLACK)) return this._bonusResult(1);
+    } else {
+      const people = step === 'director' ? track.director : this._bonusPeople();
+      const left = people.filter((n) => !got.includes(n));
+      const hits = candidates.map((c) => namesIn(c, left)).reduce((a, b) => (b.length > a.length ? b : a), []);
+      got.push(...hits.slice(0, need - got.length));
+      if (got.length >= need) return this._bonusResult(got.length);
+      if (hits.length) return this._changed(); // one down, keep going on the same clock
     }
-    this._reveal(this.winner);
+    this.attempts++;
+    const p = this.players.get(this.guesser);
+    if (this.settings.guessMode === 'voice' && !(p && p.bot) && this.attempts < VOICE_ATTEMPTS) {
+      this.lastGuess.wrong = true;
+      return this._changed();
+    }
+    this._bonusResult(got.length, 'wrong');
+  }
+
+  /** Close the current bonus question with `n` right answers and ask the next one. */
+  _bonusResult(n, reason) {
+    if (this.phase !== 'bonus') return;
+    const { step, points } = this.bonus;
+    if (n || reason !== 'skipped') this._record(this.winner.id, step, n > 0, n > 0 ? null : reason);
+    this._award(this.winner.id, n * points);
+    this.winner.bonusPoints += n * points;
+    this.winner.bonuses.push({ step, points: n * points });
+    this._nextBonus();
   }
 
   _award(id, delta) {
@@ -711,7 +784,7 @@ class Room extends EventEmitter {
     this._stopMedia();
     this.phase = 'reveal';
     this.result = {
-      winner, title: this.track.title, cast: castLine(this.track), year: this.track.year, kind: this.track.kind,
+      winner, title: this.track.title, director: (this.track.director || []).slice(0, 3).join(', '), cast: castLine(this.track), year: this.track.year, kind: this.track.kind,
       originalTitle: this.track.originalTitle !== this.track.title ? this.track.originalTitle : null,
     };
     this.history.push({ trackId: this.track.id, winner: winner && winner.id, tier: this.tier });
@@ -719,7 +792,8 @@ class Room extends EventEmitter {
       this.rec.round({
         round: this.roundIndex, trackId: this.track.id, title: this.track.title, cast: castLine(this.track), year: this.track.year,
         solved: !!winner, tier: winner ? this.tier : null, by: winner ? winner.id : null, team: winner ? winner.team : null,
-        points: winner ? winner.points : 0, castPoints: winner ? winner.castPoints : 0,
+        points: winner ? winner.points : 0, bonusPoints: winner ? winner.bonusPoints : 0,
+        bonusMax: this._bonusQuestions().reduce((n, q) => n + q.points * q.need, 0),
       });
     }
     const autoNext = this.settings.revealMs && !this.settings.judge; // a judge always moves on by hand
@@ -842,6 +916,7 @@ class Room extends EventEmitter {
       guesser: this.guesser,
       lastWrong: this.lastWrong,
       lastGuess: asHost || asJudge || (!this.settings.judge && this.settings.guessMode !== 'host') ? this.lastGuess : null,
+      bonus: this.phase === 'bonus' ? this.bonus : null,
       result: this.phase === 'reveal' ? this.result : null,
       players,
       teams,
@@ -856,13 +931,17 @@ class Room extends EventEmitter {
       const t = this.track;
       v.answer = {
         title: t.title, originalTitle: t.originalTitle !== t.title ? t.originalTitle : null, kind: t.kind,
-        cast: t.cast || [], year: t.year, aliases: t.aliases || [], tags: t.tags || [], notes: t.notes || null,
+        director: t.director || [], cast: t.cast || [], characters: t.characters || [], year: t.year, aliases: t.aliases || [], tags: t.tags || [], notes: t.notes || null,
         text: textClue(t, this.lang),
         picture: pictureClue(t, (n) => `/clue/${this.code}/${this.mediaToken}/${n}?t=${this.judgeToken}`, () => 0.42),
       };
       v.guessDetail = this.lastGuess;
     }
-    if (asHost) v.trackCount = this._eligibleTracks().length;
+    if (asHost) {
+      const count = (o) => this._eligibleTracks(o).length;
+      v.trackCount = count();
+      v.kindCounts = { movie: count({ kind: 'movie' }), series: count({ kind: 'series', oscar: false }), all: count({ kind: 'all' }) };
+    }
     return v;
   }
 }
@@ -871,7 +950,8 @@ class Room extends EventEmitter {
 const slotFor = (stage) => (stage === 'music' ? 'music' : 'video');
 
 function castLine(track) {
-  return (track.cast || []).slice(0, 3).join(', ');
+  const actors = track.cast || [];
+  return (actors.length ? actors : track.characters || []).slice(0, 3).join(', ');
 }
 
 function cleanName(n) {

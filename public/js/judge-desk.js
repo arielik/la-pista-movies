@@ -1,6 +1,6 @@
 import { h } from './net.js';
 import { t } from './i18n.js';
-import { stageLabel, kindLabel, textClue, pictureClue } from './ui.js';
+import { stageLabel, kindLabel, textClue, pictureClue, bonusQuestion, bonusVerdict, bonusWorth } from './ui.js';
 
 // The judge's desk: answer sheet, round pacing, rulings, awards and score fixes.
 
@@ -12,7 +12,7 @@ import { stageLabel, kindLabel, textClue, pictureClue } from './ui.js';
 export function createJudgeDesk(el, send) {
   let nowKey = '';
 
-  const inRound = (s) => ['intro', 'cue', 'playing', 'window', 'buzzing', 'guess', 'cast'].includes(s.phase);
+  const inRound = (s) => ['intro', 'cue', 'playing', 'window', 'buzzing', 'guess', 'bonus'].includes(s.phase);
   const playerName = (s, id) => (s.players.find((p) => p.id === id) || {}).name || t('Someone');
   const stage = (s) => s.tiers[s.tier] || s.tiers[0];
   const roundOf = (s) => t('Round {n} of {total}', { n: s.tier + 1, total: s.tiers.length });
@@ -21,7 +21,7 @@ export function createJudgeDesk(el, send) {
 
   function renderNow(s) {
     // Rebuild only when the situation changes, so taps aren't lost mid-render.
-    const key = JSON.stringify([s.phase, s.tier, s.round, s.guesser, s.lastGuess, s.ready, s.players.length, s.result]);
+    const key = JSON.stringify([s.phase, s.tier, s.round, s.guesser, s.lastGuess, s.bonus, s.ready, s.players.length, s.result]);
     if (key === nowKey) return;
     nowKey = key;
     const btn = (label, type) => h('button', { onclick: () => send(type) }, label);
@@ -66,23 +66,25 @@ export function createJudgeDesk(el, send) {
         body = [h('h2', {}, `🔔 ${t('BUZZ!')}`)];
         break;
       case 'guess':
-      case 'cast': {
-        const cast = s.phase === 'cast';
+      case 'bonus': {
+        const b = s.phase === 'bonus' ? s.bonus : null;
         const name = playerName(s, s.guesser);
         body = [
-          h('div', { class: 'eyebrow' }, cast ? t('Bonus · +{n} pts', { n: s.settings.castBonus }) : `${roundOf(s)} · ${t('{n} pts', { n: s.points })}`),
-          h('h2', {}, `🔔 ${cast ? t('{name} names someone from the cast', { name }) : t('{name} names the title', { name })}`),
+          h('div', { class: 'eyebrow' }, b ? `⭐ ${t('Bonus {i}/{n}', { i: b.index, n: b.total })} · ${bonusWorth(b)}` : `${roundOf(s)} · ${t('{n} pts', { n: s.points })}`),
+          h('h2', {}, `🔔 ${b ? `${name}: ${bonusQuestion(b)}` : t('{name} names the title', { name })}`),
           s.lastGuess && s.lastGuess.phase === s.phase ? h('p', { class: 'typed' }, t('Typed: “{text}”', { text: s.lastGuess.text })) : h('p', { class: 'muted' }, t('Listen to their answer…')),
-          h('div', { class: 'verdict' },
+          b ? h('p', { class: 'answer', style: 'text-align:left' }, bonusAnswer(s.answer, b)) : null,
+          h('div', { class: 'verdict' }, b ? bonusVerdict(b, send) : [
             h('button', { class: 'ok', onclick: () => send('judge', { correct: true }) }, `✓ ${t('Correct')}`),
-            h('button', { class: 'bad', onclick: () => send('judge', { correct: false }) }, `✗ ${t('Wrong')}`)),
+            h('button', { class: 'bad', onclick: () => send('judge', { correct: false }) }, `✗ ${t('Wrong')}`)]),
+          b ? h('div', { class: 'controls' }, btn(`⏭ ${t('Skip this question')}`, 'skip')) : null,
         ];
         break;
       }
       case 'reveal': {
         const w = s.result.winner;
         body = [
-          h('h2', {}, w ? `🎉 ${w.name}${w.teamName && w.name !== w.teamName ? ` (${w.teamName})` : ''} +${w.points + (w.castPoints || 0)}` : t('Nobody got it')),
+          h('h2', {}, w ? `🎉 ${w.name}${w.teamName && w.name !== w.teamName ? ` (${w.teamName})` : ''} +${w.points + w.bonusPoints}` : t('Nobody got it')),
           h('p', { class: 'muted' }, `${s.result.title} · ${s.result.year}`),
           h('button', { class: 'primary', style: big, onclick: () => send('next') }, s.round >= s.rounds ? `🏁 ${t('Final results')}` : `▶ ${t('Next title')}`),
         ];
@@ -115,7 +117,9 @@ export function createJudgeDesk(el, send) {
       h('div', { class: 'answer', style: 'text-align:left' }, a.title, h('small', {}, `${kindLabel(a.kind)} · ${a.year || '—'}`)),
       row(t('Original title'), a.originalTitle),
       row(t('Also accept'), a.aliases.join(', ')),
-      row(t('Cast'), a.cast.join(', ')),
+      row(a.kind === 'series' ? t('Created by') : t('Director'), a.director.join(', ')),
+      row(t('Main actors'), a.cast.join(', ')),
+      row(t('Characters'), a.characters.join(', ')),
       row(t('Notes'), a.notes),
       row(t('Tags'), a.tags.join(', ')),
       h('div', { class: 'judge-pics' },
@@ -178,4 +182,10 @@ export function createJudgeDesk(el, send) {
     renderScores(s);
     renderFooter(s);
   };
+}
+
+// The right answer to a bonus question, for the judge only.
+function bonusAnswer(a, b) {
+  if (!a) return '';
+  return { director: a.director, creator: a.director, actors: a.cast, characters: a.characters, year: [a.year] }[b.ask].join(', ');
 }

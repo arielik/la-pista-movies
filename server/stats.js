@@ -14,8 +14,8 @@ class MatchRecorder {
     this.mode = mode;
     this.startedAt = startedAt;
     this.buzzes = [];   // { playerId, round, tier, reactionMs, won }
-    this.attempts = []; // { playerId, round, tier, kind: 'title'|'cast', correct, reason, answerMs, input }
-    this.rounds = [];   // { round, trackId, title, cast, year, solved, tier, by, team, points, castPoints, durationMs }
+    this.attempts = []; // { playerId, round, tier, kind: 'title'|'director'|'cast'|'year', correct, reason, answerMs, input }
+    this.rounds = [];   // { round, trackId, title, cast, year, solved, tier, by, team, points, bonusPoints, bonusMax, durationMs }
   }
 
   buzz(e) { this.buzzes.push(e); }
@@ -33,7 +33,7 @@ function playerMetrics(rec, p) {
   const won = buzzes.filter((b) => b.won);
   const titleTries = rec.attempts.filter((a) => a.playerId === p.id && a.kind === 'title');
   const titles = titleTries.filter((a) => a.correct);
-  const castTries = rec.attempts.filter((a) => a.playerId === p.id && a.kind === 'cast');
+  const bonusTries = rec.attempts.filter((a) => a.playerId === p.id && a.kind !== 'title');
   const correctReactions = titles
     .map((t) => won.find((b) => b.round === t.round && b.tier === t.tier && b.seq === t.seq))
     .filter(Boolean).map((b) => b.reactionMs);
@@ -64,8 +64,8 @@ function playerMetrics(rec, p) {
     avgSolveTier: round1(avg(titles.map((t) => t.tier + 1))),
     teaseSolves: titles.filter((t) => t.tier === 0).length,
     avgAnswerMs: ms(avg(titles.map((t) => t.answerMs))),
-    castHits: castTries.filter((a) => a.correct).length,
-    castTries: castTries.length,
+    bonusHits: bonusTries.filter((a) => a.correct).length,
+    bonusTries: bonusTries.length,
     bestStreak,
   };
 }
@@ -76,7 +76,7 @@ const AWARDS = [
   { key: 'sharp', emoji: '🎯', title: 'Sharpshooter', pick: (ps) => best(ps.filter((p) => p.attempts >= 2), 'accuracy', 'max'), fmt: (v) => `${v}% accuracy` },
   { key: 'streak', emoji: '🔥', title: 'Hot streak', pick: (ps) => best(ps.filter((p) => p.bestStreak >= 2), 'bestStreak', 'max'), fmt: (v) => `${v} in a row` },
   { key: 'tease', emoji: '🔮', title: 'Mind reader', pick: (ps) => best(ps.filter((p) => p.teaseSolves >= 1), 'teaseSolves', 'max'), fmt: (v) => `${v} from the first clue` },
-  { key: 'cast', emoji: '🎤', title: 'Credits reader', pick: (ps) => best(ps.filter((p) => p.castHits >= 1), 'castHits', 'max'), fmt: (v) => `${v} cast bonus${v > 1 ? 'es' : ''}` },
+  { key: 'bonus', emoji: '🎤', title: 'Credits reader', pick: (ps) => best(ps.filter((p) => p.bonusHits >= 1), 'bonusHits', 'max'), fmt: (v) => `${v} bonus answer${v > 1 ? 's' : ''}` },
   { key: 'trigger', emoji: '🙈', title: 'Trigger happy', pick: (ps) => best(ps.filter((p) => p.wrong >= 2), 'wrong', 'max'), fmt: (v) => `${v} wrong buzzes` },
 ];
 
@@ -104,8 +104,7 @@ function summarize(rec, { players, teams, teamScores, settings, endedAt }) {
   }).sort((a, b) => b.points - a.points);
 
   const solved = rec.rounds.filter((r) => r.solved);
-  const perTitle = (settings.points[0] || 0) + (settings.castBonus || 0);
-  const maxPoints = rec.rounds.length * perTitle;
+  const maxPoints = rec.rounds.reduce((n, r) => n + (settings.points[0] || 0) + (r.bonusMax || 0), 0);
   const humanTeam = teamRows.find((t) => t.id === 't1');
   const groupPoints = settings.playMode === 'versus' ? null : (humanTeam ? humanTeam.points : 0);
   const pct = groupPoints != null && maxPoints ? round1((100 * groupPoints) / maxPoints) : null;
@@ -121,7 +120,7 @@ function summarize(rec, { players, teams, teamScores, settings, endedAt }) {
   const awards = AWARDS.map((a) => {
     const p = a.pick(per);
     if (!p) return null;
-    const field = { fastest: 'fastestCorrectMs', ear: 'avgSolveTier', sharp: 'accuracy', streak: 'bestStreak', tease: 'teaseSolves', cast: 'castHits', trigger: 'wrong' }[a.key];
+    const field = { fastest: 'fastestCorrectMs', ear: 'avgSolveTier', sharp: 'accuracy', streak: 'bestStreak', tease: 'teaseSolves', bonus: 'bonusHits', trigger: 'wrong' }[a.key];
     return { key: a.key, emoji: a.emoji, title: a.title, playerId: p.id, name: p.name, value: p[field], label: a.fmt(p[field]) };
   }).filter(Boolean);
 

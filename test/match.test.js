@@ -1,7 +1,7 @@
 'use strict';
 const test = require('node:test');
 const assert = require('node:assert');
-const { normalize, levenshtein, isCorrectGuess, isCastGuess } = require('../server/match');
+const { normalize, levenshtein, isCorrectGuess, namesIn, yearIn } = require('../server/match');
 
 const gladiator = { title: 'Gladiador', originalTitle: 'Gladiator', cast: ['Russell Crowe', 'Máximo'], aliases: [] };
 const tales = { title: 'Relatos salvajes', originalTitle: 'Relatos salvajes', cast: ['Ricardo Darín', 'Bombita'], aliases: ['Wild Tales'] };
@@ -39,11 +39,27 @@ test('rejects wrong or empty guesses', () => {
   assert.ok(!isCorrectGuess('el señor de los anillos', lost), '"los" is not a typo of Lost');
 });
 
-test('cast: actors and characters, surname alone counts', () => {
-  assert.ok(isCastGuess('ricardo darin', tales));
-  assert.ok(isCastGuess('darín', tales));
-  assert.ok(isCastGuess('bombita', tales));
-  assert.ok(isCastGuess('russel crow', gladiator));
-  assert.ok(!isCastGuess('guillermo francella', tales));
-  assert.ok(!isCastGuess('van', { cast: ['Rip van Winkle'] }), 'tiny fragments do not');
+test('a guess closer to another title of the library is wrong', () => {
+  const [argo, fargo] = ['Argo', 'Fargo'].map((title) => ({ id: title, title, originalTitle: title }));
+  assert.ok(isCorrectGuess('argo', argo, [argo, fargo]));
+  assert.ok(isCorrectGuess('argos', argo, [argo, fargo]));
+  assert.ok(!isCorrectGuess('fargo', argo, [argo, fargo]));
+});
+
+test('names: the surname alone counts, several in one answer, and small typos', () => {
+  const names = ['Ricardo Darín', 'Robert Downey Jr.', 'Ang Lee', 'Tomás Fonzi', 'Dolores Fonzi'];
+  assert.deepStrictEqual(namesIn('ricardo darin', names), ['Ricardo Darín']);
+  assert.deepStrictEqual(namesIn('es darín y downey', names), ['Ricardo Darín', 'Robert Downey Jr.']);
+  assert.deepStrictEqual(namesIn('lee', names), ['Ang Lee']);
+  assert.deepStrictEqual(namesIn('russel crow', ['Russell Crowe']), ['Russell Crowe']);
+  assert.deepStrictEqual(namesIn('fonzi', names), ['Tomás Fonzi'], 'a shared surname counts once');
+  assert.deepStrictEqual(namesIn('ricardo', names), [], 'a first name is not enough');
+  assert.deepStrictEqual(namesIn('', names), []);
+});
+
+test('years: four digits, or two as people say them', () => {
+  assert.strictEqual(yearIn('creo que 1994'), 1994);
+  assert.strictEqual(yearIn('en el 94'), 1994);
+  assert.strictEqual(yearIn('05'), 2005);
+  assert.strictEqual(yearIn('ni idea'), null);
 });

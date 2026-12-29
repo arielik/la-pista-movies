@@ -5,7 +5,7 @@ const fs = require('fs');
 const os = require('os');
 const path = require('path');
 const { Room, TIE_WINDOW_MS, LEAD_MS } = require('../server/game');
-const { FakeClock, make } = require('./helpers');
+const { NO_BONUS, FakeClock, make } = require('./helpers');
 
 const TRACKS = [
   make('a', 'Titanic', ['Leonardo DiCaprio']),
@@ -15,7 +15,7 @@ const TRACKS = [
 
 function room(settings = {}, rand = () => 0.5) {
   const clock = new FakeClock();
-  const r = new Room({ code: 'T', getTracks: () => TRACKS, clock, rand, settings: { rounds: 1, ...settings }, allowAi: true });
+  const r = new Room({ code: 'T', getTracks: () => TRACKS, clock, rand, settings: { rounds: 1, ...NO_BONUS, ...settings }, allowAi: true });
   const ended = [];
   r.on('matchEnd', (s) => ended.push(s));
   return { clock, r, ended };
@@ -24,7 +24,7 @@ function room(settings = {}, rand = () => 0.5) {
 const INTRO = 3000;
 
 test('co-op: everyone plays as one group, one guess per clue, score out of the maximum', () => {
-  const { clock, r, ended } = room({ playMode: 'coop', rounds: 2, castBonus: 20 });
+  const { clock, r, ended } = room({ playMode: 'coop', rounds: 2, bonusCast: 20 });
   const a = r.join('Ana');
   const b = r.join('Beto');
   assert.strictEqual(a.team, 't1');

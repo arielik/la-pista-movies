@@ -63,7 +63,7 @@ function leaderboard({ includeTracks = false, mode = null } = {}) {
       const k = keyOf(p);
       const a = players.get(k) || {
         key: k, name: p.name, bot: p.bot, games: 0, wins: 0, points: 0, bestPoints: null, titles: 0, attempts: 0,
-        wrong: 0, timeouts: 0, buzzes: 0, teaseSolves: 0, castHits: 0, castTries: 0, bestStreak: 0,
+        wrong: 0, timeouts: 0, buzzes: 0, teaseSolves: 0, bonusHits: 0, bonusTries: 0, bestStreak: 0,
         _reaction: [], _tier: [], _answer: [], fastestCorrectMs: null, lastPlayed: 0,
       };
       a.name = p.name; // latest spelling wins
@@ -71,7 +71,7 @@ function leaderboard({ includeTracks = false, mode = null } = {}) {
       if (m.winners.includes(p.id)) a.wins++;
       a.points += p.points;
       a.bestPoints = a.bestPoints == null ? p.points : Math.max(a.bestPoints, p.points);
-      for (const f of ['titles', 'attempts', 'wrong', 'timeouts', 'buzzes', 'teaseSolves', 'castHits', 'castTries']) a[f] += p[f] || 0;
+      for (const f of ['titles', 'attempts', 'wrong', 'timeouts', 'buzzes', 'teaseSolves', 'bonusHits', 'bonusTries']) a[f] += p[f] ?? p[f.replace('bonus', 'cast')] ?? 0; // older matches: cast*
       a.bestStreak = Math.max(a.bestStreak, p.bestStreak || 0);
       if (p.avgReactionMs != null) a._reaction.push([p.avgReactionMs, p.buzzes]);
       if (p.avgSolveTier != null) a._tier.push([p.avgSolveTier, p.titles]);
@@ -111,8 +111,8 @@ function leaderboard({ includeTracks = false, mode = null } = {}) {
     avgSolveTier: r1(wavg(a._tier)),
     avgAnswerMs: Math.round(wavg(a._answer)) || null,
     teaseSolves: a.teaseSolves,
-    castHits: a.castHits, castTries: a.castTries,
-    castRate: a.castTries ? r1((100 * a.castHits) / a.castTries) : null,
+    bonusHits: a.bonusHits, bonusTries: a.bonusTries,
+    bonusRate: a.bonusTries ? r1((100 * a.bonusHits) / a.bonusTries) : null,
     bestStreak: a.bestStreak,
     lastPlayed: a.lastPlayed,
   })).sort((x, y) => y.points - x.points);

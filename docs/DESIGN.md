@@ -16,10 +16,11 @@ The engine comes from La Pista Musical. This covers how it works and what change
 
 ## State machine
 
-`lobby → intro (year, kind) → [round: playing → window] × 3–5 → reveal → next title … → gameover`
+`lobby → intro (kind) → [round: playing → window] × 3–5 → reveal → next title … → gameover`
 
 - `playing`: a clip runs. `window`: 5 s to buzz after it, or 12 s for the written and picture clues.
-- A buzz moves to `buzzing` (a 40 ms tie window), then `guess` (10 s), then `cast` (8 s) when the cast bonus is on.
+- A buzz moves to `buzzing` (a 40 ms tie window), then `guess` (10 s), then `bonus` (12 s each) for the director, actors and year questions that are on and that the title has data for. The year stays hidden until the reveal while its question is on.
+- A guess is checked against the whole library: if it is closer to another title, it is wrong ("Fargo" is not a typo of "Argo").
 - A buzz freezes the round: the clip stops and resumes where it was after a wrong guess.
 - With a judge, every round starts with a `cue` phase that waits for the judge's ▶.
 

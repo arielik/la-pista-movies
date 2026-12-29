@@ -32,7 +32,7 @@ test('only the judge view carries the answer sheet', () => {
   room.start();
   const j = room.view('judge').answer;
   assert.strictEqual(j.title, 'Titanic');
-  assert.deepStrictEqual(j.cast, TITLE.cast);
+  assert.deepStrictEqual([j.director, j.cast, j.characters], [TITLE.director, TITLE.cast, TITLE.characters]);
   assert.strictEqual(j.notes, 'Won 11 Oscars');
   assert.strictEqual(j.text.text, 'Un barco y un iceberg.');
   assert.strictEqual(j.picture.emoji, '🚢🧊');

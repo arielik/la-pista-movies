@@ -162,7 +162,7 @@ function renderPics() {
 
 function renderList() {
   const q = $('#filter').value.trim().toLowerCase();
-  const rows = titles.filter((x) => !q || [x.title, x.originalTitle, x.country, ...x.tags, ...x.cast].join(' ').toLowerCase().includes(q));
+  const rows = titles.filter((x) => !q || [x.title, x.originalTitle, x.country, ...x.tags, ...x.director, ...x.cast, ...x.characters].join(' ').toLowerCase().includes(q));
   const picCell = (p) => (p ? `${p.emoji || ''}${p.images && p.images.length ? ` 🖼×${p.images.length}` : ''}` : '—');
   $('#list').replaceChildren(...rows.map((x) => h('tr', {},
     h('td', {}, `${x.kind === 'series' ? '📺' : '🎬'} ${x.title}`), h('td', {}, x.year || '—'),
@@ -186,7 +186,7 @@ async function edit(x = null) {
   $('#del').classList.toggle('hidden', !x);
   const c = (x && x.clues) || {};
   for (const k of ['id', 'title', 'originalTitle', 'year', 'country', 'notes']) form[k].value = (x && x[k]) || '';
-  for (const k of ['aliases', 'cast', 'tags']) form[k].value = x ? x[k].join(', ') : '';
+  for (const k of ['aliases', 'director', 'cast', 'characters', 'tags']) form[k].value = x ? x[k].join(', ') : '';
   form.kind.value = x ? x.kind : 'movie';
   form.textEs.value = (c.text && c.text.es) || '';
   form.textEn.value = (c.text && c.text.en) || '';
@@ -237,7 +237,7 @@ form.addEventListener('submit', async (e) => {
       method: 'POST', headers: { 'Content-Type': 'application/json' },
       body: JSON.stringify({
         id: v('id') || undefined, kind: v('kind'), title: v('title'), originalTitle: v('originalTitle'), year: v('year'), country: v('country'),
-        cast: v('cast'), aliases: v('aliases'), tags: v('tags'), notes: v('notes'),
+        director: v('director'), cast: v('cast'), characters: v('characters'), aliases: v('aliases'), tags: v('tags'), notes: v('notes'),
         clips: out, clues: { text: { es: v('textEs'), en: v('textEn') }, titlePic: pic },
       }),
     });

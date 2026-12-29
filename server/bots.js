@@ -8,11 +8,11 @@
 // then buzzes after a human-like reaction time and answers with some accuracy.
 
 const LEVELS = {
-  //          P(knows it from clue 1..5)     reaction ms   title acc  cast acc
-  easy:   { know: [0.03, 0.12, 0.2, 0.2, 0.2], reaction: [1600, 3800], accuracy: 0.75, cast: 0.5, name: 'Easy' },
-  normal: { know: [0.12, 0.25, 0.22, 0.18, 0.1], reaction: [900, 2400], accuracy: 0.85, cast: 0.7, name: 'Normal' },
-  hard:   { know: [0.3, 0.3, 0.18, 0.12, 0.05], reaction: [550, 1500], accuracy: 0.92, cast: 0.85, name: 'Hard' },
-  expert: { know: [0.6, 0.25, 0.1, 0.05, 0], reaction: [300, 900], accuracy: 0.97, cast: 0.95, name: 'Expert' },
+  //          P(knows it from clue 1..5)     reaction ms   title acc  bonus acc
+  easy:   { know: [0.03, 0.12, 0.2, 0.2, 0.2], reaction: [1600, 3800], accuracy: 0.75, bonus: 0.5, name: 'Easy' },
+  normal: { know: [0.12, 0.25, 0.22, 0.18, 0.1], reaction: [900, 2400], accuracy: 0.85, bonus: 0.7, name: 'Normal' },
+  hard:   { know: [0.3, 0.3, 0.18, 0.12, 0.05], reaction: [550, 1500], accuracy: 0.92, bonus: 0.85, name: 'Hard' },
+  expert: { know: [0.6, 0.25, 0.1, 0.05, 0], reaction: [300, 900], accuracy: 0.97, bonus: 0.95, name: 'Expert' },
 };
 const THINK_MS = [900, 2200]; // time to "type/say" the answer
 
@@ -48,13 +48,13 @@ class BotDriver {
         s.buzzTimer = null;
       }
 
-      const myTurn = (r.phase === 'guess' || r.phase === 'cast') && r.guesser === bot.id;
+      const myTurn = (r.phase === 'guess' || r.phase === 'bonus') && r.guesser === bot.id;
       if (myTurn && !s.answerTimer) {
         const phase = r.phase;
         s.answerTimer = r.clock.setTimeout(() => {
           s.answerTimer = null;
           if (r.phase !== phase || r.guesser !== bot.id) return;
-          if (phase === 'cast') r.guess(bot.id, r.rand() < level.cast ? r.track.cast[0] : 'No idea');
+          if (phase === 'bonus') r.guess(bot.id, r.rand() < level.bonus ? bonusAnswer(r) : 'No idea');
           else r.guess(bot.id, r.rand() < level.accuracy ? r.track.title : wrongTitle(r));
         }, lerp(THINK_MS, r.rand()));
       } else if (!myTurn && s.answerTimer) {
@@ -87,6 +87,13 @@ function pickTier(dist, x) {
 
 function lerp([a, b], t) {
   return a + (b - a) * t;
+}
+
+function bonusAnswer(room) {
+  const { bonus, track } = room;
+  if (bonus.step === 'year') return String(track.year);
+  if (bonus.step === 'director') return track.director[0];
+  return room._bonusPeople().slice(0, bonus.need).join(' ');
 }
 
 function wrongTitle(room) {
